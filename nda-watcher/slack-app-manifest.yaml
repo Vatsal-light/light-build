@@ -1,0 +1,11 @@
+display_information:
+  name: NDA Watcher
+  description: Spots NDAs sent to Vatsal and hands them to Claude for review.
+oauth_config:
+  scopes:
+    user:
+      - search:read
+settings:
+  org_deploy_enabled: false
+  socket_mode_enabled: false
+  token_rotation_enabled: false

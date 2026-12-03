@@ -56,6 +56,23 @@ Seed list. Append new competitors when a sweep finds them, with the date added.
 | Cledara (added 2026-12-03) | cledara.com |
 | Cloudmaven, reseller of Lensing and NetSuite (added 2026-12-03) | cloudmaven.com |
 
+## Wider watch list (no sitemap; use `crawl.js`)
+
+Domains as they resolved on 2026-12-03.
+
+| Company | Domain to crawl | Note |
+|---|---|---|
+| Causal | lucanet.com | causal.app redirects to Lucanet |
+| Mosaic | hibob.com | mosaic.tech redirects to HiBob |
+| Exact Online | exact.com | exactonline.com redirects |
+| Fyle | fylehq.com | Now Sage Expense Management; fyle.in returns 502 |
+| Airbase | airbase.com | Now part of Paylocity |
+| Aleph | aleph.co | Small site |
+| Open Ledger | open-ledger.com | Small site |
+| Briefcase | trybriefcase.com | Returned 502; confirm the domain |
+| Concourse | concourse.com | Pages failed to load |
+| QuickBooks | quickbooks.intuit.com | Browser timed out; search only |
+
 ## Ad libraries
 
 - Google Ads Transparency Center: `https://adstransparency.google.com/?region=anywhere&domain=<D>`

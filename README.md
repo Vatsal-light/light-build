@@ -11,7 +11,7 @@ An agent that finds competitor-run ads and comparison pages targeting Light, cap
 - All cases (source of truth, deduped across runs): `competitor-watch/findings.json`
 - Per-run reports: `competitor-watch/reports/YYYY-MM-DD.md`
 - Evidence (screenshots and page text): `competitor-watch/evidence/YYYY-MM-DD/`
-- Google Sheet tracker: SHEET_URL_PLACEHOLDER
+- Google Sheet tracker: "Light: Competitor Ad Watch" in Google Drive (the link is kept out of the repo; the scheduled task prompt carries it)
 
 ### Running it
 

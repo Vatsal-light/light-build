@@ -23,6 +23,7 @@ Work through every source. If a source cannot be reached or blocks automation, s
 2. Competitor sites. For each domain, probe the paths listed in `keywords.md`, fetch `sitemap.xml` and look for URLs containing `light`, and check the comparison or alternatives hub page for a Light entry.
 3. Google Ads Transparency Center, Meta Ad Library, LinkedIn Ad Library, using the URL patterns in `keywords.md`. Open them with Playwright, since they render with JavaScript. Record ad ID, advertiser, first and last shown dates, and the ad copy.
 4. Live search ads. With Playwright, load a Google results page for each brand term ("Light ERP", "light.inc", "Light accounting software", "Light vs <competitor>") and record any sponsored result from a competitor.
+   When a site's sitemap is empty or blocked, crawl it with Playwright instead: start at the homepage and the probe paths, follow internal links (comparison and blog links first) up to about 150 pages, and search the rendered text for Light.
 5. New competitors. Any company found comparing itself to Light that is not in `keywords.md` gets added there with today's date, then swept like the others in the same run.
 
 ## Verify and capture every hit
@@ -78,7 +79,7 @@ Rules between runs:
 
 1. `competitor-watch/findings.json` updated.
 2. `competitor-watch/reports/<today>.md`: a summary table (competitor, type, URL, grade), then sections for New, Changed, Removed, a "Strong grounds" section with quotes and evidence paths, "Sources not covered", and "New competitors added".
-3. Google Sheet tracker named "Light: Competitor Ad Watch" (its URL is in `README.md`). Columns: ID, Competitor, Type, Platform, URL, Title, First seen, Last seen, Status, Claims about Light, Light name in ad copy, Light logo or screenshots, C&D grounds, Reasoning, Needs Light confirmation, Evidence, Legal status. Append new cases; for existing cases update only Last seen, Status, Claims, C&D grounds and Reasoning. Never touch "Legal status" or any column to its right, which belong to the legal team.
+3. Google Sheet tracker named "Light: Competitor Ad Watch" (its ID is given in the run prompt; if it is not, find it in Google Drive by title, and never write the link into the repo). Columns: ID, Competitor, Type, Platform, URL, Title, First seen, Last seen, Status, Claims about Light, Light name in ad copy, Light logo or screenshots, C&D grounds, Reasoning, Needs Light confirmation, Evidence, Legal status. Append new cases; for existing cases update only Last seen, Status, Claims, C&D grounds and Reasoning. Never touch "Legal status" or any column to its right, which belong to the legal team.
 4. Commit the changes with a message like `Competitor watch sweep <today>` and push to the branch you were told to use.
 
 Finish with a short summary: counts of new, changed and removed cases, the strong-grounds cases with URLs, and any source you could not cover.

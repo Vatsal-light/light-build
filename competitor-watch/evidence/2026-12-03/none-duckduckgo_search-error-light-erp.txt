@@ -1,0 +1,46 @@
+URL: https://duckduckgo.com/?ia=web&q=Light%20ERP
+Captured (UTC): 2026-12-03T13:08:42.381Z
+Final URL: https://duckduckgo.com/static-pages/home-error/418.html?bno=84f2&is_tor=0&is_ar=0&is_netp=0
+HTTP status: 200
+
+SEARCH
+Homepage
+Themes
+Settings
+DOWNLOADS
+iOS Browser
+Android Browser
+Mac Browser
+Windows Browser
+Browser Extensions
+MORE FROM DUCKDUCKGO
+DuckDuckGo Subscription
+Duck.ai
+Email Protection
+Newsletter
+Blog
+Podcast
+Collaborations
+NEW
+LEARN MORE
+What’s New
+Compare Privacy
+About Our Browser
+About DuckDuckGo
+OTHER RESOURCES
+Help
+Community
+Careers
+Privacy Policy
+Terms of Service
+Press Kit
+Advertise on Search
+
+Unexpected error. Please try again.
+
+If error persists, please email us.
+
+
+
+
+Note: Our support email address includes an anonymized error code that helps us understand the context of your search.

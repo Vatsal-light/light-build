@@ -1,1 +1,164 @@
-{"last_run": null, "findings": []}
+{
+  "last_run": "2026-12-03",
+  "findings": [
+    {
+      "id": "google_ads_transparency:CR09330087104983597057",
+      "competitor": "DualEntry",
+      "type": "search_ad",
+      "platform": "google_ads_transparency",
+      "url": "https://adstransparency.google.com/advertiser/AR13884185832539029505/creative/CR09330087104983597057?region=anywhere",
+      "title": "DualEntry vs Light - See Why Teams Switch To Us",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "status": "new",
+      "claims_about_light": [
+        "DualEntry vs Light - See Why Teams Switch To Us",
+        "The Light Alternative - Don't Trade Choice for Lock-In",
+        "The Light Alternative - See Why Teams Switch To Us",
+        "Light puts everything under one roof. DualEntry lets you choose your tools as you scale.",
+        "Don't gamble on migration. Keep your transaction history and validate your move first.",
+        "Switch From Light Free"
+      ],
+      "uses_light_name_in_ad_copy": true,
+      "uses_light_logo_or_screenshots": false,
+      "cd_grounds": "strong",
+      "reasoning": "Light's name is in the headline and body of a paid Google search ad in all 3 variations (advertiser Entry Inc., display URL www.dualentry.com), with 'DualEntry vs Light' and 'Switch From Light Free' sitelinks. The copy implies Light means 'Lock-In' and that migration is a gamble with transaction history, with no source. Google lists it as first shown 2026-10-26 and last shown 2026-12-02. Ad text was transcribed from Google's creative images. Comparative use of a competitor name can be lawful; triage only.",
+      "needs_light_confirmation": true,
+      "claims_to_confirm": [
+        "The Light Alternative - Don't Trade Choice for Lock-In",
+        "Light puts everything under one roof. DualEntry lets you choose your tools as you scale.",
+        "Don't gamble on migration. Keep your transaction history and validate your move first."
+      ],
+      "evidence": [
+        "competitor-watch/evidence/2026-12-03/dualentry-google_ads_transparency-vs-light.png",
+        "competitor-watch/evidence/2026-12-03/dualentry-google_ads_transparency-vs-light-variations.png",
+        "competitor-watch/evidence/2026-12-03/dualentry-google_ads_transparency-vs-light.txt"
+      ]
+    },
+    {
+      "id": "dualentry.com/versus",
+      "competitor": "DualEntry",
+      "type": "comparison_page",
+      "platform": "website",
+      "url": "https://www.dualentry.com/versus",
+      "title": "DualEntry vs NetSuite, Sage, QuickBooks & More | DualEntry",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "status": "new",
+      "claims_about_light": ["DualEntry vs Light"],
+      "uses_light_name_in_ad_copy": false,
+      "uses_light_logo_or_screenshots": true,
+      "cd_grounds": "strong",
+      "reasoning": "The comparison hub shows a 'DualEntry vs Light' card carrying what appears to be Light's logo mark (file named light.png on DualEntry's CDN). Graded strong only because logo use is a strong ground in the playbook. The page makes no factual claims about Light and the card links to '#', with no detail page live, so this may be weak in practice. The logo match is a visual comparison against the light.inc favicon.",
+      "needs_light_confirmation": true,
+      "claims_to_confirm": [
+        "Whether the mark on the 'DualEntry vs Light' card is Light's logo and whether Light ever permitted its use"
+      ],
+      "evidence": [
+        "competitor-watch/evidence/2026-12-03/dualentry-versus-hub.png",
+        "competitor-watch/evidence/2026-12-03/dualentry-versus-hub.txt",
+        "competitor-watch/evidence/2026-12-03/dualentry-versus-hub-light-card-logo.png"
+      ]
+    },
+    {
+      "id": "cledara.com/blog/does-cledara-work-with-light",
+      "competitor": "Cledara",
+      "type": "blog_post",
+      "platform": "website",
+      "url": "https://www.cledara.com/blog/does-cledara-work-with-light",
+      "title": "Does Cledara Work With Light? Yes, and Every ERP",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "status": "new",
+      "claims_about_light": [
+        "A claim has been circulating in the market that Light is \"not allowed\" to work with Cledara, or that choosing one means dropping the other. That claim is false.",
+        "Light is an AI-native accounting platform that bundles its card and spend features with the ledger. A bundle is a packaging choice, and packaging is a different thing from compatibility.",
+        "Light includes cards and spend management with its ERP. Customers tell us the bundle is not broken out by line item, and that you cannot buy one part without the other.",
+        "When a platform is sold that way, \"you won't need your other tools\" is a natural pitch, and somewhere between the pitch and the procurement meeting, \"you won't need it\" hardens into \"you can't use it\".",
+        "The same leaders also report that implementation took longer than the sales process suggested, and that month-end initially got worse during migration while data, workflows and the team caught up.",
+        "Buyers who migrated to AI-native ledgers report the process took longer than the vendor suggested, and that month-end initially got worse during data migration and retraining before it got better.",
+        "Customers moving to newer platforms told us some promised capabilities were \"still developing\" at go-live.",
+        "some Cledara customers have churned to Light for exactly that reason, telling us directly that it was a workflow consolidation decision and \"not due to any issues with Cledara\"",
+        "Light is a Danish fintech that describes itself as an agentic accounting platform: an AI-native alternative to legacy ERP for fast-growing, often multinational companies. It has raised around $43 million, including a $30 million Series A in September 2025 led by Balderton Capital with participation from Atomico and Seedcamp.",
+        "Across our own sales and customer conversations, mentions of Light more than tripled in the first seven months of 2026 compared with the whole of late 2025."
+      ],
+      "uses_light_name_in_ad_copy": false,
+      "uses_light_logo_or_screenshots": false,
+      "cd_grounds": "possible",
+      "reasoning": "Post is built around Light's name (title, a 'Cledara vs Light' table, FAQ) and implies an incompatibility rumour comes from how Light is sold. It makes unsourced claims about Light's packaging and pricing and anonymous customer claims of slower implementations and features 'still developing', though the tone is otherwise complimentary. The full screenshot was not reviewed for logo use; the hero image is a generic light bulb per its alt text.",
+      "needs_light_confirmation": true,
+      "claims_to_confirm": [
+        "Customers tell us the bundle is not broken out by line item, and that you cannot buy one part without the other.",
+        "The same leaders also report that implementation took longer than the sales process suggested, and that month-end initially got worse during migration while data, workflows and the team caught up.",
+        "Customers moving to newer platforms told us some promised capabilities were \"still developing\" at go-live.",
+        "A claim has been circulating in the market that Light is \"not allowed\" to work with Cledara, or that choosing one means dropping the other."
+      ],
+      "evidence": [
+        "competitor-watch/evidence/2026-12-03/cledara-does-cledara-work-with-light.png",
+        "competitor-watch/evidence/2026-12-03/cledara-does-cledara-work-with-light.txt"
+      ]
+    },
+    {
+      "id": "cloudmaven.com/digital-solutions/everest-systems/ai-native-erp-systems-compared",
+      "competitor": "Cloudmaven (reseller of Lensing, formerly Everest)",
+      "type": "comparison_page",
+      "platform": "website",
+      "url": "https://www.cloudmaven.com/digital-solutions/everest-systems/ai-native-erp-systems-compared",
+      "title": "AI-Native ERP Systems, Compared | Cloudmaven",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "status": "new",
+      "claims_about_light": [
+        "Rillet, Campfire, Light and Lensing all call themselves AI-native.",
+        "HQ / Founded London / Copenhagen · Founded 2022",
+        "Funding / Investor $43M+ · Balderton",
+        "Self-description Not an ERP at all, but a “Smart financial platform”",
+        "Positioning The strongest European challenger, built multi-entity from day one.",
+        "Rillet, Campfire and Light each position themselves narrower on purpose (accounting, billing, or payments). Lensing is the only one of the four setting out to be a full ERP.",
+        "Native IFRS 15 and ASC 606 support, a German co-founding team, and a stated ambition toward GoBD compliance set Lensing apart from the other three, none of which convincingly address DACH requirements today."
+      ],
+      "uses_light_name_in_ad_copy": false,
+      "uses_light_logo_or_screenshots": false,
+      "cd_grounds": "possible",
+      "reasoning": "Attributes to Light a self-description ('Not an ERP at all') that may be outdated or misattributed, and states without a source that Light does not convincingly address DACH requirements. Scope caveat: cloudmaven.com is a consultancy that sells Lensing and NetSuite, not a competitor-owned domain. Kept and flagged as a reseller page.",
+      "needs_light_confirmation": true,
+      "claims_to_confirm": [
+        "Self-description Not an ERP at all, but a “Smart financial platform”",
+        "Rillet, Campfire and Light each position themselves narrower on purpose (accounting, billing, or payments).",
+        "none of which convincingly address DACH requirements today",
+        "HQ / Founded London / Copenhagen · Founded 2022"
+      ],
+      "evidence": [
+        "competitor-watch/evidence/2026-12-03/lensing-cloudmaven-ai-native-erp-compared.png",
+        "competitor-watch/evidence/2026-12-03/lensing-cloudmaven-ai-native-erp-compared.txt"
+      ]
+    },
+    {
+      "id": "linkedin:1389311236",
+      "competitor": "Rillet",
+      "type": "social_ad",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/ad-library/detail/1389311236",
+      "title": "Silicon Valley Bank just released its CFO report, and Rillet was named a top AI tool delivering real value in finance.",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "status": "new",
+      "claims_about_light": [
+        "We’re the only ERP in a category dominated by names like Claude and ChatGPT."
+      ],
+      "uses_light_name_in_ad_copy": false,
+      "uses_light_logo_or_screenshots": true,
+      "cd_grounds": "possible",
+      "reasoning": "Sponsored post paid for by Rillet that reproduces a third-party SVB market map. Light's logo appears in the Finance column under 'Also Cited' while Rillet sits in 'Notable'. The ad text never names Light, but 'We’re the only ERP' is arguably misleading because the same column shows Light and Campfire. Weak case: the logo use is incidental and the chart is third-party.",
+      "needs_light_confirmation": true,
+      "claims_to_confirm": [
+        "We’re the only ERP in a category dominated by names like Claude and ChatGPT."
+      ],
+      "evidence": [
+        "competitor-watch/evidence/2026-12-03/rillet-linkedin-ad-1389311236.png",
+        "competitor-watch/evidence/2026-12-03/rillet-linkedin-ad-1389311236-image-crop-4x.png",
+        "competitor-watch/evidence/2026-12-03/rillet-linkedin-ad-1389311236.txt"
+      ]
+    }
+  ]
+}

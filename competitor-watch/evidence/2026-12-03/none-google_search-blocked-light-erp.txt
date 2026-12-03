@@ -1,0 +1,16 @@
+URL: https://www.google.com/search?hl=en&gl=us&q=Light%20ERP
+Captured (UTC): 2026-12-03T13:06:15.577Z
+Final URL: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fhl%3Den%26gl%3Dus%26q%3DLight%2520ERP%26sei%3DR2kRa7n9Kr6lptQPgIj9iAc&hl=en&q=EhD9o-ciCsMAEAIRdFD-_sa1GMjSxdgGIjDYjqKTzZbNFS6WfUXLpTWJXMdyKGc7Ojw4YgjgR4fSS-myxGcX6McS-6E9H9gfvBoyAVJaAUNglqLQzMH0rcVq
+HTTP status: 200
+
+
+
+About this page
+
+Our systems have detected unusual traffic from your computer network. This page checks to see if it's really you sending the requests, and not a robot. Why did this happen?
+
+
+
+IP address: fda3:e722:ac3:10:211:7450:fefe:c6b5
+Time: 2026-12-03T13:06:16Z
+URL: https://www.google.com/search?hl=en&gl=us&q=Light%20ERP&sei=R2kRa7n9Kr6lptQPgIj9iAc

@@ -48,11 +48,13 @@ Seed list. Append new competitors when a sweep finds them, with the date added.
 | Numeric | numeric.io |
 | Puzzle | puzzle.io |
 | Digits | digits.com |
-| Everest | everest-erp.com |
+| Lensing (formerly Everest; everest-erp.com redirects) | lensing.ai |
 | NetSuite | netsuite.com |
 | Sage Intacct | sage.com |
 | Ramp | ramp.com |
 | Brex | brex.com |
+| Cledara (added 2026-12-03) | cledara.com |
+| Cloudmaven, reseller of Lensing and NetSuite (added 2026-12-03) | cloudmaven.com |
 
 ## Ad libraries
 

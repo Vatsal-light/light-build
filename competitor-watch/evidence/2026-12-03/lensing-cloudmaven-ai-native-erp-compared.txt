@@ -1,0 +1,263 @@
+URL: https://www.cloudmaven.com/digital-solutions/everest-systems/ai-native-erp-systems-compared
+Final URL: https://www.cloudmaven.com/digital-solutions/everest-systems/ai-native-erp-systems-compared
+Title: AI-Native ERP Systems, Compared | Cloudmaven
+Captured (UTC): 2026-12-03T12:43:27.191Z
+HTTP status: 200
+
+This website uses cookies
+We use cookies to personalise content and ads, to provide social media features and to analyse our traffic. We also share information about your use of our site with our social media, advertising and analytics partners who may combine it with other information that you’ve provided to them or that they’ve collected from your use of their services.
+Consent Selection
+Necessary
+Preferences
+Statistics
+Marketing
+Show details
+Allow all
+Allow selection
+Deny
+Skip to content
+Solutions
+Industries
+Services
+About
+Blog
+EN
+Contact
+
+Home
+
+Digital Solutions: ERP, EPM, Integration
+
+Lensing: AI-Native ERP
+
+AI-Native ERP Systems, Compared
+
+Four AI-native ERP systems compared, and why Lensing is our pick among them
+
+Rillet, Campfire, Light and Lensing all call themselves AI-native. We ran all four through the 10 questions we ask every CFO to answer before choosing an ERP, on cost, compliance, the audit trail and what happens if the implementation partner fails. In a free 30-minute session we walk you through what we found, including where Lensing still has to prove itself.
+
+Book your free strategy session
+See Lensing in detail
+THE FOUR AI-NATIVE CHALLENGERS
+Rillet
+Campfire
+Light
+Lensing
+The CFO's 10-question
+test
+COST, COMPLIANCE,
+AUDIT TRAIL AND
+MORE
+Lensing
+OUR
+RECOMMENDATION
+What does “AI-native” actually mean?
+
+Every ERP vendor calls itself AI-native now, so the label tells you little. The difference lies in the architecture.
+
+Legacy systems automate what you teach them
+They are rule-based. You write the rule and the system executes it reliably, but it will not act on a case you never told it about.
+
+AI-native systems learn what to automate
+They are pattern-based. They spot recurring patterns in your data, propose rules you never wrote, and act on their own once confidence is high enough.
+
+The trade-off is trust. Proactive AI sounds more impressive, but trust takes time to earn. A system that books accruals or journal entries on its own has to get them right in front of your auditor, your tax authority and your investors, every time. Established systems have spent decades earning that trust. AI-native systems are earning it now, at your expense if it goes wrong.
+
+The four AI-native challengers
+
+All four are venture-backed and young, founded between 2020 and 2023 with between $43M and $140M raised. They differ most in scope, from a general ledger for US SaaS companies to a complete ERP.
+
+Rillet
+
+HQ / Founded
+San Francisco, USA · Founded 2021
+
+Funding / Investor
+$100M+ · Sequoia
+
+Self-description
+“The AI-Native ERP”
+
+Positioning
+A GL and accounting tool built for US SaaS companies.
+
+Campfire
+
+HQ / Founded
+San Francisco, USA · Founded 2023
+
+Funding / Investor
+$100M+ (including a publicly reported $35M Series A) · Accel
+
+Self-description
+“AI-native for high-growth”
+
+Positioning
+The youngest of the four, built around its own AI model for automation.
+
+Light
+
+HQ / Founded
+London / Copenhagen · Founded 2022
+
+Funding / Investor
+$43M+ · Balderton
+
+Self-description
+Not an ERP at all, but a “Smart financial platform”
+
+Positioning
+The strongest European challenger, built multi-entity from day one.
+
+Lensing
+Our recommendation
+
+HQ / Founded
+San Francisco & Germany · Founded 2020
+
+Funding / Investor
+$140M+ · Sutter Hill Ventures, among others
+
+Self-description
+“AI-Native ERP for Complex Finance”
+
+Positioning
+The only one of the four that sets out to be a complete ERP rather than a narrower accounting or billing tool, and the only one with a genuine presence and stated focus on the German market.
+
+How we compare them with the CFO’s 10-question test
+
+Over dozens of ERP evaluations we have built 10 questions that every CFO works through with us before choosing between AI-native systems. They cover cost, real automation depth, audit-proof compliance, what happens when you scale or acquire, and what happens if your implementation partner cannot deliver.
+
+We do not publish the scorecard. Without your context, a comparison table can talk you into the wrong answer, or into the right one for the wrong reasons. In a free 30-minute session we go through all 10 questions with you and score Rillet, Campfire, Light and Lensing against your situation, including the questions where Lensing is not the strongest answer.
+
+Get the 10-question comparison in a free session
+Why we lead with Lensing
+
+Of the four AI-native systems we evaluate, Lensing is our recommendation for growth-stage companies with a footprint, revenue, or investors in the DACH region. There are three reasons.
+
+The only one aiming to be a complete ERP
+Rillet, Campfire and Light each position themselves narrower on purpose (accounting, billing, or payments). Lensing is the only one of the four setting out to be a full ERP.
+
+The only one with a genuine DACH focus
+Native IFRS 15 and ASC 606 support, a German co-founding team, and a stated ambition toward GoBD compliance set Lensing apart from the other three, none of which convincingly address DACH requirements today.
+
+The strongest funding position of the four
+With $140M+ raised and institutional backers like Sutter Hill Ventures, Lensing has the runway to execute its roadmap over several years, not just the next one.
+
+Lensing is still young. Its German reference base is only now being built, implementation currently runs mainly through Lensing’s own team, and there is no long track record with external auditors yet. If you are comfortable with that trade-off, we think Lensing is the strongest AI-native fit for complex revenue models in German-speaking markets today. If you want a system with decades of track record, we implement those too, and that is a different conversation.
+
+See Lensing in detail
+Eric Jean
+Head of Customer Success
+Let our experts advise you without obligation
+Expert advice
+Prefer a written quote first?
+Request a quote
+LinkedIn
+Contact
+
+OUR LEGAL ENTITIES
+
+Cloudmaven AG
+
+Hübelistrasse 26
+CH-4600 Olten
+Switzerland
+
+CHE-260.996.977
+
+info@cloudmaven.com
++41 77 212 24 28
+
+Cloudmaven GmbH
+
+Pappelallee 78/79
+10437 Berlin
+Germany
+
+HRB 262064 B · USt-ID DE366804483
+
+info@cloudmaven.com
++49 160 99059410
+
+Cloudmaven UK Ltd.
+
+167–169 Great Portland Street, 5th Floor
+London W1W 5PF
+United Kingdom
+
+Company No. 16980738
+
+info@cloudmaven.com
++44 7763 198 319
+ERP
+ERP
+AI-Native ERP Systems Compared
+Oracle NetSuite
+Microsoft Dynamics 365 Business Central
+Microsoft Dynamics 365 F&O
+SAP S/4HANA Cloud, Public Edition
+Lensing
+iplicit
+NetSuite Swiss Localization
+NetSuite Partner Germany
+NetSuite modules
+HCM
+NetSuite CRM
+EPM
+EPM
+Abacum
+EPM Expertise
+ESG Reporting
+Financial Consolidation & Close
+Planning, Budgeting & Forecasting
+Profitability & Cost Management
+Results-Based Management
+Strategic Modeling
+Strategy Development
+NetSuite EPM
+EPM Services
+Business Consulting & CFO Advisory
+Customer Support 24/7
+Implementation of EPM Solutions
+Managed Services
+Training
+EPM verticals
+Integrations
+Integrations
+eUnify
+HubSpot and NetSuite Integration
+NetSuite and DATEV Integration
+NetSuite and Perk
+Personio and NetSuite
+Industries
+Industries
+Software
+Professional services
+Advertising & marketing
+Renewable energy
+Wholesale
+Retail
+Manufacturing
+Services
+Services
+AI Process Automation
+Support
+Process Workshops / Business Analysis
+Implementation
+NetSuite Implementation
+Our NetSuite Implementation Process
+Management Consulting
+Strategic Management Consulting
+About
+About
+Careers
+How we start
+Success stories
+Blog
+Legal Notice
+Privacy Policy
+Privacy settings
+Terms & Conditions
+
+© 2026 Cloudmaven

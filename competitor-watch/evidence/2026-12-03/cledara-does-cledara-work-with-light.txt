@@ -1,0 +1,272 @@
+URL: https://www.cledara.com/blog/does-cledara-work-with-light
+Final URL: https://www.cledara.com/blog/does-cledara-work-with-light
+Title: Does Cledara Work With Light? Yes, and Every ERP
+Captured (UTC): 2026-12-03T12:43:21.088Z
+HTTP status: 200
+
+Company
+Log In
+Why Cledara
+Solutions
+Resources
+Buyer's Guides
+Pricing
+Book a Demo
+Get Started
+Blog
+Cledara Comparisons
+Does Cledara Work With Light? Yes. And With Every Other ERP
+
+Cledara works with Light (light.inc) and every accounting platform and ERP. No exclusivity, no restrictions: how companies run Cledara and Light together.
+
+Brad van Leeuwen
+31 Jul 2026
+8 min read
+Share
+
+IN SHORT
+
+Cledara works with Light (light.inc) and with every other accounting platform and ERP. Despite a rumour circulating in the market, there is no exclusivity, technical block or contractual restriction between the two products, and companies run both together today. This post explains what Light does well, how Cledara and Light divide the work in a finance stack, where the compatibility myth comes from, and the six checks finance teams should run before consolidating spend into any all-in-one ERP.
+
+Yes. Cledara works with Light, the AI accounting platform from Light.inc, the same way it works with Xero, QuickBooks, NetSuite, Sage and every other ledger: as the software subscription management layer that sits in front of your accounting stack. Companies run Cledara and Light together today. Nothing in either product prevents it.
+
+This post exists because some finance teams have been told otherwise. A claim has been circulating in the market that Light is "not allowed" to work with Cledara, or that choosing one means dropping the other. That claim is false. There is no exclusivity on either side: no technical block, no contractual restriction, no integration conflict.
+
+Below is the full picture: what Light does well, how Cledara and Light fit together in a finance stack, where the compatibility myth comes from, and what to check before consolidating spend into any ERP.
+
+Key Takeaways
+Cledara works with Light and with every other accounting platform and ERP. There is no exclusivity agreement, technical block or contractual restriction between Cledara and Light.
+Cledara customers who adopted Light ran both platforms side by side through their migration, and told us the switch was "an accounting decision, not due to any issues with Cledara".
+Light is an AI-native accounting platform that bundles its card and spend features with the ledger. A bundle is a packaging choice, and packaging is a different thing from compatibility.
+The two products do different jobs: Light manages your general ledger, Cledara manages your software subscriptions, renewals, cards and shadow AI.
+AI-native software grew from roughly 7% to 17% of software budgets on the Cledara platform in the 12 months to July 2026, so ledger churn is accelerating. A neutral subscription layer keeps your vendor history intact through every migration.
+Before consolidating into any all-in-one ERP, check implementation timelines, feature maturity, historical data access and what the bundle does not cover.
+Does Cledara Work With Light? The Short Answer
+
+Cledara works with Light. Cledara sits in front of the ledger, managing every software subscription: discovery, approvals, one virtual card per tool, renewals and cancellations. Light sits at the ledger, running accounting, consolidation and revenue recognition. Clean transaction and invoice records flow from one to the other.
+
+This is not theoretical. Cledara customers who moved their accounting to Light kept Cledara running alongside it during the transition, cards and subscriptions live, precisely so nothing broke mid-migration. Others use Light for the books and Cledara for software subscription management on an ongoing basis.
+
+In a full year of conversations with customers and prospects who brought up Light, not one has ever described a technical or contractual restriction between the two products. The "not allowed" claim does not appear anywhere in the record. It only appears in the market as a rumour.
+
+What Is Light (Light.inc)?
+
+Light is a Danish fintech that describes itself as an agentic accounting platform: an AI-native alternative to legacy ERP for fast-growing, often multinational companies. It has raised around $43 million, including a $30 million Series A in September 2025 led by Balderton Capital with participation from Atomico and Seedcamp.
+
+The product centres on an AI-powered general ledger with multi-entity accounting, accounts payable, procurement, budgeting and real-time reporting. Company cards and spend controls are bundled in, with receipt capture through Slack and Teams. Light pitches implementation in weeks rather than months, and positions itself against both legacy ERPs like NetSuite and lighter platforms like Xero that growing companies outgrow.
+
+Credit where due: the automation is real. Finance leaders we speak with report materially faster closes after moving to an AI-native ledger, in one case from a 14-day close to under 10. The same leaders also report that implementation took longer than the sales process suggested, and that month-end initially got worse during migration while data, workflows and the team caught up. Both things are true, and neither is unusual for an ERP change.
+
+NEWSLETTER
+
+Software spend insights for finance teams
+
+Guides, data and practical ideas on software and AI spend, straight to your inbox.
+
+Work email
+Subscribe
+
+Unsubscribe at any time. Privacy Policy
+
+Leave this empty
+How Cledara and Light Work Together
+
+Cledara manages the software subscription lifecycle before anything reaches the ledger: Discover, Buy, Manage, Cancel. Every subscription gets its own virtual card with its own limit, invoices are captured automatically from your inbox, renewals sit on a calendar with reminders, and usage data shows what your team actually opens. Cledara customers cut software costs by 23% on average and save 13+ hours a month on software admin.
+
+At the accounting end, Cledara pushes clean records into whatever ledger you run. There are native integrations for Xero, QuickBooks Online, NetSuite and Tripletex that sync transactions, invoices and statements automatically. For every other platform, including Light, Cledara's white label accounting maps each subscription to your own chart of accounts and produces reconciliation-ready records for your ledger. Light's AI ledger is built to ingest exactly this kind of clean, document-backed data.
+
+In practice, mutual customers split the work like this: Cledara holds the subscription layer (which tools exist, who owns them, what they cost, when they renew, which cards pay for them), and Light holds the accounting layer (GL, consolidation, AP runs, revenue recognition). Each does the job it was built for.
+
+Where the "Light Is Not Allowed to Work With Cledara" Claim Comes From
+
+The claim traces back to how all-in-one platforms are sold, and how bundles are packaged. Light includes cards and spend management with its ERP. Customers tell us the bundle is not broken out by line item, and that you cannot buy one part without the other. When a platform is sold that way, "you won't need your other tools" is a natural pitch, and somewhere between the pitch and the procurement meeting, "you won't need it" hardens into "you can't use it".
+
+Consolidation is a legitimate strategy. Some companies genuinely want fewer systems, and some Cledara customers have churned to Light for exactly that reason, telling us directly that it was a workflow consolidation decision and "not due to any issues with Cledara". We publish that without complaint. Fair fights are fine.
+
+What is not accurate is the compatibility claim. Cledara has no exclusivity requirement with any accounting platform, ERP or bank, and imposes no restriction on running other finance tools alongside it. There is no agreement between Cledara and Light that limits anything. If someone tells you the two products cannot be used together, ask them to point to the clause or the technical limitation. There isn't one.
+
+Cledara vs Light: Different Jobs in the Finance Stack
+
+The overlap that causes confusion is narrow: both products can issue cards and touch spend. The jobs are different. An ERP spend module records what you spend. Software subscription management governs what you subscribe to: which tools exist, which are duplicates, which renew next month, which AI tools your team adopted without telling anyone, and which subscriptions to cancel. Light does the ledger. Cledara does the software subscriptions.
+
+ 	Cledara	Light
+Category	Software Subscription Management, built for finance	AI-native accounting platform (ERP alternative)
+Core object	Every software subscription	The general ledger
+What it covers	Tool discovery and shadow AI, approvals, one virtual card per subscription, renewal calendar, usage data, price benchmarks, one-click cancellation	Multi-entity GL, consolidation, AP and AR, revenue recognition, close automation, budgeting, bundled company cards
+Typical buyer	Finance teams at 30 to 500 person companies	Finance teams at fast-growing, often multi-entity companies
+Replaces	The SaaS spreadsheet, shared cards and renewal surprises	Legacy ERP, or an outgrown small-business ledger
+Accounting integrations	Native: Xero, QuickBooks, NetSuite, Tripletex. White label for every other ledger, including Light	Is the ledger; connects to banks, Stripe, Adyen, Salesforce, HubSpot, Slack, Teams
+Works with the other?	Yes	Yes. Nothing blocks running both
+
+A subscription is a living commitment: it renews, it sprawls, it gets abandoned, it doubles in price at renewal. A ledger entry records what already happened. You want a system managing each, and they are not the same system.
+
+CLEDARA AGENT
+Verified by Cloudflare
+
+Every invoice, collected for you
+
+Cledara Agent signs in to your SaaS and AI tools to collect the invoices nobody emails you, then matches each one to its payment. It works across 8,000+ tools, so nobody has to chase them.
+
+See Cledara Agent
+Book a demo
+
+Invoices this month
+Cledara Agent
+
+HubSpot
+Invoice 1 Nov
+Collected
+Figma
+Invoice 3 Nov
+Matched
+Slack
+Invoice 5 Nov
+Signing in
+What Finance Teams Should Check Before Consolidating Into Any ERP
+
+Consolidation can be the right call. The buyers who do it well pressure-test the bundle first. Based on what finance leaders have told us through real migrations, in order:
+
+Implementation reality vs the quote. Buyers who migrated to AI-native ledgers report the process took longer than the vendor suggested, and that month-end initially got worse during data migration and retraining before it got better. Plan for that curve.
+Feature maturity. Ask which advertised features are live today and which are roadmap. Customers moving to newer platforms told us some promised capabilities were "still developing" at go-live.
+Historical data access. Leaving any system raises the audit question: can you keep read-only access to old transactions, invoices and statements, or export everything cleanly? Ask before you sign, for every system in your stack.
+What the bundle does not do. An ERP spend module rarely covers renewal negotiation, duplicate tool detection, usage tracking, per-vendor price benchmarks or shadow AI discovery. Price the gap before assuming the bundle replaces a dedicated layer.
+Parallel running. Keep the old and new systems live side by side for at least one full close cycle. The Cledara customers who moved to Light did exactly this, and it is why their migrations didn't break payments.
+The exit plan. If a platform bundles everything and breaks nothing out by line, ask what leaving looks like. Apply the same test to every vendor, Cledara included.
+AI Is Rebuilding the Finance Stack, and Neutrality Matters More
+
+The rise of Light, Rillet and other AI-native ledgers is part of a much bigger shift. Cledara data shows AI-native software grew from roughly 7% of software budgets in August 2025 to 17% by July 2026. In May 2026, 46% of new software products discovered on the Cledara platform were AI-native. Across our own sales and customer conversations, mentions of Light more than tripled in the first seven months of 2026 compared with the whole of late 2025.
+
+Ledger churn is accelerating with it. Teams are moving from Xero and NetSuite to AI-native platforms, and in a few years some will move again to whatever wins the next round. Every one of those migrations is a moment where finance history can fragment.
+
+That is the strongest argument for keeping the subscription layer neutral. Your renewal calendar, vendor records, contracts, invoices and per-tool spend history should not live inside the system you might replace. Cledara is deliberately ledger-agnostic: change accounting platforms as often as your business needs to, and your software subscription record survives every move.
+
+Choose Your Ledger Freely. Keep the Subscription Layer Neutral
+
+If you are evaluating Light, evaluate it on its merits. It is a serious, well-funded product with real automation gains, and Cledara will work with it either way, exactly as it works with Xero, QuickBooks, NetSuite, Sage and every other accounting platform or ERP.
+
+What you should not do is let a compatibility rumour make the decision for you. No one has ever been required to drop Cledara to use Light, or to drop Light to use Cledara. Companies run both today.
+
+The practical next step: list every software subscription you have, note which renew in the next quarter, and mark which capabilities your ERP bundle actually covers. If the gaps include renewals, discovery, benchmarks or per-subscription cards, that is the subscription layer, and it is worth keeping neutral, whatever ledger you choose. See how Cledara connects to your accounting stack on our integrations page, or read how the NetSuite integration works for an example of the native sync.
+
+Frequently asked questions
+Does Cledara work with Light?
+Yes. Cledara works with Light the same way it works with Xero, QuickBooks, NetSuite or Sage. Cledara manages software subscriptions, cards and renewals in front of the ledger and passes clean transaction and invoice records into the accounting platform. Companies use Cledara and Light together today, and there is no technical or contractual restriction on either side.
+Can you use Cledara and Light at the same time?
+Yes. Cledara customers who adopted Light ran both platforms side by side through their ERP migration so cards and payments never broke, and some continue to run both: Light for accounting and consolidation, Cledara for software subscription management, renewals and per-tool virtual cards.
+Is Light allowed to work with Cledara?
+Yes. No agreement between Light and Cledara restricts using the two products together, and neither product blocks the other technically. Any claim that Light is 'not allowed' to work with Cledara is false. Cledara is deliberately neutral and works with every accounting platform and ERP.
+What is Light.inc?
+Light is a Danish fintech offering an AI-native accounting platform for fast-growing, often multinational companies. It combines an AI-powered general ledger with multi-entity accounting, accounts payable, procurement, budgeting and bundled company cards. Light has raised around $43 million, including a $30 million Series A in September 2025 led by Balderton Capital with participation from Atomico.
+Which accounting platforms does Cledara integrate with?
+Cledara has native integrations with Xero, QuickBooks Online, NetSuite and Tripletex that sync transactions, invoices and statements automatically. For every other platform, including Light, Sage, Exact, Microsoft Dynamics and AI-native ledgers like Rillet, Cledara's white label accounting maps each subscription to your own chart of accounts and produces reconciliation-ready records.
+Do you still need SaaS management if your ERP includes spend management?
+Usually yes, because they do different jobs. An ERP spend module records transactions. Software subscription management governs the subscriptions themselves: renewal dates, duplicate tools, usage, price benchmarks and shadow AI discovery. The typical company has 57 known SaaS subscriptions plus 20 or more unknown ones, and Cledara customers cut software costs by 23% on average.
+Brad van Leeuwen
+
+Brad is the co-founder and COO of Cledara. Prior to Cledara, Brad scaled partnerships, infrastructure and Go-to-Market at several fintech companies. He also led multiple early-stage investments into fintech and financial services for the EBRD and is one of highest-ranked Techstars startup mentors globally.
+
+Found this useful? Share it with your team.
+
+ON THIS PAGE
+
+Key Takeaways
+Does Cledara Work With Light? The Short Answer
+What Is Light (Light.inc)?
+How Cledara and Light Work Together
+Where the "Light Is Not Allowed to Work With Cledara" Claim Comes From
+Cledara vs Light: Different Jobs in the Finance Stack
+What Finance Teams Should Check Before Consolidating Into Any ERP
+AI Is Rebuilding the Finance Stack, and Neutrality Matters More
+Choose Your Ledger Freely. Keep the Subscription Layer Neutral
+FAQs
+
+CLEDARA
+
+Software that runs itself
+
+Cledara manages every software subscription and does the admin for you, from invoices and renewals to new starters and leavers.
+
+23% average savings on software spend
+4.6 out of 5 on G2
+SOC 2 Type II certified
+Book a demo
+Keep reading
+SAASOPS
+Is there a tool that sets up new starters and removes leavers in every app?
+Read article
+FINANCE LEADERS
+How finance teams manage AWS, Google Cloud and Azure bills alongside SaaS
+Read article
+FINANCE LEADERS
+How to code hundreds of software transactions in Xero every month
+Read article
+
+SOFTWARE AND AI MANAGEMENT FOR FINANCE TEAMS
+
+Software that runs itself.
+
+Cledara manages every software subscription and does the admin for you, from invoices and renewals to new starters and leavers. You approve, Cledara does the rest.
+
+Book a demo
+Get started
+
+4.6 on G2
+1,000+ customers
+SOC 2 Type II
+
+Book a Demo
+Log In
+Product
+How Cledara is different
+Finance
+IT
+Procurement
+Operations
+Solutions
+New Cledara Agent
+Buy and Discover
+Approvals And Purchasing
+Spend Optimisation
+Software Payments
+Spend Management
+Software day to day
+Application Directory
+Analytics and Reporting
+Accounting Automation
+Integrations
+Usage and Security
+Cledara Engage
+Onboarding
+Software Security
+Software Compliance
+Resources & Info
+What is SaaS Management
+Pricing
+Blog
+Marketplace
+Buyer's Guides
+Customer Stories
+Guides and Templates
+Calculator
+Podcasts
+FAQs
+Help Center
+Announcements
+Company
+About Cledara
+Cledara x CUFC
+Hiring Careers
+Contact
+Security
+Become a partner
+Support Metrics
+Press
+
+Cledara Inc, 3rd Floor 86-90 Paul Street, London, England, EC2A 4NE
+
+© 2026 Cledara. All rights reserved.
+
+Privacy Policy
+Terms & Conditions
+
+The Cledara Group consists of Cledara Inc., a Delaware Corporation and Cledara Limited, registered in the UK (11455373). Cledara Limited is registered under the UK Data Protection Act (ZA466806). Cledara Limited is a distributor of Modulr FS Limited, a company registered in England and Wales with company number 09897919, which is authorised and regulated by the Financial Conduct Authority as an Electronic Money Institution (Firm Reference Number: 900573) for the issuance of electronic money and payment services. Your account and related payment services are provided by Modulr FS Limited. Whilst Electronic Money products are not covered by the Financial Services Compensation Scheme (FSCS) your funds will be held in one or more segregated accounts and the full value safeguarded in line with the Electronic Money Regulations 2011 – for more information please see here. Your card is issued by Modulr FS Limited pursuant to a license by Visa Europe. Visa and the Visa brand mark are registered trademarks of Visa Europe. Cledara Limited is a partner of Modulr Finance B.V., a company registered in the Netherlands with company number 81852401, which is authorised and regulated by the Dutch Central Bank (DNB) as an Electronic Money Institution (Firm Reference Number: R182870) for the issuance of electronic money and payment services. Your account and related payment services are provided by Modulr Finance B.V. Your funds will be held in one or more segregated accounts and the full value safeguarded in line with the Financial Supervision Act (Wet op het Financieel Toezicht, Wft) – for more information please see here. Your card is issued by Modulr Finance B.V. pursuant to a license by Visa Europe. Visa and the Visa brand mark are registered trademarks of Visa Europe. Cledara Limited also provides other regulatory services. These are separate and unrelated to the account and payment services you receive from Modulr Finance B.V. and Modulr FS Limited. In the United States, the Cledara Virtual Credit Mastercard® is issued by CBW Bank pursuant to a license by Mastercard International Incorporated. By using the virtual card, the cardholder agrees to all terms under which it was issued.

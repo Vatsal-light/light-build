@@ -3,9 +3,10 @@
 1. An NDA lands in your Gmail or Slack (any channel or DM you can see).
 2. Within about a minute the **NDA Watcher** (a Google Apps Script, runs in Google's cloud) pings Claude.
 3. Claude's **NDA reviewer (live)** task reviews it with the `light-legal-counsel` skill and:
-   - posts the review in your own Slack DM (GREEN / YELLOW / RED, must fix, your calls, clause by clause);
-   - saves an **unsent draft reply** in the original Gmail thread or Slack conversation.
-4. You confirm by opening the draft and pressing send. Nothing goes out without you. RED reviews get no draft.
+   posts everything in your own Slack DM: GREEN / YELLOW / RED, must fix, your calls, clause by clause,
+   and a reply ready to copy.
+4. You confirm by copying that reply and sending it yourself. The agent is read-only everywhere else:
+   it never sends or drafts anything in Gmail or other Slack conversations. RED reviews get no reply text.
 
 Your laptop can be off. An hourly weekday check catches anything the watcher missed and stays silent otherwise.
 
@@ -39,4 +40,3 @@ script.google.com > **New project** > name it **NDA Watcher**
 - The two tokens sit in the script source. Keep the Apps Script project private to you; do not commit real tokens here.
 - Pause: script.google.com > NDA Watcher > **Triggers** (clock icon) > delete the trigger.
 - Change what the agent does: edit the task's prompt at claude.ai/code/routines.
-- Slack allows one saved draft per conversation. If one already exists there, the review says so and gives you the text to copy.

@@ -2,7 +2,7 @@
  * NDA Watcher
  * Runs every minute in Google's cloud (your laptop can be off).
  * Checks Gmail and Slack for new NDAs and hands each one to the Claude "NDA reviewer (live)" agent,
- * which reviews it, posts the review in your Slack DM and leaves an unsent draft reply for you to confirm.
+ * which reviews it and posts the review plus a reply ready to send in your Slack DM.
  *
  * SETUP: paste your two tokens below (the Claude URL is already filled in), then run setup() once and approve the permissions.
  */

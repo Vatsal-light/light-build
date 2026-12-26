@@ -82,4 +82,8 @@ Rules between runs:
 3. Google Sheet tracker named "Light: Competitor Ad Watch" (its ID is given in the run prompt; if it is not, find it in Google Drive by title, and never write the link into the repo). Columns: ID, Competitor, Type, Platform, URL, Title, First seen, Last seen, Status, Claims about Light, Light name in ad copy, Light logo or screenshots, C&D grounds, Reasoning, Needs Light confirmation, Evidence, Legal status. Append new cases; for existing cases update only Last seen, Status, Claims, C&D grounds and Reasoning. Never touch "Legal status" or any column to its right, which belong to the legal team.
 4. Commit the changes with a message like `Competitor watch sweep <today>` and push to the branch you were told to use.
 
+Keep evidence small. Take screenshots only for new or changed cases; for unchanged cases save the page text only. Do not commit inventories, contact sheets or other working files, and keep a run's evidence folder under about 10 MB.
+
+If the push or the sheet update fails, say so in the first line of your summary and name what was not saved.
+
 Finish with a short summary: counts of new, changed and removed cases, the strong-grounds cases with URLs, and any source you could not cover.

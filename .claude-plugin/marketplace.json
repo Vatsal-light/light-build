@@ -1,0 +1,11 @@
+{
+  "name": "light-build",
+  "owner": { "name": "Light" },
+  "plugins": [
+    {
+      "name": "legal-capture",
+      "source": "./plugins/legal-capture",
+      "description": "Captures legal counsel's contract negotiation positions and reasoning from calls, Slack and Gmail into a structured Google Sheet."
+    }
+  ]
+}

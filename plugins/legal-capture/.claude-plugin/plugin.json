@@ -1,0 +1,6 @@
+{
+  "name": "legal-capture",
+  "version": "0.1.0",
+  "description": "Captures legal counsel's contract negotiation positions and reasoning from calls, Slack and Gmail into a structured Google Sheet.",
+  "author": { "name": "Light" }
+}

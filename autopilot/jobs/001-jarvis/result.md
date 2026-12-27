@@ -31,7 +31,7 @@ Status: live since 27 December 2026, approved by the owner. All three changes we
 - E-signature, HR and huddle content cannot be seen, so "no reply found" means none in the sources that can be searched.
 - 153 "is this done?" tasks: the weakest 49 were rechecked and 11 moved to Now, so a few real ones may remain among the rest.
 
-## Round 2: emoji and all other evidence (prepared 27 December, not live yet)
+## Round 2: emoji and all other evidence (live since 27 December 2026, approved by the owner)
 The owner reported that reactions were ignored. Cause: Slack's short format and its search results hide reactions, and the sweep used both.
 
 - All 212 open tasks rechecked with reactions, full threads and files. 92 looked finished. Independent reviewers challenged all 92: 81 to close, 11 stay open. 23 of the 81 were settled by a reaction.
@@ -39,3 +39,4 @@ The owner reported that reactions were ignored. Cause: Slack's short format and 
 - Trial 1 (three days) found more gaps: the contract queue channel was never read, busy days cut off the oldest messages, tags in group chats were not searched, and won deals show up empty in search.
 - Trial 2 (one day, frozen task list): 6 of the 7 tasks the live sweep created from Slack were found again. The missed one was a manager's rule sent to a group. 17 of 18 closes matched the reviewed list; the other rests on a tick alone.
 - Untested: the edits made after trial 2 (won deals read from their own channel, two days of overlap on the contract queue, dates on every "later" task, group rules from the manager).
+- Go-live check: 81 closed, 131 updated, 1 added; 0 mismatches against the plan, no other task changed, both sweep instructions identical to the approved text. Lists now: 38 now, 69 "is this done?", 25 later.

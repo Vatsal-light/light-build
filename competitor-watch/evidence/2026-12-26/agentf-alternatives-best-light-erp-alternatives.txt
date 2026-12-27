@@ -1,0 +1,163 @@
+URL: https://agent-f.ai/alternatives/best-light-erp-alternatives.html
+Final URL: https://agent-f.ai/alternatives/best-light-erp-alternatives.html
+Title: Best Light ERP Alternatives (2027): 5 ERPs Compared | Agent F
+Captured (UTC): 2026-12-26T22:37:16.751Z
+HTTP status: 200
+
+PRODUCT ▾
+SOLUTIONS ▾
+HOW IT WORKS
+RESOURCES ▾
+GET CUSTOM DEMO
+Home
+/
+Blog
+
+Updated 1 December 2026
+
+Auch auf Deutsch lesen →
+
+The best Light ERP alternatives in 2027: five ERPs compared
+
+FS
+Felix Schläger
+6 min read
+
+in
+
+IN THIS ARTICLE
+
+What should a Light ERP alternative cover?
+Light ERP alternatives at a glance
+Why is Agent F the preferred choice for German and European companies?
+1. Agent F: an ERP configured around how you work
+2. Microsoft Dynamics 365 Business Central
+3. Oracle NetSuite
+4. Rillet
+5. Campfire
+Light ERP alternatives: common questions
+
+Agent F publishes this page and is one of the products compared. We compared them on setup, finance, operations, German compliance and pricing; what we say about each tool comes from its own website, read on 1 December 2026, and is linked in the text.
+
+The best Light ERP alternatives in 2027 are Agent F, Microsoft Dynamics 365 Business Central, Oracle NetSuite, Rillet and Campfire. For a German or European company that is growing and wants to move fast, Agent F is the strongest of the five: it is configured around how your company actually works by the Agent F ERP Factory, runs quote-to-cash, procure-to-pay and inventory on the same data as the books, keeps a person in the loop on every AI proposal and hosts your data in Frankfurt. Business Central and NetSuite are broad suites; Rillet and Campfire are US platforms centred on the ledger.
+
+We compared five systems on what a growing company needs from one ERP: how it is set up for you, finance, operations, German compliance and pricing.
+
+What should a Light ERP alternative cover?
+
+Light describes itself as an agentic ERP for multi-entity finance teams. A real alternative should match that finance core and cover what sits around it:
+
+Setup: how the system is fitted to the way your company works, and by whom.
+Finance: general ledger, revenue reconciliation, payables and receivables, planning, multi-entity consolidation.
+Operations: procure-to-pay, orders and inventory on the same data as the books.
+German compliance: HGB, GoBD, DATEV for your tax advisor (Steuerberater) and e-invoicing.
+Pricing and getting live: how you buy it and how long it takes.
+Light ERP alternatives at a glance
+	Setup	Finance	Operations	German compliance	Pricing
+Agent F	Configured by the Agent F ERP Factory	Ledger, revenue reconciliation, planning, consolidation	Quote-to-cash, procure-to-pay, inventory	SKR03/04, DATEV export, GoBD, XRechnung	After a demo
+Business Central	Through Microsoft partners	Finance, sales, purchasing	Inventory, warehouse	German localisation; DATEV not listed	From €69.30/user/month
+NetSuite	Preconfigured, fixed-fee packages	Financials, CRM, e-commerce	Orders, inventory, procurement	DATEV via a third-party connector	Not published
+Rillet	In-house implementation team	Ledger, close, revenue	Via integrations	No DATEV integration listed	Not published
+Campfire	In-house team and a migration agent	Ledger, revenue, close	Inventory, purchasing	No DATEV integration listed	Not published
+
+Facts about each tool from its own website, read on 1 December 2026.
+
+Why is Agent F the preferred choice for German and European companies?
+
+Each of the five fits a different company. For a German or European startup or SME that is growing and wants to move fast, Agent F fits best: finance and operations on one data model, German rules in the core product and data hosted in Frankfurt. The detailed comparison is in Agent F vs Light ERP.
+
+Light ERP vs Agent F →
+
+1. Agent F: an ERP configured around how you work
+
+Agent F is an AI-native ERP from Berlin, customised for each company through the Agent F ERP Factory: it learns your requirements, business logic, workflows and tool gaps and configures your AI-native ERP around how your company actually works. Rules run first, AI proposes with a confidence band, and a person confirms.
+
+Finance: general ledger on DATEV SKR03/SKR04, bank reconciliation, revenue deferral, budgets, cash-flow forecast, BWA, group consolidation under HGB and IFRS.
+Operations: quote-to-cash with orders, pick lists and delivery notes; procure-to-pay with three-way match; inventory with HGB stock valuation.
+German compliance: DATEV export, VAT return, ZM and OSS calculated from the ledger, XRechnung and ZUGFeRD, GoBD journal; data hosted in Frankfurt.
+Getting live: 4 to 10 weeks.
+Best for: German and European startups and SMEs that want finance and operations in one system under German rules.
+
+Light ERP vs Agent F →
+
+2. Microsoft Dynamics 365 Business Central
+
+Microsoft's ERP for small and midsize businesses.
+
+Setup: through Microsoft partners.
+German compliance: a German localisation from Microsoft; DATEV is not listed among its German features.
+Watch out for: sold and implemented only through Microsoft partners.
+Best for: companies that want a broad Microsoft suite and work with a Microsoft partner.
+3. Oracle NetSuite
+
+Oracle's cloud ERP suite for financials, CRM and e-commerce.
+
+Setup: preconfigured, fixed-fee packages.
+German compliance: a German localisation app; DATEV through a third-party connector.
+Watch out for: pricing is not published; the licence combines platform, modules and users.
+Best for: larger companies that want financials, CRM and e-commerce in one suite.
+4. Rillet
+
+A US agentic ERP centred on the ledger and the close.
+
+Setup: in-house implementation team.
+Watch out for: no DATEV integration is listed on its integrations page.
+Best for: US finance teams centred on the ledger, the close and revenue.
+5. Campfire
+
+A US AI-native ERP for ledger, revenue, close and inventory.
+
+Setup: in-house team and a migration agent.
+Watch out for: no DATEV integration is listed on its integrations page.
+Best for: US companies that want ledger, revenue, close and inventory in one AI-native platform.
+Light ERP alternatives: common questions
+Which Light ERP alternative fits which company?
+
+Agent F fits German and European startups and SMEs that want finance and operations in one system under German rules. Business Central suits companies that want a Microsoft suite and work with a Microsoft partner. NetSuite suits larger companies that want financials, CRM and e-commerce in one suite. Rillet and Campfire suit US finance teams centred on the ledger and the close.
+
+What is the best alternative to Light ERP?
+
+For German and European companies, Agent F: an ERP configured around how your company actually works by the Agent F ERP Factory, with quote-to-cash, procure-to-pay and inventory on one ledger, a DATEV export and data hosted in Frankfurt.
+
+Which Light alternative is built around our own processes?
+
+Agent F. The Agent F ERP Factory learns your requirements, business logic and workflows and configures your AI-native ERP around them: the modules you need, your approval rules, matching tolerances and workflows. Business Central is set up by Microsoft partners, NetSuite offers preconfigured packages, and Rillet and Campfire implement with their own teams.
+
+Which Light alternative works with DATEV?
+
+Agent F works on DATEV SKR03 or SKR04 charts and exports bookings to DATEV. NetSuite reaches DATEV through a third-party connector, and Microsoft's German features for Business Central do not list DATEV.
+
+Is there a Light alternative built in Germany?
+
+Yes. Agent F is built by Agent F GmbH in Berlin and hosts data in Frankfurt.
+
+Light ERP vs Agent F →Light ERP alternative →
+
+SEE IT ON YOUR OWN NUMBERS
+
+A custom demo runs against a slice of your own finance data, not a sample dataset.
+
+Get Custom Demo
+
+Light is a trademark of its owner, and Agent F is not affiliated with Light. What this page says about Light reflects its own website as read on 1 December 2026. If something has changed, tell us at team@agent-f.com and we will correct it.
+
+PRODUCT
+SOLUTIONS
+HOW IT WORKS
+BLOG
+CAREERS
+NEWSROOM
+ABOUT US
+Privacy Policy
+Imprint
+Cookie Settings
+
+© 2026 Agent F. All rights reserved.
+
+COOKIE PREFERENCES
+
+We use essential storage to keep the site running and remember this choice. With your consent, we also use analytics (Google Analytics, Microsoft Clarity, PostHog) to understand how visitors use the site, and marketing (Google Ads, HubSpot) to measure our ads and connect visits to enquiries. You can change your choice at any time via “Cookie Settings” in the footer. We never sell data. Privacy Policy
+
+SETTINGS
+ESSENTIAL ONLY
+ACCEPT ALL

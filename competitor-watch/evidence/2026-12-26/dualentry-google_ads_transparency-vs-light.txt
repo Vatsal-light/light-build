@@ -1,0 +1,51 @@
+URL: https://adstransparency.google.com/advertiser/AR13884185832539029505/creative/CR09330087104983597057?region=anywhere
+Captured (UTC): 2026-12-26T21:54:00Z (ad details page), 2026-12-26T22:32:00Z (variation images)
+HTTP status: 200
+Source: Google Ads Transparency Center
+Advertiser (verified name): Entry Inc. (advertiser ID AR13884185832539029505), ads pointing to dualentry.com
+Creative ID: CR09330087104983597057
+Format: Text (search ad)
+First shown: 2026-10-26 (listing data)
+Last shown: Dec 23, 2026 (as displayed on the ad details page; listing data also gives 2026-12-23). On 2026-12-03 this read Dec 2, 2026, so the ad kept running after the first sweep.
+Variations: 3, the same three image IDs as on 2026-12-03, so the copy is unchanged.
+Status this run: still listed. Recheck only, no new screenshot (unchanged case). See the 2026-12-03 evidence for the images.
+
+The ad text is served by Google as images. The text below is machine-read (OCR) from the three variation images
+downloaded on 2026-12-26 and matches the 2026-12-03 transcription. OCR renders "AI" as "Al" and drops some symbols.
+
+--- Variation 1 of 3 (https://tpc.googlesyndication.com/archive/simgad/6984291233367279135) ---
+DualEntry
+www.dualentry.com/
+DualEntry vs Light - See Why
+Teams Switch To Us
+Don't gamble on migration. Keep your transaction
+history and validate your move first. Light puts
+everything under one roof...
+
+--- Variation 2 of 3 (https://tpc.googlesyndication.com/archive/simgad/6701748805115169307) ---
+DualEntry
+www.dualentry.com/
+The Light Alternative - Don't Trade
+Choice for Lock-In
+Light puts everything under one roof. DualEntry lets you
+choose your tools as you scale. Don't gamble on
+migration. Keep your transaction history and validate
+your move first. Al-Native ERP.
+View Pricing >
+DualEntry vs Light >
+Switch From Light Free >
+See Our Customers >
+Schedule A Demo, Explore The Platf...
+
+--- Variation 3 of 3 (https://tpc.googlesyndication.com/archive/simgad/16653602952363810854) ---
+DualEntry
+www.dualentry.com/
+The Light Alternative - See Why
+Teams Switch To Us
+Light puts everything under one roof. DualEntry lets you
+choose your tools as you scale.
+
+--- Ad details page text ---
+Ad details | Entry Inc. | The information about this ad may vary by location | Shown anywhere | Last shown: Dec 23, 2026 | Format: Text | 1 of 3 variations
+
+Note: a second load of the ad details page at 22:36 UTC returned Google's "unusual traffic" notice, so the page was not reloaded after that.

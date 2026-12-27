@@ -1,0 +1,162 @@
+URL: https://agent-f.ai/alternatives/best-stacks-ai-alternatives.html
+Final URL: https://agent-f.ai/alternatives/best-stacks-ai-alternatives.html
+Title: Best Stacks AI Alternatives (2027): 5 AI Close Tools Compared | Agent F
+Captured (UTC): 2026-12-26T22:38:55.572Z
+HTTP status: 200
+
+PRODUCT ▾
+SOLUTIONS ▾
+HOW IT WORKS
+RESOURCES ▾
+GET CUSTOM DEMO
+Home
+/
+Blog
+
+Updated 1 December 2026
+
+Auch auf Deutsch lesen →
+
+The best Stacks AI alternatives in 2027: five AI close tools compared
+
+FS
+Felix Schläger
+7 min read
+
+in
+
+IN THIS ARTICLE
+
+What should a Stacks AI alternative cover?
+Stacks AI alternatives at a glance
+Why is Agent F the preferred choice for German and European companies?
+1. Agent F: an ERP configured around how you work
+2. Numeric Accounting
+3. Rillet
+4. Campfire
+5. Light ERP
+Stacks AI alternatives: common questions
+
+Agent F publishes this page and is one of the products compared. We compared them on setup, finance, operations, German compliance and pricing; what we say about each tool comes from its own website, read on 1 December 2026, and is linked in the text.
+
+The best Stacks AI alternatives in 2027 are Agent F, Numeric Accounting, Rillet, Campfire and Light ERP. For a German or European company that is growing and wants to move fast, Agent F is the strongest of the five: an ERP configured around how your company actually works by the Agent F ERP Factory, with the month-end close, quote-to-cash, procure-to-pay and inventory on the same ledger, a person in the loop on every AI proposal and data hosted in Frankfurt. Numeric Accounting works mainly as close software on your ERP; Rillet, Campfire and Light ERP are AI-native ERPs centred on the ledger.
+
+We compared five systems on what a finance team needs from the system under its close: how it is set up for you, finance, operations, German compliance and pricing.
+
+What should a Stacks AI alternative cover?
+
+Stacks describes itself as the AI workspace for accounting teams. A real alternative should match that core and cover what sits around it:
+
+Setup: how the system is fitted to the way your company works, and by whom.
+Finance and the close: general ledger, revenue reconciliation, payables and receivables, planning, multi-entity consolidation and the month-end close.
+Operations: procure-to-pay, orders and inventory on the same data as the books.
+German compliance: HGB, GoBD, DATEV for your tax advisor (Steuerberater) and e-invoicing.
+Pricing and getting live: how you buy it and how long it takes.
+Stacks AI alternatives at a glance
+	Setup	Finance	Operations	German compliance	Pricing
+Agent F	Configured by the Agent F ERP Factory	Ledger, revenue reconciliation, planning, consolidation	Quote-to-cash, procure-to-pay, inventory	SKR03/04, DATEV export, GoBD, XRechnung	After a demo
+Numeric Accounting	Modules on your existing ERP	Close, reconciliations, cash matching	No inventory module listed	No DATEV integration listed	Not published
+Rillet	CPA-led implementation team	Ledger, close, revenue	Via integrations	No DATEV integration listed	Not published
+Campfire	In-house team and a migration agent	Ledger, revenue, close	Inventory, purchasing	No DATEV integration listed	Not published
+Light ERP	Configured in the product by your finance team	One ledger for all entities	Inventory app; no production or POS	GoBD and DATEV exports through an app	Not published
+
+Facts about each tool from its own website, read on 1 December 2026.
+
+Why is Agent F the preferred choice for German and European companies?
+
+Numeric Accounting works mainly on top of your ERP, as Stacks does; Agent F, Rillet, Campfire and Light ERP hold the ledger themselves. For a German or European startup or SME that wants the close, sales, purchasing and stock on one ledger, with DATEV for the tax advisor, Agent F fits best. The detailed comparison is in Agent F vs Stacks AI.
+
+Stacks AI vs Agent F →
+
+1. Agent F: an ERP configured around how you work
+
+Agent F is an AI-native ERP from Berlin, customised for each company through the Agent F ERP Factory: it learns your requirements, business logic, workflows and tool gaps and configures your AI-native ERP around how your company actually works. Rules run first, AI proposes with a confidence band, and a person confirms. An AI assistant answers questions on cash flow, margins and runway from live data.
+
+Finance: general ledger on DATEV SKR03/SKR04, bank reconciliation, revenue deferral, budgets, cash-flow forecast, BWA, group consolidation under HGB and IFRS.
+Operations: quote-to-cash with orders, pick lists and delivery notes; procure-to-pay with three-way match; inventory with HGB stock valuation.
+Month-end close: on the same ledger, from 5 to 10 days to 1 to 2 days, with every entry traced to its source in a hash-chained GoBD journal.
+German compliance: DATEV export, VAT return, ZM and OSS calculated from the ledger, XRechnung and ZUGFeRD; data hosted in Frankfurt.
+Getting live: 4 to 10 weeks.
+Best for: German and European startups and SMEs that want the close, finance and operations in one system under German rules.
+
+Stacks AI vs Agent F →
+
+2. Numeric Accounting
+
+A data platform for finance teams, usually started as close management on an existing ERP.
+
+Setup: modules on your existing ERP; a full ERP replacement generally takes 3 to 6 months.
+Watch out for: no DATEV integration is listed on its integrations page.
+Best for: finance teams that want close management and reconciliations on top of their existing ERP.
+3. Rillet
+
+An agentic ERP centred on the ledger and the close.
+
+Setup: implemented by a CPA-led team.
+Watch out for: no DATEV integration is listed on its integrations page.
+Best for: finance teams that want an agentic ERP centred on the ledger and the close, implemented by a CPA-led team.
+4. Campfire
+
+An AI-native ERP for ledger, revenue, close and inventory.
+
+Setup: a team of accountants and a migration agent.
+Watch out for: no DATEV integration is listed on its integrations page.
+Best for: finance teams that want an AI-native ERP for ledger, revenue, close and inventory, with an in-house team handling migration.
+5. Light ERP
+
+An agentic ERP for multi-entity finance teams.
+
+Setup: configured in the product by your finance team.
+Watch out for: stock through an Inventory app, with no production or point-of-sale module.
+Best for: multi-entity finance teams that want one ledger and configure workflows themselves.
+Stacks AI alternatives: common questions
+Which Stacks AI alternative fits which company?
+
+Agent F fits German and European startups and SMEs that want the close, finance and operations in one system under German rules. Numeric Accounting suits finance teams that want close management and reconciliations on top of their existing ERP. Rillet suits finance teams that want an agentic ERP centred on the ledger and the close, implemented by a CPA-led team. Campfire suits finance teams that want an AI-native ERP for ledger, revenue, close and inventory. Light ERP suits multi-entity finance teams that want one ledger and configure workflows themselves.
+
+What is the best alternative to Stacks AI?
+
+For German and European companies, Agent F: an ERP configured around how your company actually works by the Agent F ERP Factory, with the month-end close, quote-to-cash, procure-to-pay and inventory on one ledger, a DATEV export and data hosted in Frankfurt.
+
+Which Stacks alternative replaces the ERP as well?
+
+Agent F, Rillet, Campfire and Light ERP hold the ledger themselves, and Numeric offers an ERP replacement next to its close modules. Of these, Agent F also runs quote-to-cash, procure-to-pay and inventory on the same data and is configured around your workflows by the ERP Factory.
+
+Which Stacks alternative works with DATEV?
+
+Agent F works on DATEV SKR03 or SKR04 charts and exports bookings to DATEV. Light offers DATEV exports through an app; Numeric, Rillet and Campfire list no DATEV integration on their sites.
+
+Is there a Stacks alternative built in Germany?
+
+Yes. Agent F is built by Agent F GmbH in Berlin and hosts data in Frankfurt.
+
+Stacks AI vs Agent F →Stacks AI alternative →
+
+SEE IT ON YOUR OWN NUMBERS
+
+A custom demo runs against a slice of your own finance data, not a sample dataset.
+
+Get Custom Demo
+
+Stacks is a trademark of its owner, and Agent F is not affiliated with Stacks. What this page says about Stacks reflects its own website as read on 1 December 2026. If something has changed, tell us at team@agent-f.com and we will correct it.
+
+PRODUCT
+SOLUTIONS
+HOW IT WORKS
+BLOG
+CAREERS
+NEWSROOM
+ABOUT US
+Privacy Policy
+Imprint
+Cookie Settings
+
+© 2026 Agent F. All rights reserved.
+
+COOKIE PREFERENCES
+
+We use essential storage to keep the site running and remember this choice. With your consent, we also use analytics (Google Analytics, Microsoft Clarity, PostHog) to understand how visitors use the site, and marketing (Google Ads, HubSpot) to measure our ads and connect visits to enquiries. You can change your choice at any time via “Cookie Settings” in the footer. We never sell data. Privacy Policy
+
+SETTINGS
+ESSENTIAL ONLY
+ACCEPT ALL

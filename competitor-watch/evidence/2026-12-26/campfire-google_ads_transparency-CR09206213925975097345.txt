@@ -1,0 +1,27 @@
+URL: https://adstransparency.google.com/advertiser/AR06749285477800476673/creative/CR09206213925975097345?region=anywhere
+Captured (UTC): 2026-12-26T22:35:37Z (ad details page), 2026-12-26T22:32:00Z (creative image)
+HTTP status: 200
+Source: Google Ads Transparency Center
+Advertiser (verified name): Campfire Software, Inc. (advertiser ID AR06749285477800476673), ads pointing to campfire.ai
+Creative ID: CR09206213925975097345
+Format: Text (search ad)
+First shown: 2026-11-01 (listing data, timestamp 1793531937)
+Last shown: Dec 26, 2026 (as displayed on the ad details page; listing timestamp 1798292091)
+Variations: 1
+Creative image: https://tpc.googlesyndication.com/archive/simgad/6512131824315514892 (saved as campfire-google_ads_transparency-CR09206213925975097345-creative.png)
+
+The ad text is served by Google as an image. Transcribed by reading the image:
+
+Campfire
+www.campfire.ai/
+Headline: Campfire: The AI-Native ERP - Stop Wrestling With Your ERP
+Description: Switch to Campfire for multi-entity accounting, a modern GL, and less manual work. Campfire's AI drafts journal entries, matches transactions, and...
+Sitelinks: Best Light ERP Alternative | Switch to an AI-Native ERP | ERP Without the Busywork | Migrate Your ERP Faster
+
+Notes:
+- The landing page behind the "Best Light ERP Alternative" sitelink is not exposed by the Transparency Center. No Light page was found on campfire.ai (sitemap of 457 URLs, text search of every page, and 25 guessed paths all returned nothing).
+- "Light ERP" is read here as Light the company, because "Light ERP" is one of Light's brand terms and Campfire runs "<competitor> alternatives" pages. It could in theory mean a lightweight ERP; the sitelink is in title case, so capitalisation does not settle it.
+- The ad had been running since 2026-11-01 and was missed by the 2026-12-03 sweep, which read 109 of about 200 Campfire creatives.
+
+--- Ad details page text ---
+Ad details | Campfire Software, Inc. | The information about this ad may vary by location | Shown anywhere | Last shown: Dec 26, 2026 | Format: Text

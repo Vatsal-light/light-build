@@ -1,0 +1,224 @@
+URL: https://agent-f.ai/compare/agent-f-vs-light-erp.html
+Final URL: https://agent-f.ai/compare/agent-f-vs-light-erp.html
+Title: Light ERP vs Agent F (2026): AI-Native ERP Compared | Agent F
+Captured (UTC): 2026-12-26T22:37:11.946Z
+HTTP status: 200
+
+PRODUCT ▾
+SOLUTIONS ▾
+HOW IT WORKS
+RESOURCES ▾
+GET CUSTOM DEMO
+Home
+/
+Blog
+
+Updated 1 December 2026
+
+Auch auf Deutsch lesen →
+
+Light ERP vs Agent F: which AI-native ERP fits a German company?
+
+FS
+Felix Schläger
+11 min read
+
+in
+
+IN THIS ARTICLE
+
+What are Light ERP and Agent F?
+How do Light ERP and Agent F compare?
+Why is Agent F the preferred choice for German and European companies?
+Where does Agent F go further than Light?
+What does Agent F include?
+How do you switch from Light ERP to Agent F?
+Light ERP vs Agent F: common questions
+
+Agent F publishes this page and is one of the two products compared. What we say about Light ERP comes from Light ERP's own website, read on 1 December 2026, and is linked in the text.
+
+For a German or European company that is growing and wants to move fast, Agent F is the better choice than Light ERP. Both are agentic, AI-native ERPs that keep every entity and currency on one ledger, but Agent F goes further: it is configured around how your company actually works by the Agent F ERP Factory, runs quote-to-cash, procure-to-pay and inventory on the same data as the books, keeps a person in the loop on every AI proposal and hosts your data in Frankfurt.
+
+The difference starts with how the system is set up. This comparison walks through setup, revenue, purchasing and stock, control and the German details your tax advisor works with.
+
+What are Light ERP and Agent F?
+
+Agent F is an AI-native ERP from Berlin for European startups and SMEs. Most ERPs are tailored to an industry; Agent F is customised for the company, with finance and operations on one data model.
+
+Light describes itself as an agentic ERP for multi-entity finance teams.
+
+How do Light ERP and Agent F compare?
+	Agent F	Light
+SET UP FOR YOUR COMPANY
+Setup	
+Configured by the Agent F ERP Factory
+The ERP Factory learns your requirements, business logic, workflows and tool gaps, and configures your AI-native ERP around how your company actually works: modules, approval rules, chart of accounts and workflows.
+	Configured in the product by your finance team
+Scope	
+Finance and operations in one system
+Quote-to-cash, procure-to-pay, inventory, planning and the books on one data model.
+	An ERP for finance; stock through an app
+AI and control	
+A person always in the loop
+Rules run first, AI proposes for the rest with a confidence band, and a person confirms. Each proposal keeps its model, prompt and reasoning.
+	Agents act within instructions the user writes
+REVENUE AND RECEIVABLES
+Quote-to-cash	
+From quote to paid invoice
+Quotes, order confirmations, orders, delivery notes, invoices, credit notes, dunning and receivables ageing in one flow.
+	Invoicing from contracts, with payment reminders
+Revenue reconciliation	
+Invoices and payments matched
+Subscriptions and recurring invoice runs; incoming payments matched to open invoices on the bank statement, including split payments, Skonto and fees; revenue deferred and released monthly.
+	Contract-based revenue recognition
+PURCHASING AND STOCK
+Procure-to-pay	
+From purchase request to payment
+Purchase requests, purchase orders, goods receipts, three-way match with tolerances, supplier invoices by OCR or e-mail inbox, approval rules, SEPA payment files.
+	PO and goods-receipt matching on bills
+Inventory	
+Stock on the same data as the books
+Warehouse sites and bins, reservations, batch tracking, stocktake and HGB stock valuation; pick lists and delivery notes from orders.
+	Inventory app; no production or POS
+FINANCE
+General ledger	
+Built on DATEV charts
+SKR03/SKR04, cost centres and cost carriers, fixed assets, FX and year-end close; an append-only, hash-chained journal with period lock.
+	One ledger for all entities
+Multi-entity	
+Several entities, one group view
+Group consolidation under HGB and IFRS, with intercompany eliminations.
+	Continuous consolidation; multiple books coming soon
+Planning and cash	
+Budgets, forecasts and runway from live data
+Budget plans, revenue scenarios, plan vs actual, weekly and monthly cash-flow forecast with runway, liquidity report (IDW S 11).
+	Forecasts and cash runway through apps
+Reporting	
+BWA and financial statements from live data
+BWA, P&L, balance sheet, trial balance, cash flow and variance reports.
+	Reports, with BWA through an app
+GERMANY
+German compliance	
+Built for German rules
+DATEV export for your tax advisor, VAT return, ZM and OSS calculated from the ledger, XRechnung and ZUGFeRD validated before sending, GoBD document store, tax-auditor access.
+	HGB reporting; GoBD and DATEV exports through an app
+Hosting	
+Data hosted in Frankfurt
+AI processing stays in the EU, with customer identifiers masked before any AI call. Built by Agent F GmbH in Berlin.
+	AWS in the EU; based in Denmark
+
+Light column based on Light's own website, read on 1 December 2026.
+
+Why is Agent F the preferred choice for German and European companies?
+
+Light and Agent F are both AI-native ERPs that keep every entity and currency on one ledger. For a German or European company that is growing and wants to move fast, Agent F is the better choice than Light ERP for four reasons.
+
+Finance and operations in one system: Light is built as an ERP for finance, with stock through an app and no production module. Agent F runs quote-to-cash, procure-to-pay and inventory on the same data as the books.
+German rules in the core product: at Light, the BWA and the DATEV and GoBD exports come through apps from its App Store. In Agent F, DATEV SKR03 and SKR04, the DATEV export, BWA, the VAT return, XRechnung and ZUGFeRD and a GoBD journal are part of the system.
+Configured for you: at Light, your finance team changes workflows and configuration in the product. At Agent F, the ERP Factory configures your AI-native ERP around how your company works, live in 4 to 10 weeks.
+Data hosted in Frankfurt, built in Berlin: Light is headquartered in Denmark and hosts on AWS in the EU. Agent F hosts your data in Frankfurt and keeps AI processing in the EU, with customer identifiers masked.
+
+Where Light is strong: one agentic ledger for every entity, currency, card, bill and invoice, and company cards it issues for employees and vendors. If cards from your ERP provider matter most, Light covers that; Agent F works with the cards and bank accounts you already have.
+
+Where does Agent F go further than Light?
+Configured by the Agent F ERP Factory
+
+At Light, your finance team changes workflows and configuration in the product. Agent F is customised for the company through the Agent F ERP Factory. The ERP Factory learns how your business actually works: your requirements, your business logic, your workflows and the gaps between the tools you use today. It then configures your AI-native ERP around them, from the modules you need to your approval rules, chart of accounts and workflows. New modules are a configuration update, not a new project.
+
+Quote-to-cash with orders and stock
+
+Light handles stock through an Inventory app and has no production or point-of-sale module. In Agent F, a quote becomes an order confirmation, the order reserves stock, the warehouse works from a pick list, the delivery note and the invoice follow, and dunning picks up what stays open. Sales, stock and the books never need to be re-typed, because they sit on one data model.
+
+Revenue reconciliation
+
+Light turns signed contracts into revenue streams. Subscriptions run as recurring invoice runs, with MRR and ARR. Incoming payments are matched to open invoices on the bank statement, including split payments, Skonto and bank fees, and remittance advices are read automatically. Revenue for a service period is deferred and released month by month, and the result reconciles to the figures your tax advisor sees in DATEV.
+
+Procure-to-pay in one flow
+
+Light matches bills against purchase orders and goods receipts. A purchase request becomes a purchase order, the goods receipt is recorded, and the supplier invoice, captured by OCR or from an e-mail inbox, is checked against both in a three-way match with the tolerances you set. Deviations land in an exception queue, approvals follow your rules by amount and responsible person, and the payment run produces a SEPA file for your bank.
+
+A person in the loop, every entry traceable
+
+Light's agents work within instructions the user writes, such as 'ask me before posting anything over €10,000'. In Agent F, rules run first and AI only proposes for what the rules leave open: a bank match, the account, cost centre and tax code on an invoice line, or the content of a supplier quote. Each proposal carries a confidence band set by the rules engine, and a person confirms it. The journal is append-only and hash-chained, periods lock under GoBD, and every entry links back to its source document.
+
+Data hosted in Frankfurt
+
+Light is based in Denmark and hosts on AWS in the EU. Agent F hosts your data in Frankfurt and keeps AI processing in the EU, with customer identifiers masked before any AI call.
+
+What does Agent F include?
+
+Every module runs on one data model, so a quote, an order, a delivery, an invoice and a payment are always in the same books.
+
+Finance. General ledger on DATEV SKR03/SKR04 with cost centres, fixed assets and year-end close; bank reconciliation; payables and receivables with dunning; subscriptions and revenue deferral; budgets, forecasts and cash flow; BWA and financial statements; group consolidation.
+Operations. Quote-to-cash from quote to order, delivery and invoice; procure-to-pay with three-way match; inventory with stocktake and HGB valuation; expenses. Projects and production planning are on the roadmap.
+People. Payroll results and headcount imported for planning and variance. Payroll runs are on the roadmap.
+AI and control. An AI assistant you ask in plain language about cash flow, margins, runway and vendor spend, answered from live data. Rules first, then AI proposals for bank matches, invoice coding and supplier quotes, each with a confidence band; a person confirms. Append-only GoBD journal, period lock, audit log, roles and MFA.
+German compliance. DATEV export, VAT return, ZM and OSS calculated from the ledger, XRechnung and ZUGFeRD, GoBD document store and tax-auditor access. Data hosted in Frankfurt.
+
+Light issues its own company cards for employees and vendors. Agent F works with the cards and bank accounts you already have and books card spend from your spend tool.
+
+How do you switch from Light ERP to Agent F?
+The ERP Factory learns your business. Your requirements, business logic, workflows and the tool gaps around Light.
+See it on your data. A custom demo runs on a slice of your own numbers, with your workflows.
+Configure and move over. The ERP Factory configures your modules and workflows; entities, chart of accounts, open items and bank connections come across.
+Go live. Agent F goes live in 4 to 10 weeks, and more modules follow as a configuration update.
+
+Light ERP alternative →The best Light ERP alternatives →
+
+Light ERP vs Agent F: common questions
+When is Light ERP the better choice?
+
+Light is the better fit if you want company cards from your ERP provider, or if your finance team wants to change workflows and configuration itself in the product. If you also need orders, purchasing and stock on the same data as the books, and German rules in the core product, Agent F fits better.
+
+Can Agent F follow our own approval and matching rules?
+
+Yes. Agent F is configured for each company: approval rules by amount and responsible person, three-way match tolerances, chart of accounts and workflows are set up around how you work, and a person confirms every AI proposal.
+
+Do both handle several entities and currencies?
+
+Yes. Both keep several entities and currencies in one system with a group view. Agent F consolidates the group under HGB and IFRS, with intercompany eliminations.
+
+Does Agent F reconcile payments and revenue automatically?
+
+Agent F matches incoming payments to open invoices on the bank statement, with confidence bands and a person confirming, runs dunning for what stays open and defers revenue over the service period with monthly releases.
+
+Can our tax advisor keep working in DATEV?
+
+Yes. Agent F works on DATEV SKR03 or SKR04 charts and exports bookings to DATEV, so your tax advisor (Steuerberater) receives the data in the format they already use.
+
+Does Agent F issue company cards?
+
+No. Agent F works with the cards and bank accounts you already have and books card spend from your spend tool.
+
+How long does a switch from Light take?
+
+Agent F goes live in 4 to 10 weeks, configured around your workflows by the ERP Factory.
+
+SEE IT ON YOUR OWN NUMBERS
+
+A custom demo runs against a slice of your own finance data, not a sample dataset.
+
+Get Custom Demo
+
+Light is a trademark of its owner, and Agent F is not affiliated with Light. What this page says about Light reflects its own website as read on 1 December 2026. If something has changed, tell us at team@agent-f.com and we will correct it.
+
+PRODUCT
+SOLUTIONS
+HOW IT WORKS
+BLOG
+CAREERS
+NEWSROOM
+ABOUT US
+Privacy Policy
+Imprint
+Cookie Settings
+
+© 2026 Agent F. All rights reserved.
+
+COOKIE PREFERENCES
+
+We use essential storage to keep the site running and remember this choice. With your consent, we also use analytics (Google Analytics, Microsoft Clarity, PostHog) to understand how visitors use the site, and marketing (Google Ads, HubSpot) to measure our ads and connect visits to enquiries. You can change your choice at any time via “Cookie Settings” in the footer. We never sell data. Privacy Policy
+
+SETTINGS
+ESSENTIAL ONLY
+ACCEPT ALL

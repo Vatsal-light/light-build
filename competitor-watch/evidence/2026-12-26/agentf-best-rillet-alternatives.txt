@@ -1,0 +1,162 @@
+URL: https://agent-f.ai/alternatives/best-rillet-alternatives.html
+Final URL: https://agent-f.ai/alternatives/best-rillet-alternatives.html
+Title: Best Rillet Alternatives (2027): 5 ERPs Compared | Agent F
+Captured (UTC): 2026-12-26T22:38:55.396Z
+HTTP status: 200
+
+PRODUCT ▾
+SOLUTIONS ▾
+HOW IT WORKS
+RESOURCES ▾
+GET CUSTOM DEMO
+Home
+/
+Blog
+
+Updated 1 December 2026
+
+Auch auf Deutsch lesen →
+
+The best Rillet alternatives in 2027: five ERPs compared
+
+FS
+Felix Schläger
+6 min read
+
+in
+
+IN THIS ARTICLE
+
+What should a Rillet alternative cover?
+Rillet alternatives at a glance
+Why is Agent F the preferred choice for German and European companies?
+1. Agent F: an ERP configured around how you work
+2. Light ERP
+3. Campfire
+4. DualEntry
+5. Oracle NetSuite
+Rillet alternatives: common questions
+
+Agent F publishes this page and is one of the products compared. We compared them on setup, finance, operations, German compliance and pricing; what we say about each tool comes from its own website, read on 1 December 2026, and is linked in the text.
+
+The best Rillet alternatives in 2027 are Agent F, Light ERP, Campfire, DualEntry and Oracle NetSuite. For a German or European company that is growing and wants to move fast, Agent F is the strongest of the five: an ERP configured around how your company actually works by the Agent F ERP Factory, with quote-to-cash, procure-to-pay and inventory on the same data as the books, a person in the loop on every AI proposal and data hosted in Frankfurt. Light, Campfire and DualEntry are AI-native ERPs centred on the ledger; NetSuite is a broad suite.
+
+We compared five systems on what a growing company needs from one ERP: how it is set up for you, finance, operations, German compliance and pricing.
+
+What should a Rillet alternative cover?
+
+Rillet describes itself as an AI-native ERP built by accountants. A real alternative should match that finance core and cover what sits around it:
+
+Setup: how the system is fitted to the way your company works, and by whom.
+Finance: general ledger, revenue reconciliation, payables and receivables, planning, multi-entity consolidation.
+Operations: procure-to-pay, orders and inventory on the same data as the books.
+German compliance: HGB, GoBD, DATEV for your tax advisor (Steuerberater) and e-invoicing.
+Pricing and getting live: how you buy it and how long it takes.
+Rillet alternatives at a glance
+	Setup	Finance	Operations	German compliance	Pricing
+Agent F	Configured by the Agent F ERP Factory	Ledger, revenue reconciliation, planning, consolidation	Quote-to-cash, procure-to-pay, inventory	SKR03/04, DATEV export, GoBD, XRechnung	After a demo
+Light	Configured in the product by your finance team	One ledger for every entity	Inventory app; no production or POS	GoBD and DATEV exports through an app	Not published
+Campfire	In-house team and a migration agent	Ledger, revenue, close	Inventory, purchase orders	US sales tax through Avalara and Anrok; DATEV not stated	Not published
+DualEntry	Implementation led by accountants, in every plan	Ledger, revenue, multi-book, planning	Orders, purchasing, inventory	US sales tax through Avalara; DATEV not stated	Not published; plans by number of entities
+NetSuite	Preconfigured, fixed-fee packages	Financials, CRM, e-commerce	Orders, inventory, procurement	DATEV via a third-party connector	Not published
+
+Facts about each tool from its own website, read on 1 December 2026.
+
+Why is Agent F the preferred choice for German and European companies?
+
+Each of the five suits a different finance team. For a German or European startup or SME, Agent F fits best, because orders, purchasing and stock share its ledger and the DATEV export, the BWA and the VAT return come straight from it. The detailed comparison is in Agent F vs Rillet.
+
+Rillet vs Agent F →
+
+1. Agent F: an ERP configured around how you work
+
+Agent F is an AI-native ERP from Berlin, customised for each company through the Agent F ERP Factory: it learns your requirements, business logic, workflows and tool gaps and configures your AI-native ERP around how your company actually works. Rules run first, AI proposes with a confidence band, and a person confirms.
+
+Finance: general ledger on DATEV SKR03/SKR04, bank reconciliation, revenue deferral, budgets, cash-flow forecast, BWA, group consolidation under HGB and IFRS.
+Operations: quote-to-cash with orders, pick lists and delivery notes; procure-to-pay with three-way match; inventory with HGB stock valuation.
+German compliance: DATEV export, VAT return, ZM and OSS calculated from the ledger, XRechnung and ZUGFeRD, GoBD journal; data hosted in Frankfurt.
+Getting live: 4 to 10 weeks.
+Best for: German and European startups and SMEs that want finance and operations in one system under German rules.
+
+Rillet vs Agent F →
+
+2. Light ERP
+
+An agentic ERP for multi-entity finance teams.
+
+Setup: configured in the product by your finance team.
+Watch out for: stock runs through an app, with no production or point-of-sale module.
+Best for: multi-entity finance teams that want one ledger for every entity and configure workflows themselves.
+3. Campfire
+
+An AI-native ERP for ledger, revenue, close and inventory.
+
+Setup: a migration agent moves the data, and its own team handles the rest.
+Watch out for: its tax integrations cover US sales tax; DATEV is not stated.
+Best for: finance teams that want ledger, revenue, close and inventory in one AI-native platform, with US sales tax through Avalara and Anrok.
+4. DualEntry
+
+An AI-native ERP with core financials, orders and inventory.
+
+Setup: an implementation led by accountants, included in every plan.
+Watch out for: its tax integration calculates US sales tax; DATEV is not stated.
+Best for: companies that want parallel ledgers across GAAP, IFRS and tax, with orders and inventory and a CPA-led implementation in every plan.
+5. Oracle NetSuite
+
+Oracle's cloud ERP suite for financials, CRM and e-commerce.
+
+Setup: preconfigured, fixed-fee packages.
+German compliance: DATEV through a third-party connector.
+Watch out for: pricing is not published; the licence combines platform, modules and users.
+Best for: larger companies that want financials, CRM and e-commerce in one suite, starting from preconfigured packages.
+Rillet alternatives: common questions
+Which Rillet alternative fits which company?
+
+Agent F fits German and European startups and SMEs that want finance and operations in one system under German rules. Light suits multi-entity finance teams that want one ledger for every entity and configure workflows themselves. Campfire suits finance teams that want ledger, revenue, close and inventory in one AI-native platform, with US sales tax through Avalara and Anrok. DualEntry suits companies that want parallel ledgers across GAAP, IFRS and tax, with orders and inventory and a CPA-led implementation. NetSuite suits larger companies that want financials, CRM and e-commerce in one suite.
+
+What is the best alternative to Rillet?
+
+For German and European companies, Agent F: an ERP configured around how your company actually works by the Agent F ERP Factory, with quote-to-cash, procure-to-pay and inventory on one ledger, a DATEV export and data hosted in Frankfurt.
+
+Which Rillet alternative is built around our own processes?
+
+Agent F. The Agent F ERP Factory learns your requirements, business logic and workflows and configures your AI-native ERP around them: the modules you need, your approval rules, matching tolerances and workflows. Light is configured in the product by your finance team, Campfire and DualEntry implement with their own teams, and NetSuite offers preconfigured packages.
+
+Which Rillet alternative works with DATEV?
+
+Agent F works on DATEV SKR03 or SKR04 charts and exports bookings to DATEV for your tax advisor (Steuerberater). Light exports DATEV files through an app, and NetSuite reaches DATEV through a third-party connector.
+
+Is there a Rillet alternative built in Germany?
+
+Yes. Agent F is built by Agent F GmbH in Berlin and hosts data in Frankfurt.
+
+Rillet vs Agent F →Rillet alternative →
+
+SEE IT ON YOUR OWN NUMBERS
+
+A custom demo runs against a slice of your own finance data, not a sample dataset.
+
+Get Custom Demo
+
+Rillet is a trademark of its owner, and Agent F is not affiliated with Rillet. What this page says about Rillet reflects its own website as read on 1 December 2026. If something has changed, tell us at team@agent-f.com and we will correct it.
+
+PRODUCT
+SOLUTIONS
+HOW IT WORKS
+BLOG
+CAREERS
+NEWSROOM
+ABOUT US
+Privacy Policy
+Imprint
+Cookie Settings
+
+© 2026 Agent F. All rights reserved.
+
+COOKIE PREFERENCES
+
+We use essential storage to keep the site running and remember this choice. With your consent, we also use analytics (Google Analytics, Microsoft Clarity, PostHog) to understand how visitors use the site, and marketing (Google Ads, HubSpot) to measure our ads and connect visits to enquiries. You can change your choice at any time via “Cookie Settings” in the footer. We never sell data. Privacy Policy
+
+SETTINGS
+ESSENTIAL ONLY
+ACCEPT ALL

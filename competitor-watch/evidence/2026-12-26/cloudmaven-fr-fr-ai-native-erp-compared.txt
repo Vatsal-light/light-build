@@ -1,0 +1,261 @@
+URL: https://www.cloudmaven.com/fr-fr/digital-solutions/everest-systems/ai-native-erp-systems-compared
+Final URL: https://www.cloudmaven.com/fr-fr/digital-solutions/everest-systems/ai-native-erp-systems-compared
+Title: Comparaison des ERP conçus autour de l’IA | Cloudmaven
+Captured (UTC): 2026-12-26T21:53:50.168Z
+HTTP status: 200
+
+This website uses cookies
+We use cookies to personalise content and ads, to provide social media features and to analyse our traffic. We also share information about your use of our site with our social media, advertising and analytics partners who may combine it with other information that you’ve provided to them or that they’ve collected from your use of their services.
+Consent Selection
+Necessary
+Preferences
+Statistics
+Marketing
+Show details
+Allow all
+Allow selection
+Deny
+Aller au contenu
+Solutions
+Secteurs
+Services
+À propos
+Blog
+FR
+Contact
+
+Accueil
+
+Solutions numériques : ERP, EPM et intégration
+
+Lensing : ERP conçu autour de l’IA
+
+Comparaison des ERP conçus autour de l’IA
+
+Quatre ERP conçus autour de l’IA comparés : pourquoi nous retenons Lensing
+
+Rillet, Campfire, Light et Lensing se disent conçus autour de l’IA. Nous les avons examinés selon les dix questions posées à chaque DAF avant le choix d’un ERP : coûts, conformité, piste d’audit et conséquences d’une défaillance du partenaire de déploiement. Lors d’un échange gratuit de 30 minutes, nous présentons nos constats, y compris les points où Lensing doit encore faire ses preuves.
+
+Réserver votre échange stratégique gratuit
+Découvrir Lensing en détail
+LES QUATRE NOUVEAUX ACTEURS
+Rillet
+Campfire
+Light
+Lensing
+Les dix questions
+du DAF
+COÛTS, CONFORMITÉ,
+PISTE D’AUDIT ET
+AUTRES CRITÈRES
+Lensing
+NOTRE
+RECOMMANDATION
+Que signifie réellement « AI-native » ?
+
+Les éditeurs ERP utilisent désormais tous ce terme. L’étiquette renseigne peu : la différence se trouve dans l’architecture.
+
+Les systèmes traditionnels automatisent les règles que vous définissez
+Ils reposent sur des règles : vous les écrivez, le système les exécute de manière fiable. Il n’agit pas sur un cas que vous n’avez pas prévu.
+
+Les systèmes conçus autour de l’IA apprennent quoi automatiser
+Ils reconnaissent les régularités de vos données, proposent des règles que vous n’aviez pas écrites et agissent seuls lorsque leur niveau de confiance est suffisant.
+
+Le compromis porte sur la confiance. Une IA proactive paraît plus avancée, mais la confiance se construit. Un système qui comptabilise seul des charges à payer ou des écritures doit être exact devant l’auditeur, l’administration fiscale et les investisseurs, à chaque fois. Les systèmes établis ont gagné cette confiance au fil des décennies. Les nouveaux systèmes la construisent, avec un coût pour vous en cas d’erreur.
+
+Les quatre nouveaux acteurs conçus autour de l’IA
+
+Tous sont récents et soutenus par le capital-risque : fondés entre 2020 et 2023, ils ont levé entre 43 et 140 millions de dollars. Leur périmètre varie, du grand livre pour les entreprises SaaS américaines à l’ERP complet.
+
+Rillet
+
+Siège / Fondation
+San Francisco, États-Unis · Fondation en 2021
+
+Financement / Investisseur
+Plus de 100 M$ · Sequoia
+
+Présentation par l’éditeur
+« L’ERP conçu autour de l’IA »
+
+Positionnement
+Un outil de grand livre et de comptabilité pour les entreprises SaaS américaines.
+
+Campfire
+
+Siège / Fondation
+San Francisco, États-Unis · Fondation en 2023
+
+Financement / Investisseur
+Plus de 100 M$ (dont une série A de 35 M$ annoncée publiquement) · Accel
+
+Présentation par l’éditeur
+« L’IA native pour la forte croissance »
+
+Positionnement
+Le plus récent des quatre, fondé sur son propre modèle d’IA pour l’automatisation.
+
+Light
+
+Siège / Fondation
+Londres / Copenhague · Fondation en 2022
+
+Financement / Investisseur
+Plus de 43 M$ · Balderton
+
+Présentation par l’éditeur
+Une « plateforme financière intelligente », plutôt qu’un ERP
+
+Positionnement
+Le concurrent européen le plus solide, conçu pour le multi-sociétés dès l’origine.
+
+Lensing
+Notre recommandation
+
+Siège / Fondation
+San Francisco et Allemagne · Fondation en 2020
+
+Financement / Investisseur
+Plus de 140 M$ · Sutter Hill Ventures, entre autres
+
+Présentation par l’éditeur
+« L’ERP conçu autour de l’IA pour la finance complexe »
+
+Positionnement
+Le seul des quatre qui vise un ERP complet plutôt qu’un outil plus restreint de comptabilité ou de facturation, et le seul à disposer d’une présence réelle et d’une priorité déclarée pour le marché allemand.
+
+Notre comparaison avec les dix questions du DAF
+
+Au fil de dizaines d’évaluations ERP, nous avons défini dix questions à traiter avec chaque DAF avant de choisir entre des ERP conçus autour de l’IA : coûts, profondeur de l’automatisation, conformité vérifiable en audit, croissance et acquisitions, conséquences d’une défaillance du partenaire de déploiement.
+
+Nous ne publions pas la grille de notation. Sans votre contexte, un tableau comparatif peut conduire au mauvais choix, ou au bon pour de mauvaises raisons. Lors d’un échange gratuit de 30 minutes, nous examinons les dix questions et évaluons les quatre solutions selon votre situation, y compris les critères où Lensing n’est pas le mieux placé.
+
+Obtenir la comparaison en dix questions lors d’un échange gratuit
+Pourquoi nous recommandons d’abord Lensing
+
+Parmi ces quatre systèmes, nous recommandons Lensing aux entreprises en croissance ayant une présence, des revenus ou des investisseurs dans la région DACH. Pour trois raisons.
+
+Le seul qui vise un ERP complet
+Rillet, Campfire et Light ciblent volontairement un périmètre plus restreint : comptabilité, facturation ou paiements. Lensing est le seul des quatre à viser un ERP complet.
+
+Le seul réellement tourné vers la région DACH
+La prise en charge native d’IFRS 15 et d’ASC 606, une équipe de cofondateurs allemands et l’ambition déclarée de conformité GoBD distinguent Lensing des trois autres, qui ne répondent pas aujourd’hui de façon convaincante aux besoins DACH.
+
+Le financement le plus solide des quatre
+Avec plus de 140 M$ levés et des investisseurs institutionnels comme Sutter Hill Ventures, Lensing dispose de moyens pour exécuter sa feuille de route sur plusieurs années.
+
+Lensing reste jeune. Ses références allemandes se constituent, son équipe interne assure encore l’essentiel des déploiements et le recul avec les auditeurs externes est limité. Si ce compromis vous convient, nous estimons que Lensing est aujourd’hui le choix le plus solide parmi ces ERP pour les revenus complexes sur les marchés germanophones. Si vous préférez plusieurs décennies de recul, nous déployons aussi des systèmes établis.
+
+Découvrir Lensing en détail
+Antonin Chauvière
+Senior Sales Manager
+Bénéficiez des conseils de nos experts sans engagement
+Conseils d’experts
+Vous préférez recevoir d’abord une proposition écrite ?
+Demander un devis
+LinkedIn
+Contact
+
+NOS SOCIÉTÉS
+
+Cloudmaven AG
+
+Hübelistrasse 26
+CH-4600 Olten
+Suisse
+
+CHE-260.996.977
+
+info@cloudmaven.com
++41 77 212 24 28
+
+Cloudmaven GmbH
+
+Pappelallee 78/79
+10437 Berlin
+Allemagne
+
+HRB 262064 B · USt-ID DE366804483
+
+info@cloudmaven.com
++49 160 99059410
+
+Cloudmaven UK Ltd.
+
+167–169 Great Portland Street, 5th Floor
+London W1W 5PF
+Royaume-Uni
+
+N° d’immatriculation 16980738
+
+info@cloudmaven.com
++44 7763 198 319
+ERP
+ERP
+Comparaison des ERP conçus autour de l’IA
+Oracle NetSuite
+Microsoft Dynamics 365 Business Central
+Microsoft Dynamics 365 F&O
+SAP S/4HANA Cloud Public Edition
+Lensing
+iplicit
+Localisation suisse NetSuite
+Modules NetSuite
+HCM
+NetSuite CRM
+Pilotage de la performance d’entreprise (EPM)
+Pilotage de la performance d’entreprise (EPM)
+Abacum
+Expertise EPM
+Reporting ESG
+Consolidation et clôture comptable
+Planification, budgets et prévisions
+Rentabilité et gestion des coûts
+Gestion axée sur les résultats
+Modélisation stratégique
+Élaboration de la stratégie
+NetSuite EPM
+Services EPM
+Assistance clients 24 h/24 et 7 j/7
+Déploiement de solutions EPM
+Services managés
+Formation
+EPM par secteur
+Intégrations
+Intégrations
+eUnify
+Intégration HubSpot et NetSuite
+NetSuite et Perk
+Personio et NetSuite
+Secteurs
+Secteurs
+Logiciels
+Services professionnels
+Publicité et marketing
+Énergies renouvelables
+Commerce de gros
+Commerce de détail
+Industrie
+Services
+Services
+Automatisation des processus par l’IA
+Assistance
+Ateliers de processus et analyse métier
+Déploiement
+Déploiement de NetSuite
+Notre processus de déploiement NetSuite
+Conseil en management
+Conseil stratégique
+À propos
+À propos
+Carrières
+Comment nous commençons
+Références clients
+Blog
+Presse
+Mentions légales (en anglais)
+Politique de confidentialité (en anglais)
+Paramètres de confidentialité
+Conditions générales (en anglais)
+
+© 2026 Cloudmaven

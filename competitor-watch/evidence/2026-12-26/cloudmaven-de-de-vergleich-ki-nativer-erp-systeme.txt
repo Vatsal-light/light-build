@@ -1,0 +1,259 @@
+URL: https://www.cloudmaven.com/de-de/digitale-loesungen/everest-systems/vergleich-ki-nativer-erp-systeme
+Final URL: https://www.cloudmaven.com/de-de/digitale-loesungen/everest-systems/vergleich-ki-nativer-erp-systeme
+Title: Vergleich KI-nativer ERP-Systeme | Cloudmaven
+Captured (UTC): 2026-12-26T21:53:50.248Z
+HTTP status: 200
+
+Diese Webseite verwendet Cookies
+Wir verwenden Cookies, um Inhalte und Anzeigen zu personalisieren, Funktionen für soziale Medien anbieten zu können und die Zugriffe auf unsere Website zu analysieren. Außerdem geben wir Informationen zu Ihrer Verwendung unserer Website an unsere Partner für soziale Medien, Werbung und Analysen weiter. Unsere Partner führen diese Informationen möglicherweise mit weiteren Daten zusammen, die Sie ihnen bereitgestellt haben oder die sie im Rahmen Ihrer Nutzung der Dienste gesammelt haben.
+Einwilligungsauswahl
+Notwendig
+Präferenzen
+Statistiken
+Marketing
+Details zeigen
+Alle zulassen
+Auswahl erlauben
+Ablehnen
+Zum Inhalt springen
+Lösungen
+Branchen
+Services
+Über uns
+Blog
+DE
+Kontakt
+
+Startseite
+
+Digitale Lösungen: ERP, EPM und Integration
+
+Lensing: KI-natives ERP
+
+Vergleich KI-nativer ERP-Systeme
+
+Vier KI-native ERP-Systeme im Vergleich und warum wir Lensing empfehlen
+
+Rillet, Campfire, Light und Lensing bezeichnen sich alle als KI-nativ. Wir haben alle vier anhand von zehn Fragen bewertet, die aus unserer Sicht jeder CFO vor der Auswahl eines ERP-Systems beantworten sollte. Es geht um Kosten, Compliance, Audit-Trail und darum, was passiert, wenn der Implementierungspartner nicht liefert. In einer kostenlosen Strategie-Session von 30 Minuten zeigen wir Ihnen, was wir herausgefunden haben, auch dort, wo Lensing sich noch beweisen muss.
+
+Buchen Sie Ihre kostenlose Strategie-Session
+Lensing im Detail ansehen
+Die vier KI-nativen Herausforderer
+Rillet
+Campfire
+Light
+Lensing
+Der 10-Fragen-Test für
+CFOs
+Kosten, Compliance,
+Audit-Trail und mehr
+Lensing
+Unsere Empfehlung
+Was bedeutet „KI-nativ“ eigentlich?
+
+Heute nennt sich fast jeder ERP-Anbieter KI-nativ. Das Schlagwort allein sagt deshalb wenig. Der Unterschied liegt in der Architektur.
+
+Klassische Systeme automatisieren das, was Sie ihnen beibringen
+Sie arbeiten mit Regeln. Sie legen die Regel fest, das System führt sie zuverlässig aus, handelt aber nicht in Fällen, die Sie ihm nicht vorgegeben haben.
+
+KI-native Systeme lernen selbst, was automatisiert werden kann
+Sie arbeiten mit Mustern. Sie erkennen wiederkehrende Muster in Ihren Daten, schlagen Regeln vor, die Sie nie festgelegt haben, und handeln selbst, sobald ihre Vorhersage sicher genug ist.
+
+Der Zielkonflikt heißt Vertrauen. KI, die von sich aus handelt, klingt beeindruckend. Doch Vertrauen muss erst wachsen. Ein System, das Rückstellungen oder Buchungssätze selbstständig erstellt, muss vor Wirtschaftsprüfern, Finanzbehörden und Investoren jedes Mal richtig liegen. Etablierte Systeme haben sich dieses Vertrauen über Jahrzehnte erarbeitet. KI-native Systeme bauen es gerade erst auf, und wenn dabei Fehler passieren, tragen Sie die Folgen.
+
+Die vier KI-nativen Herausforderer
+
+Alle vier sind junge, durch Venture Capital finanzierte Unternehmen.
+
+Rillet
+
+Hauptsitz / Gegründet
+San Francisco, USA · Gegründet 2021
+
+Finanzierung / Investoren
+Über 100 Mio. US-Dollar · Sequoia
+
+Selbstbeschreibung
+„Das KI-native ERP“
+
+Positionierung
+Eine Hauptbuch- und Buchhaltungslösung, entwickelt für US-amerikanische SaaS-Unternehmen.
+
+Campfire
+
+Hauptsitz / Gegründet
+San Francisco, USA · Gegründet 2023
+
+Finanzierung / Investoren
+Über 100 Mio. US-Dollar (einschließlich einer öffentlich bekannt gegebenen Series-A-Finanzierung über 35 Mio. US-Dollar) · Accel
+
+Selbstbeschreibung
+„KI-nativ für wachstumsstarke Unternehmen“
+
+Positionierung
+Das jüngste der vier Systeme, entwickelt rund um ein eigenes KI-Modell für Automatisierung.
+
+Light
+
+Hauptsitz / Gegründet
+London / Kopenhagen · Gegründet 2022
+
+Finanzierung / Investoren
+Über 43 Mio. US-Dollar · Balderton
+
+Selbstbeschreibung
+Kein ERP, sondern eine „intelligente Finanzplattform“.
+
+Positionierung
+Der stärkste europäische Herausforderer, von Anfang an für mehrere Gesellschaften ausgelegt.
+
+Lensing
+Unsere Empfehlung
+
+Hauptsitz / Gegründet
+San Francisco und Deutschland · Gegründet 2020
+
+Finanzierung / Investoren
+Über 140 Mio. US-Dollar · Bessemer Venture Partners und weitere Investoren
+
+Selbstbeschreibung
+„KI-natives ERP für komplexe Finanzprozesse“
+
+Positionierung
+Als einziges der vier Systeme versteht sich Lensing als vollständiges ERP statt als reine Buchhaltungs- oder Abrechnungslösung. Zudem ist es das einzige mit einer echten Präsenz und einem klaren Fokus auf den deutschen Markt.
+
+So vergleichen wir sie tatsächlich, mit dem 10-Fragen-Test für CFOs
+
+Auf Grundlage von Dutzenden ERP-Bewertungen haben wir einen Katalog aus zehn Fragen entwickelt, die jeder CFO vor der Entscheidung für ein KI-natives System beantworten sollte. Diese Fragen gehen über Marketingversprechen hinaus und beleuchten Kosten, den tatsächlichen Automatisierungsgrad, revisionssichere Compliance, die Skalierbarkeit bei Wachstum oder Übernahmen sowie die Folgen, wenn der Implementierungspartner nicht liefert.
+
+Die Bewertungsmatrix veröffentlichen wir nicht. Ohne den Kontext Ihres Unternehmens führt eine Vergleichstabelle leicht zur falschen Entscheidung, oder aus den falschen Gründen zur richtigen. In einem kostenlosen Gespräch von 30 Minuten gehen wir alle zehn Fragen mit Ihnen durch und bewerten Rillet, Campfire, Light und Lensing für Ihre Situation, auch dort, wo Lensing nicht die stärkste Antwort ist.
+
+Kostenloses Gespräch zum 10-Fragen-Vergleich buchen
+Warum wir Lensing empfehlen
+
+Von den vier KI-nativen Systemen, die wir bewerten, ist Lensing unsere Empfehlung für Unternehmen in der Wachstumsphase mit Niederlassungen, Umsatz oder Investoren im DACH-Raum. Dafür gibt es drei Gründe.
+
+Das einzige System mit dem Anspruch, ein vollständiges ERP zu sein
+Rillet, Campfire und Light beschränken sich bewusst auf Buchhaltung, Abrechnung oder Zahlungsprozesse. Lensing ist das einzige der vier Systeme mit dem Anspruch, eine vollständige ERP-Lösung zu sein.
+
+Der einzige Anbieter mit echtem DACH-Fokus
+Native Unterstützung für IFRS 15 und ASC 606, deutsche Mitgründer und das erklärte Ziel der GoBD-Konformität unterscheiden Lensing von den anderen drei Anbietern, die die Anforderungen des DACH-Marktes derzeit nicht überzeugend abdecken.
+
+Die stärkste Finanzierung der vier Anbieter
+Mit über 140 Mio. US-Dollar eingeworbenem Kapital und institutionellen Investoren wie Bessemer Venture Partners verfügt Lensing über die Mittel, seine Roadmap über mehrere Jahre umzusetzen.
+
+Wir sprechen auch offen über die Kehrseite. Lensing ist noch ein junges Unternehmen. Die Zahl der deutschen Referenzkunden wächst zwar, die Implementierungen werden derzeit jedoch überwiegend vom Lensing-Team selbst durchgeführt, und eine langjährige Erfolgsbilanz mit externen Auditoren besteht noch nicht. Wenn Sie mit diesem Kompromiss leben können, halten wir Lensing heute für die stärkste KI-native Lösung für komplexe Erlösmodelle im deutschsprachigen Raum. Wenn Sie hingegen ein System mit jahrzehntelanger Markt- und Praxiserfahrung bevorzugen, ist das eine andere Entscheidung, die wir ebenso gerne mit Ihnen besprechen.
+
+Lensing im Detail ansehen
+Lars Kirschstein
+Mitgründer und Geschäftsführer
+Lassen Sie sich unverbindlich von unseren Experten beraten
+Expertenberatung
+Lassen Sie sich ein individuelles Angebot erstellen
+Angebot anfordern
+LinkedIn
+Kontakt
+
+UNSERE GESELLSCHAFTEN
+
+Cloudmaven AG
+
+Hübelistrasse 26
+CH-4600 Olten
+Schweiz
+
+CHE-260.996.977
+
+info@cloudmaven.com
++41 77 212 24 28
+
+Cloudmaven GmbH
+
+Pappelallee 78/79
+10437 Berlin
+Deutschland
+
+HRB 262064 B · USt-ID DE366804483
+
+info@cloudmaven.com
++49 160 99059410
+
+Cloudmaven UK Ltd.
+
+167–169 Great Portland Street, 5th Floor
+London W1W 5PF
+Vereinigtes Königreich
+
+Registernummer 16980738
+
+info@cloudmaven.com
++44 7763 198 319
+ERP
+ERP
+Vergleich KI-nativer ERP-Systeme
+Oracle NetSuite
+Microsoft Dynamics 365 Business Central
+Microsoft Dynamics 365 F&O
+SAP S/4HANA Cloud, Public Edition
+Lensing
+Lokalisierung von NetSuite für die Schweiz
+NetSuite-Partner Deutschland
+NetSuite Module
+HCM
+NetSuite CRM
+EPM
+EPM
+Abacum
+EPM-Branchen
+EPM-Dienstleistungen
+Ausbildung
+Implementierung von EPM-Lösungen
+Kundenbetreuung 24/7
+Verwaltete Dienste
+NetSuite EPM
+EPM-Expertise
+Ergebnisorientiertes Management
+ESG-Berichterstattung
+Finanzielle Konsolidierung & Abschluss
+Planung, Budgetierung & Prognosen
+Rentabilität & Kostenmanagement
+Strategie-Entwicklung
+Strategische Modellierung
+Integrationen
+Integrationen
+eUnify
+HubSpot- und NetSuite-Integration
+NetSuite-Perk-Integration für Spesen
+NetSuite und DATEV
+Personio-NetSuite-Integration
+Branchen
+Branchen
+Software
+Dienstleistung
+Werbung & Marketing
+Erneuerbare Energien
+Großhandel
+Einzelhandel
+Fertigung
+Services
+Services
+KI-Prozessautomatisierung
+Support
+Prozess-Workshops / Business-Analyse
+Implementierung
+NetSuite-Implementierung
+Unser NetSuite-Implementierungsprozess
+Management Consulting
+Strategische Managementberatung
+Über uns
+Über uns
+Blog
+Erfolgsgeschichten
+Karriere
+Presse
+Impressum
+Datenschutzbestimmungen
+Privatsphäre-Einstellungen
+AGB (Englisch)
+
+© 2026 Cloudmaven

@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-03",
+  "last_run": "2026-12-26",
   "findings": [
     {
       "id": "google_ads_transparency:CR09330087104983597057",
@@ -9,8 +9,8 @@
       "url": "https://adstransparency.google.com/advertiser/AR13884185832539029505/creative/CR09330087104983597057?region=anywhere",
       "title": "DualEntry vs Light - See Why Teams Switch To Us",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "status": "new",
+      "last_seen": "2026-12-26",
+      "status": "live",
       "claims_about_light": [
         "DualEntry vs Light - See Why Teams Switch To Us",
         "The Light Alternative - Don't Trade Choice for Lock-In",
@@ -22,7 +22,7 @@
       "uses_light_name_in_ad_copy": true,
       "uses_light_logo_or_screenshots": false,
       "cd_grounds": "strong",
-      "reasoning": "Light's name is in the headline and body of a paid Google search ad in all 3 variations (advertiser Entry Inc., display URL www.dualentry.com), with 'DualEntry vs Light' and 'Switch From Light Free' sitelinks. The copy implies Light means 'Lock-In' and that migration is a gamble with transaction history, with no source. Google lists it as first shown 2026-10-26 and last shown 2026-12-02. Ad text was transcribed from Google's creative images. Comparative use of a competitor name can be lawful; triage only.",
+      "reasoning": "Still listed on 2026-12-26 with the same 3 variations; Google now shows last shown 2026-12-23 (first shown 2026-10-26), so the ad kept running after the first sweep. Light's name is in the headline and body of a paid Google search ad in all 3 variations (advertiser Entry Inc., display URL www.dualentry.com), with 'DualEntry vs Light' and 'Switch From Light Free' sitelinks. The copy implies Light means 'Lock-In' and that migration is a gamble with transaction history, with no source. The 'DualEntry vs Light' sitelink now has a live landing page (see dualentry.com/versus/dualentry-vs-light). Ad text was read from Google's creative images. Comparative use of a competitor name can be lawful; triage only.",
       "needs_light_confirmation": true,
       "claims_to_confirm": [
         "The Light Alternative - Don't Trade Choice for Lock-In",
@@ -32,7 +32,8 @@
       "evidence": [
         "competitor-watch/evidence/2026-12-03/dualentry-google_ads_transparency-vs-light.png",
         "competitor-watch/evidence/2026-12-03/dualentry-google_ads_transparency-vs-light-variations.png",
-        "competitor-watch/evidence/2026-12-03/dualentry-google_ads_transparency-vs-light.txt"
+        "competitor-watch/evidence/2026-12-03/dualentry-google_ads_transparency-vs-light.txt",
+        "competitor-watch/evidence/2026-12-26/dualentry-google_ads_transparency-vs-light.txt"
       ]
     },
     {
@@ -43,13 +44,15 @@
       "url": "https://www.dualentry.com/versus",
       "title": "DualEntry vs NetSuite, Sage, QuickBooks & More | DualEntry",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "status": "new",
-      "claims_about_light": ["DualEntry vs Light"],
+      "last_seen": "2026-12-26",
+      "status": "changed",
+      "claims_about_light": [
+        "DualEntry vs Light"
+      ],
       "uses_light_name_in_ad_copy": false,
       "uses_light_logo_or_screenshots": true,
       "cd_grounds": "strong",
-      "reasoning": "The comparison hub shows a 'DualEntry vs Light' card carrying what appears to be Light's logo mark (file named light.png on DualEntry's CDN). Graded strong only because logo use is a strong ground in the playbook. The page makes no factual claims about Light and the card links to '#', with no detail page live, so this may be weak in practice. The logo match is a visual comparison against the light.inc favicon.",
+      "reasoning": "Changed since 2026-12-03: the 'DualEntry vs Light' card, which linked to '#', now links to a live detail page at https://www.dualentry.com/versus/dualentry-vs-light (recorded as its own case). The card text is unchanged and still carries what appears to be Light's logo mark (file named light.png on DualEntry's CDN, image alt text 'Light'). Graded strong because logo use is a strong ground in the playbook and the card now leads to a page with factual claims about Light. The hub itself makes no factual claims about Light. The logo match is a visual comparison against the light.inc favicon.",
       "needs_light_confirmation": true,
       "claims_to_confirm": [
         "Whether the mark on the 'DualEntry vs Light' card is Light's logo and whether Light ever permitted its use"
@@ -57,7 +60,10 @@
       "evidence": [
         "competitor-watch/evidence/2026-12-03/dualentry-versus-hub.png",
         "competitor-watch/evidence/2026-12-03/dualentry-versus-hub.txt",
-        "competitor-watch/evidence/2026-12-03/dualentry-versus-hub-light-card-logo.png"
+        "competitor-watch/evidence/2026-12-03/dualentry-versus-hub-light-card-logo.png",
+        "competitor-watch/evidence/2026-12-26/dualentry-versus-hub.png",
+        "competitor-watch/evidence/2026-12-26/dualentry-versus-hub.txt",
+        "competitor-watch/evidence/2026-12-26/dualentry-versus-hub-light-card.png"
       ]
     },
     {
@@ -68,8 +74,8 @@
       "url": "https://www.cledara.com/blog/does-cledara-work-with-light",
       "title": "Does Cledara Work With Light? Yes, and Every ERP",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "status": "new",
+      "last_seen": "2026-12-26",
+      "status": "live",
       "claims_about_light": [
         "A claim has been circulating in the market that Light is \"not allowed\" to work with Cledara, or that choosing one means dropping the other. That claim is false.",
         "Light is an AI-native accounting platform that bundles its card and spend features with the ledger. A bundle is a packaging choice, and packaging is a different thing from compatibility.",
@@ -85,7 +91,7 @@
       "uses_light_name_in_ad_copy": false,
       "uses_light_logo_or_screenshots": false,
       "cd_grounds": "possible",
-      "reasoning": "Post is built around Light's name (title, a 'Cledara vs Light' table, FAQ) and implies an incompatibility rumour comes from how Light is sold. It makes unsourced claims about Light's packaging and pricing and anonymous customer claims of slower implementations and features 'still developing', though the tone is otherwise complimentary. The full screenshot was not reviewed for logo use; the hero image is a generic light bulb per its alt text.",
+      "reasoning": "Post is built around Light's name (title, a 'Cledara vs Light' table, FAQ) and implies an incompatibility rumour comes from how Light is sold. It makes unsourced claims about Light's packaging and pricing and anonymous customer claims of slower implementations and features 'still developing', though the tone is otherwise complimentary. The full screenshot was not reviewed for logo use; the hero image is a generic light bulb per its alt text. Rechecked 2026-12-26: article text unchanged (only the related-posts footer differs). A second Cledara post, 'Cledara Works With Every Accounting Platform and ERP', names Light in passing with no comparison and is not recorded.",
       "needs_light_confirmation": true,
       "claims_to_confirm": [
         "Customers tell us the bundle is not broken out by line item, and that you cannot buy one part without the other.",
@@ -95,7 +101,8 @@
       ],
       "evidence": [
         "competitor-watch/evidence/2026-12-03/cledara-does-cledara-work-with-light.png",
-        "competitor-watch/evidence/2026-12-03/cledara-does-cledara-work-with-light.txt"
+        "competitor-watch/evidence/2026-12-03/cledara-does-cledara-work-with-light.txt",
+        "competitor-watch/evidence/2026-12-26/cledara-does-cledara-work-with-light.txt"
       ]
     },
     {
@@ -106,8 +113,8 @@
       "url": "https://www.cloudmaven.com/digital-solutions/everest-systems/ai-native-erp-systems-compared",
       "title": "AI-Native ERP Systems, Compared | Cloudmaven",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "status": "new",
+      "last_seen": "2026-12-26",
+      "status": "live",
       "claims_about_light": [
         "Rillet, Campfire, Light and Lensing all call themselves AI-native.",
         "HQ / Founded London / Copenhagen · Founded 2022",
@@ -120,7 +127,7 @@
       "uses_light_name_in_ad_copy": false,
       "uses_light_logo_or_screenshots": false,
       "cd_grounds": "possible",
-      "reasoning": "Attributes to Light a self-description ('Not an ERP at all') that may be outdated or misattributed, and states without a source that Light does not convincingly address DACH requirements. Scope caveat: cloudmaven.com is a consultancy that sells Lensing and NetSuite, not a competitor-owned domain. Kept and flagged as a reseller page.",
+      "reasoning": "Attributes to Light a self-description ('Not an ERP at all') that may be outdated or misattributed, and states without a source that Light does not convincingly address DACH requirements. Scope caveat: cloudmaven.com is a consultancy that sells Lensing and NetSuite, not a competitor-owned domain. Kept and flagged as a reseller page. Rechecked 2026-12-26: body text unchanged; the browser title now reads 'AI-Native ERP Compared: Rillet, Campfire, Light, Lensing', which puts Light's name in the page title. UK English, French and German copies of the page exist and are recorded as separate cases.",
       "needs_light_confirmation": true,
       "claims_to_confirm": [
         "Self-description Not an ERP at all, but a “Smart financial platform”",
@@ -130,7 +137,8 @@
       ],
       "evidence": [
         "competitor-watch/evidence/2026-12-03/lensing-cloudmaven-ai-native-erp-compared.png",
-        "competitor-watch/evidence/2026-12-03/lensing-cloudmaven-ai-native-erp-compared.txt"
+        "competitor-watch/evidence/2026-12-03/lensing-cloudmaven-ai-native-erp-compared.txt",
+        "competitor-watch/evidence/2026-12-26/cloudmaven-ai-native-erp-compared.txt"
       ]
     },
     {
@@ -141,15 +149,15 @@
       "url": "https://www.linkedin.com/ad-library/detail/1389311236",
       "title": "Silicon Valley Bank just released its CFO report, and Rillet was named a top AI tool delivering real value in finance.",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "status": "new",
+      "last_seen": "2026-12-26",
+      "status": "live",
       "claims_about_light": [
         "We’re the only ERP in a category dominated by names like Claude and ChatGPT."
       ],
       "uses_light_name_in_ad_copy": false,
       "uses_light_logo_or_screenshots": true,
       "cd_grounds": "possible",
-      "reasoning": "Sponsored post paid for by Rillet that reproduces a third-party SVB market map. Light's logo appears in the Finance column under 'Also Cited' while Rillet sits in 'Notable'. The ad text never names Light, but 'We’re the only ERP' is arguably misleading because the same column shows Light and Campfire. Weak case: the logo use is incidental and the chart is third-party.",
+      "reasoning": "Sponsored post paid for by Rillet that reproduces a third-party SVB market map. Light's logo appears in the Finance column under 'Also Cited' while Rillet sits in 'Notable'. The ad text never names Light, but 'We’re the only ERP' is arguably misleading because the same column shows Light and Campfire. Weak case: the logo use is incidental and the chart is third-party. Rechecked 2026-12-26: the ad is still in the LinkedIn Ad Library with the same text.",
       "needs_light_confirmation": true,
       "claims_to_confirm": [
         "We’re the only ERP in a category dominated by names like Claude and ChatGPT."
@@ -157,7 +165,537 @@
       "evidence": [
         "competitor-watch/evidence/2026-12-03/rillet-linkedin-ad-1389311236.png",
         "competitor-watch/evidence/2026-12-03/rillet-linkedin-ad-1389311236-image-crop-4x.png",
-        "competitor-watch/evidence/2026-12-03/rillet-linkedin-ad-1389311236.txt"
+        "competitor-watch/evidence/2026-12-03/rillet-linkedin-ad-1389311236.txt",
+        "competitor-watch/evidence/2026-12-26/rillet-linkedin-ad-1389311236.txt"
+      ]
+    },
+    {
+      "id": "dualentry.com/versus/dualentry-vs-light",
+      "competitor": "DualEntry",
+      "type": "comparison_page",
+      "platform": "website",
+      "url": "https://www.dualentry.com/versus/dualentry-vs-light",
+      "title": "Light ERP Alternative: DualEntry vs Light AI ERP | DualEntry",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "status": "new",
+      "claims_about_light": [
+        "DualEntry vs Light accounting software: feature comparison",
+        "Sandbox on your own data before you sign",
+        "Full QuickBooks or Xero history migrated the next day",
+        "Implementation included at $0",
+        "Multi-book accounting, live today",
+        "CLI for scripts and AI agents",
+        "Webhooks for real-time integrations",
+        "Rescue Fund for your current ERP contract",
+        "Nine reasons finance leaders choose",
+        "DualEntry over Light",
+        "From a sandbox on day one to multi-book accounting and a CLI, this is where DualEntry goes further than Light.",
+        "Light quotes implementation at a fixed price, lists Multibook as coming soon and says its API has no webhooks (Light, 2026).",
+        "Light lists Multibook as coming soon (Light, 2026).",
+        "Light's developer documentation lists no CLI and says its API has no webhooks (Light, 2026).",
+        "Light describes a guided dry run with your chart of accounts, balances and open items as step one of its migration (Light, 2026).",
+        "Light says opening balances and open items are in place for go-live and historical transactions can follow (Light, 2026).",
+        "Light says four weeks for simpler setups and about twelve for groups with many entities and integrations, both at a fixed price (Light, 2026).",
+        "Light's standard terms renew each service period automatically and ask for three months' written notice (Light Terms of Service, 2026), so check your Light ERP renewal date early.",
+        "Light takes the opposite approach: its own comparison page says you do not keep your card and expense tools, because the Light platform issues the cards itself (Light, 2026).",
+        "Light's MCP server acts for the signed-in person and its tools include approve (Light, 2026).",
+        "DualEntry is rated 4.9 out of 5 on G2 from 124 reviews, and Light is rated 4.4 from 69 (G2, December 2026). In G2's side-by-side comparison, reviewers score DualEntry higher in every category, including ease of setup at 9.5 against 8.5 and ease of use at 9.3 against 8.7.",
+        "Neither company publishes a full price list."
+      ],
+      "uses_light_name_in_ad_copy": false,
+      "uses_light_logo_or_screenshots": false,
+      "cd_grounds": "strong",
+      "reasoning": "New since 2026-12-03 (the URL returned 404 then). It is in DualEntry's sitemap, is linked from the /versus hub card that carries Light's logo, and is the likely landing page for the 'DualEntry vs Light' sitelink in DualEntry's Google ad. A 16-row feature table has a LIGHT column; the first seven rows quoted above (sandbox, next-day migration, $0 implementation, multi-book, CLI, webhooks, Rescue Fund) show a red cross for Light with the icon alt text 'Not included', and the other nine rows show Light as included. Graded strong because at least one of these looks false today: Light's public API documentation at light.inc/docs has a Webhooks section ('Receive signed HTTP notifications when sales invoices, customer credits, contracts, customers or products change'), while the page says Light's API 'has no webhooks' and marks webhooks as not included. The other claims cite only '(Light, 2026)' with no link, and three rows (next-day migration, $0 implementation, Rescue Fund) are DualEntry's own offers presented as features Light lacks. Several statements do match Light's own comparison page as read today (fixed-price implementation, four and twelve week timelines, cards issued by Light). Light is named in text only; no Light logo or screenshot on this page. The reported '$150 for taking a demo' offer and the unlisted copy at /competitors-v3/dualentry-vs-light were not found: that URL returns 404 and /competitors/dualentry-vs-light redirects here.",
+      "needs_light_confirmation": true,
+      "claims_to_confirm": [
+        "Webhooks for real-time integrations",
+        "Light's developer documentation lists no CLI and says its API has no webhooks (Light, 2026).",
+        "Multi-book accounting, live today",
+        "Light lists Multibook as coming soon (Light, 2026).",
+        "Sandbox on your own data before you sign",
+        "CLI for scripts and AI agents",
+        "Light's standard terms renew each service period automatically and ask for three months' written notice (Light Terms of Service, 2026), so check your Light ERP renewal date early.",
+        "Light's MCP server acts for the signed-in person and its tools include approve (Light, 2026).",
+        "DualEntry is rated 4.9 out of 5 on G2 from 124 reviews, and Light is rated 4.4 from 69 (G2, December 2026). In G2's side-by-side comparison, reviewers score DualEntry higher in every category, including ease of setup at 9.5 against 8.5 and ease of use at 9.3 against 8.7."
+      ],
+      "evidence": [
+        "competitor-watch/evidence/2026-12-26/dualentry-versus-dualentry-vs-light.png",
+        "competitor-watch/evidence/2026-12-26/dualentry-versus-dualentry-vs-light-table.png",
+        "competitor-watch/evidence/2026-12-26/dualentry-versus-dualentry-vs-light.txt",
+        "competitor-watch/evidence/2026-12-26/reference-light-docs-webhooks.txt",
+        "competitor-watch/evidence/2026-12-26/dualentry-competitors-v3-dualentry-vs-light-404.txt"
+      ]
+    },
+    {
+      "id": "cloudmaven.com/en-uk/digital-solutions/everest-systems/ai-native-erp-systems-compared",
+      "competitor": "Cloudmaven (reseller of Lensing, formerly Everest)",
+      "type": "comparison_page",
+      "platform": "website",
+      "url": "https://www.cloudmaven.com/en-uk/digital-solutions/everest-systems/ai-native-erp-systems-compared",
+      "title": "AI-Native ERP Systems, Compared | Cloudmaven UK",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "status": "new",
+      "claims_about_light": [
+        "Rillet, Campfire, Light and Lensing all call themselves AI-native.",
+        "London / Copenhagen · Founded 2022",
+        "$43M+ · Balderton",
+        "Not an ERP at all, but a “Smart financial platform”",
+        "The strongest European challenger, built multi-entity from day one.",
+        "Rillet, Campfire and Light each position themselves narrower on purpose (accounting, billing, or payments). Lensing is the only one of the four setting out to be a full ERP.",
+        "Native IFRS 15 and ASC 606 support, a German co-founding team, and a stated ambition toward GoBD compliance set Lensing apart from the other three, none of which convincingly address DACH requirements today."
+      ],
+      "uses_light_name_in_ad_copy": false,
+      "uses_light_logo_or_screenshots": false,
+      "cd_grounds": "possible",
+      "reasoning": "UK English copy of the Cloudmaven comparison page already on file (cloudmaven.com/digital-solutions/everest-systems/ai-native-erp-systems-compared), found in Cloudmaven's sitemap. Same structure and the same claims: it attributes to Light a self-description as not an ERP, says Light positions itself narrower than a full ERP, and says without a source that the other three vendors do not convincingly address DACH requirements. Scope caveat as for the original: cloudmaven.com is a consultancy that sells Lensing and NetSuite, not a competitor-owned domain. No Light logo or screenshot.",
+      "needs_light_confirmation": true,
+      "claims_to_confirm": [
+        "Not an ERP at all, but a “Smart financial platform”",
+        "Rillet, Campfire and Light each position themselves narrower on purpose (accounting, billing, or payments).",
+        "none of which convincingly address DACH requirements today",
+        "London / Copenhagen · Founded 2022"
+      ],
+      "evidence": [
+        "competitor-watch/evidence/2026-12-26/cloudmaven-en-uk-ai-native-erp-compared.png",
+        "competitor-watch/evidence/2026-12-26/cloudmaven-en-uk-ai-native-erp-compared.txt"
+      ]
+    },
+    {
+      "id": "cloudmaven.com/fr-fr/digital-solutions/everest-systems/ai-native-erp-systems-compared",
+      "competitor": "Cloudmaven (reseller of Lensing, formerly Everest)",
+      "type": "comparison_page",
+      "platform": "website",
+      "url": "https://www.cloudmaven.com/fr-fr/digital-solutions/everest-systems/ai-native-erp-systems-compared",
+      "title": "Comparaison des ERP conçus autour de l’IA | Cloudmaven",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "status": "new",
+      "claims_about_light": [
+        "Rillet, Campfire, Light et Lensing se disent conçus autour de l’IA.",
+        "Londres / Copenhague · Fondation en 2022",
+        "Plus de 43 M$ · Balderton",
+        "Une « plateforme financière intelligente », plutôt qu’un ERP",
+        "Le concurrent européen le plus solide, conçu pour le multi-sociétés dès l’origine.",
+        "Rillet, Campfire et Light ciblent volontairement un périmètre plus restreint : comptabilité, facturation ou paiements. Lensing est le seul des quatre à viser un ERP complet.",
+        "La prise en charge native d’IFRS 15 et d’ASC 606, une équipe de cofondateurs allemands et l’ambition déclarée de conformité GoBD distinguent Lensing des trois autres, qui ne répondent pas aujourd’hui de façon convaincante aux besoins DACH."
+      ],
+      "uses_light_name_in_ad_copy": false,
+      "uses_light_logo_or_screenshots": false,
+      "cd_grounds": "possible",
+      "reasoning": "French copy of the Cloudmaven comparison page already on file (cloudmaven.com/digital-solutions/everest-systems/ai-native-erp-systems-compared), found in Cloudmaven's sitemap. Same structure and the same claims in translation (quotes are in French as published): it attributes to Light a self-description as not an ERP, says Light positions itself narrower than a full ERP, and says without a source that the other three vendors do not convincingly address DACH requirements. Scope caveat as for the original: cloudmaven.com is a consultancy that sells Lensing and NetSuite, not a competitor-owned domain. No Light logo or screenshot.",
+      "needs_light_confirmation": true,
+      "claims_to_confirm": [
+        "Une « plateforme financière intelligente », plutôt qu’un ERP",
+        "Rillet, Campfire et Light ciblent volontairement un périmètre plus restreint : comptabilité, facturation ou paiements.",
+        "qui ne répondent pas aujourd’hui de façon convaincante aux besoins DACH",
+        "Londres / Copenhague · Fondation en 2022"
+      ],
+      "evidence": [
+        "competitor-watch/evidence/2026-12-26/cloudmaven-fr-fr-ai-native-erp-compared.png",
+        "competitor-watch/evidence/2026-12-26/cloudmaven-fr-fr-ai-native-erp-compared.txt"
+      ]
+    },
+    {
+      "id": "cloudmaven.com/de-de/digitale-loesungen/everest-systems/vergleich-ki-nativer-erp-systeme",
+      "competitor": "Cloudmaven (reseller of Lensing, formerly Everest)",
+      "type": "comparison_page",
+      "platform": "website",
+      "url": "https://www.cloudmaven.com/de-de/digitale-loesungen/everest-systems/vergleich-ki-nativer-erp-systeme",
+      "title": "Vergleich KI-nativer ERP-Systeme | Cloudmaven",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "status": "new",
+      "claims_about_light": [
+        "Rillet, Campfire, Light und Lensing bezeichnen sich alle als KI-nativ.",
+        "London / Kopenhagen · Gegründet 2022",
+        "Über 43 Mio. US-Dollar · Balderton",
+        "Kein ERP, sondern eine „intelligente Finanzplattform“.",
+        "Der stärkste europäische Herausforderer, von Anfang an für mehrere Gesellschaften ausgelegt.",
+        "Rillet, Campfire und Light beschränken sich bewusst auf Buchhaltung, Abrechnung oder Zahlungsprozesse. Lensing ist das einzige der vier Systeme mit dem Anspruch, eine vollständige ERP-Lösung zu sein.",
+        "Native Unterstützung für IFRS 15 und ASC 606, deutsche Mitgründer und das erklärte Ziel der GoBD-Konformität unterscheiden Lensing von den anderen drei Anbietern, die die Anforderungen des DACH-Marktes derzeit nicht überzeugend abdecken."
+      ],
+      "uses_light_name_in_ad_copy": false,
+      "uses_light_logo_or_screenshots": false,
+      "cd_grounds": "possible",
+      "reasoning": "German copy of the Cloudmaven comparison page already on file (cloudmaven.com/digital-solutions/everest-systems/ai-native-erp-systems-compared), found in Cloudmaven's sitemap. Same structure and the same claims in translation (quotes are in German as published): it attributes to Light a self-description as not an ERP, says Light positions itself narrower than a full ERP, and says without a source that the other three vendors do not convincingly address DACH requirements. Scope caveat as for the original: cloudmaven.com is a consultancy that sells Lensing and NetSuite, not a competitor-owned domain. No Light logo or screenshot. This copy targets the German market, where the DACH claim matters most.",
+      "needs_light_confirmation": true,
+      "claims_to_confirm": [
+        "Kein ERP, sondern eine „intelligente Finanzplattform“.",
+        "Rillet, Campfire und Light beschränken sich bewusst auf Buchhaltung, Abrechnung oder Zahlungsprozesse.",
+        "die die Anforderungen des DACH-Marktes derzeit nicht überzeugend abdecken",
+        "London / Kopenhagen · Gegründet 2022"
+      ],
+      "evidence": [
+        "competitor-watch/evidence/2026-12-26/cloudmaven-de-de-vergleich-ki-nativer-erp-systeme.png",
+        "competitor-watch/evidence/2026-12-26/cloudmaven-de-de-vergleich-ki-nativer-erp-systeme.txt"
+      ]
+    },
+    {
+      "id": "google_ads_transparency:CR09206213925975097345",
+      "competitor": "Campfire",
+      "type": "search_ad",
+      "platform": "google_ads_transparency",
+      "url": "https://adstransparency.google.com/advertiser/AR06749285477800476673/creative/CR09206213925975097345?region=anywhere",
+      "title": "Campfire: The AI-Native ERP - Stop Wrestling With Your ERP",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "status": "new",
+      "claims_about_light": [
+        "Best Light ERP Alternative"
+      ],
+      "uses_light_name_in_ad_copy": true,
+      "uses_light_logo_or_screenshots": false,
+      "cd_grounds": "possible",
+      "reasoning": "Paid Google search ad by Campfire Software, Inc. (display URL www.campfire.ai) with a sitelink reading 'Best Light ERP Alternative'. Google lists it as first shown 2026-11-01 and last shown 2026-12-26, one variation. Light's name is in the ad copy only as a sitelink, not in the headline or description, and the ad says nothing else about Light, so this is graded possible: an unsupported 'best alternative' superlative next to Light's brand term. 'Light ERP' is read as Light the company; it could in theory mean a lightweight ERP. The sitelink's landing page is not exposed and no Light page was found on campfire.ai. Ad text was read from Google's creative image. The 2026-12-03 sweep missed this ad because it read only part of Campfire's list.",
+      "needs_light_confirmation": true,
+      "claims_to_confirm": [
+        "Whether 'Best Light ERP Alternative' refers to Light (light.inc), and whether Light has seen this ad or its landing page on its own brand searches"
+      ],
+      "evidence": [
+        "competitor-watch/evidence/2026-12-26/campfire-google_ads_transparency-CR09206213925975097345.png",
+        "competitor-watch/evidence/2026-12-26/campfire-google_ads_transparency-CR09206213925975097345-creative.png",
+        "competitor-watch/evidence/2026-12-26/campfire-google_ads_transparency-CR09206213925975097345.txt"
+      ]
+    },
+    {
+      "id": "agent-f.ai/compare/agent-f-vs-light-erp.html",
+      "competitor": "Agent F",
+      "type": "comparison_page",
+      "platform": "website",
+      "url": "https://agent-f.ai/compare/agent-f-vs-light-erp.html",
+      "title": "Light ERP vs Agent F (2026): AI-Native ERP Compared | Agent F",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "status": "new",
+      "claims_about_light": [
+        "For a German or European company that is growing and wants to move fast, Agent F is the better choice than Light ERP.",
+        "Light describes itself as an agentic ERP for multi-entity finance teams.",
+        "An ERP for finance; stock through an app",
+        "Inventory app; no production or POS",
+        "Continuous consolidation; multiple books coming soon",
+        "Forecasts and cash runway through apps",
+        "HGB reporting; GoBD and DATEV exports through an app",
+        "Light is built as an ERP for finance, with stock through an app and no production module.",
+        "at Light, the BWA and the DATEV and GoBD exports come through apps from its App Store.",
+        "at Light, your finance team changes workflows and configuration in the product.",
+        "Light is headquartered in Denmark and hosts on AWS in the EU.",
+        "Light's agents work within instructions the user writes, such as 'ask me before posting anything over €10,000'.",
+        "Where Light is strong: one agentic ledger for every entity, currency, card, bill and invoice, and company cards it issues for employees and vendors.",
+        "How do you switch from Light ERP to Agent F?"
+      ],
+      "uses_light_name_in_ad_copy": false,
+      "uses_light_logo_or_screenshots": false,
+      "cd_grounds": "possible",
+      "reasoning": "Dedicated 'Light ERP vs Agent F' comparison page by Agent F GmbH (Berlin), a competing AI-native ERP, dated 1 December 2026, with a side-by-side table, a 'better choice than Light ERP' conclusion and a 'switch from Light' section. The page carries a disclosure that Agent F publishes it, says its statements about Light come from Light's own website as read on 1 December 2026, and ends with 'Light is a trademark of its owner, and Agent F is not affiliated with Light' plus a correction contact. Light is named in text and in the header graphic as plain text; no Light logo or product screenshot. Graded possible, not strong: the claims are specific and sourced to Light's site, but they are feature-gap claims Light must check, and the page targets Light's brand term 'Light ERP alternative'.",
+      "needs_light_confirmation": true,
+      "claims_to_confirm": [
+        "Inventory app; no production or POS",
+        "Continuous consolidation; multiple books coming soon",
+        "HGB reporting; GoBD and DATEV exports through an app",
+        "at Light, the BWA and the DATEV and GoBD exports come through apps from its App Store.",
+        "Light's agents work within instructions the user writes, such as 'ask me before posting anything over €10,000'.",
+        "Light is headquartered in Denmark and hosts on AWS in the EU."
+      ],
+      "evidence": [
+        "competitor-watch/evidence/2026-12-26/agentf-compare-agent-f-vs-light-erp.png",
+        "competitor-watch/evidence/2026-12-26/agentf-compare-agent-f-vs-light-erp.txt"
+      ]
+    },
+    {
+      "id": "agent-f.ai/compare/de/agent-f-vs-light-erp.html",
+      "competitor": "Agent F",
+      "type": "comparison_page",
+      "platform": "website",
+      "url": "https://agent-f.ai/compare/de/agent-f-vs-light-erp.html",
+      "title": "Light ERP vs Agent F (2026): KI-natives ERP im Vergleich | Agent F",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "status": "new",
+      "claims_about_light": [
+        "Für ein deutsches oder europäisches Unternehmen, das wächst und schnell vorankommen will, ist Agent F die bessere Wahl als Light ERP.",
+        "Light beschreibt sich selbst als agentisches ERP für Finanzteams mit mehreren Gesellschaften.",
+        "Ein ERP für Finanzen; Lager über eine App",
+        "Inventory-App; keine Produktion und kein Kassensystem",
+        "Agenten handeln nach Anweisungen, die der Nutzer schreibt"
+      ],
+      "uses_light_name_in_ad_copy": false,
+      "uses_light_logo_or_screenshots": false,
+      "cd_grounds": "possible",
+      "reasoning": "German copy of agent-f.ai/compare/agent-f-vs-light-erp.html with the same table and conclusion (quotes are in German as published). It carries the same disclosure, source note and non-affiliation statement in German. Graded possible on the same basis as the English page; aimed at German buyers.",
+      "needs_light_confirmation": true,
+      "claims_to_confirm": [
+        "Inventory-App; keine Produktion und kein Kassensystem",
+        "Ein ERP für Finanzen; Lager über eine App"
+      ],
+      "evidence": [
+        "competitor-watch/evidence/2026-12-26/agentf-compare-de-agent-f-vs-light-erp.png",
+        "competitor-watch/evidence/2026-12-26/agentf-compare-de-agent-f-vs-light-erp.txt"
+      ]
+    },
+    {
+      "id": "agent-f.ai/alternatives/light-erp-alternative.html",
+      "competitor": "Agent F",
+      "type": "landing_page",
+      "platform": "website",
+      "url": "https://agent-f.ai/alternatives/light-erp-alternative.html",
+      "title": "Light ERP Alternative (2026): AI-Native ERP for German SMEs | Agent F",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "status": "new",
+      "claims_about_light": [
+        "Light ERP alternative: the AI-native ERP configured around how you work",
+        "Why do companies look for a Light ERP alternative?",
+        "At Light, your finance team changes workflows and configuration in the product.",
+        "AI that posts on its own below a limit",
+        "Light's agents work within instructions the user writes, such as 'ask me before posting anything over €10,000'.",
+        "Light handles stock through an Inventory app and has no production or point-of-sale module.",
+        "Data hosted outside Germany",
+        "Light is based in Denmark and hosts on AWS in the EU.",
+        "For a German or European company that is growing and wants to move fast, Agent F is the stronger Light ERP alternative: it adds orders, purchasing and stock to the finance core on one data model, has DATEV, the BWA and XRechnung in the product rather than in add-on apps, and hosts your data in Frankfurt.",
+        "A switch from Light is a data move: your structure comes across, and Agent F is configured around your workflows before you go live."
+      ],
+      "uses_light_name_in_ad_copy": false,
+      "uses_light_logo_or_screenshots": false,
+      "cd_grounds": "possible",
+      "reasoning": "'Light ERP alternative' landing page by Agent F with a section on why companies leave Light and a 'switch from Light' process. The headings 'AI that posts on its own below a limit' and 'Data hosted outside Germany' frame Light's product negatively; the second sits beside the statement that Light hosts on AWS in the EU. The page carries a disclosure that Agent F publishes it, says its statements about Light come from Light's own website as read on 1 December 2026, and ends with 'Light is a trademark of its owner, and Agent F is not affiliated with Light' plus a correction contact. Light is named in text and in the header graphic as plain text; no Light logo or product screenshot. Graded possible, not strong: the claims are specific and sourced to Light's site, but they are feature-gap claims Light must check, and the page targets Light's brand term 'Light ERP alternative'.",
+      "needs_light_confirmation": true,
+      "claims_to_confirm": [
+        "AI that posts on its own below a limit",
+        "Light handles stock through an Inventory app and has no production or point-of-sale module.",
+        "Data hosted outside Germany",
+        "Light is based in Denmark and hosts on AWS in the EU."
+      ],
+      "evidence": [
+        "competitor-watch/evidence/2026-12-26/agentf-alternatives-light-erp-alternative.png",
+        "competitor-watch/evidence/2026-12-26/agentf-alternatives-light-erp-alternative.txt"
+      ]
+    },
+    {
+      "id": "agent-f.ai/alternatives/de/light-erp-alternative.html",
+      "competitor": "Agent F",
+      "type": "landing_page",
+      "platform": "website",
+      "url": "https://agent-f.ai/alternatives/de/light-erp-alternative.html",
+      "title": "Light ERP Alternative (2026): KI-natives ERP für den Mittelstand | Agent F",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "status": "new",
+      "claims_about_light": [
+        "Warum suchen Unternehmen eine Light ERP Alternative?",
+        "Bei Light ändert Ihr Finanzteam Abläufe und Konfiguration selbst im Produkt.",
+        "Die Agenten von Light arbeiten nach Anweisungen, die der Nutzer schreibt, etwa „frag mich, bevor du etwas über 10.000 € buchst“.",
+        "Light führt den Lagerbestand über eine Inventory-App und hat kein Modul für Produktion oder Kassensysteme.",
+        "Light hat seinen Sitz in Dänemark und hostet auf AWS in der EU.",
+        "Ein Wechsel von Light ist ein Datenumzug: Ihre Struktur wird übernommen, und Agent F wird vor dem Start nach Ihren Abläufen eingerichtet."
+      ],
+      "uses_light_name_in_ad_copy": false,
+      "uses_light_logo_or_screenshots": false,
+      "cd_grounds": "possible",
+      "reasoning": "German copy of agent-f.ai/alternatives/light-erp-alternative.html (quotes are in German as published), with the same disclosure and non-affiliation statement. Graded possible on the same basis as the English page.",
+      "needs_light_confirmation": true,
+      "claims_to_confirm": [
+        "Light führt den Lagerbestand über eine Inventory-App und hat kein Modul für Produktion oder Kassensysteme.",
+        "Light hat seinen Sitz in Dänemark und hostet auf AWS in der EU."
+      ],
+      "evidence": [
+        "competitor-watch/evidence/2026-12-26/agentf-alternatives-de-light-erp-alternative.png",
+        "competitor-watch/evidence/2026-12-26/agentf-alternatives-de-light-erp-alternative.txt"
+      ]
+    },
+    {
+      "id": "agent-f.ai/alternatives/best-light-erp-alternatives.html",
+      "competitor": "Agent F",
+      "type": "blog_post",
+      "platform": "website",
+      "url": "https://agent-f.ai/alternatives/best-light-erp-alternatives.html",
+      "title": "Best Light ERP Alternatives (2027): 5 ERPs Compared | Agent F",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "status": "new",
+      "claims_about_light": [
+        "The best Light ERP alternatives in 2027 are Agent F, Microsoft Dynamics 365 Business Central, Oracle NetSuite, Rillet and Campfire.",
+        "For a German or European company that is growing and wants to move fast, Agent F is the strongest of the five",
+        "Light describes itself as an agentic ERP for multi-entity finance teams. A real alternative should match that finance core and cover what sits around it:",
+        "What is the best alternative to Light ERP?",
+        "Is there a Light alternative built in Germany?"
+      ],
+      "uses_light_name_in_ad_copy": false,
+      "uses_light_logo_or_screenshots": false,
+      "cd_grounds": "possible",
+      "reasoning": "Listicle by Agent F that ranks itself first among 'the best Light ERP alternatives'. It makes almost no factual statements about Light; the issue is the self-awarded 'best' and 'strongest of the five' ranking on Light's brand term, published by the vendor it ranks first. The page discloses that Agent F publishes it and is one of the products compared, and carries the non-affiliation statement. No Light logo or screenshot.",
+      "needs_light_confirmation": false,
+      "claims_to_confirm": [],
+      "evidence": [
+        "competitor-watch/evidence/2026-12-26/agentf-alternatives-best-light-erp-alternatives.png",
+        "competitor-watch/evidence/2026-12-26/agentf-alternatives-best-light-erp-alternatives.txt"
+      ]
+    },
+    {
+      "id": "agent-f.ai/alternatives/de/best-light-erp-alternatives.html",
+      "competitor": "Agent F",
+      "type": "blog_post",
+      "platform": "website",
+      "url": "https://agent-f.ai/alternatives/de/best-light-erp-alternatives.html",
+      "title": "Light ERP Alternativen (2027): 5 ERP-Systeme im Vergleich | Agent F",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "status": "new",
+      "claims_about_light": [
+        "Die besten Light ERP Alternativen 2027 sind Agent F, Microsoft Dynamics 365 Business Central, Oracle NetSuite, Rillet und Campfire.",
+        "Light beschreibt sich selbst als agentisches ERP für Finanzteams mit mehreren Gesellschaften.",
+        "Was ist die beste Alternative zu Light ERP?",
+        "Gibt es eine Light Alternative aus Deutschland?"
+      ],
+      "uses_light_name_in_ad_copy": false,
+      "uses_light_logo_or_screenshots": false,
+      "cd_grounds": "possible",
+      "reasoning": "German copy of agent-f.ai/alternatives/best-light-erp-alternatives.html (quotes are in German as published). Same self-ranking on Light's brand term, same disclosure and non-affiliation statement.",
+      "needs_light_confirmation": false,
+      "claims_to_confirm": [],
+      "evidence": [
+        "competitor-watch/evidence/2026-12-26/agentf-alternatives-de-best-light-erp-alternatives.png",
+        "competitor-watch/evidence/2026-12-26/agentf-alternatives-de-best-light-erp-alternatives.txt"
+      ]
+    },
+    {
+      "id": "agent-f.ai/alternatives/best-dualentry-alternatives.html",
+      "competitor": "Agent F",
+      "type": "blog_post",
+      "platform": "website",
+      "url": "https://agent-f.ai/alternatives/best-dualentry-alternatives.html",
+      "title": "Best DualEntry Alternatives (2027): 5 AI-Native ERPs Compared | Agent F (one of 9 Agent F listicles with a Light entry, plus German copies)",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "status": "new",
+      "claims_about_light": [
+        "The best DualEntry alternatives in 2027 are Agent F, Rillet, Campfire, Light ERP and Oracle NetSuite.",
+        "Rillet, Campfire and Light are AI-native ERPs centred on the ledger; NetSuite is a broad suite.",
+        "Light\tConfigured in the product by your finance team\tOne ledger for every entity\tInventory app; no production or POS\tGoBD and DATEV exports through an app\tNot published",
+        "Watch out for: stock runs through an app, with no production or point-of-sale module.",
+        "Light suits multi-entity finance teams that want to change workflows and configuration themselves in the product.",
+        "Light exports DATEV files through an app, and NetSuite reaches DATEV through a third-party connector.",
+        "Light ERP\tBudgets and forecasts through an app\tOne ledger for all entities\tInventory app; no production or POS\tGoBD and DATEV exports through an app\tNot published"
+      ],
+      "uses_light_name_in_ad_copy": false,
+      "uses_light_logo_or_screenshots": false,
+      "cd_grounds": "none",
+      "reasoning": "One record for a templated set of Agent F listicles in which Light is one of five entries, always ranked below Agent F. The same Light row and 'watch out for' line appear on nine English pages and their nine German copies under agent-f.ai/alternatives/ and agent-f.ai/alternatives/de/: best-dualentry-alternatives.html, best-campfire-erp-alternatives.html, best-rillet-alternatives.html, best-lensing-ai-alternatives.html, best-numeric-accounting-alternatives.html, best-puzzle-accounting-alternatives.html, best-stacks-ai-alternatives.html, best-erpclaw-alternatives.html, best-agicap-alternatives.html. The first six quotes are from the DualEntry listicle; the last is the Light row of the Agicap listicle. Graded none: Light is described briefly and in neutral terms, with the same sourced feature notes as Agent F's dedicated Light pages (recorded separately and graded possible). The grade follows those pages if Light finds the feature notes false. Page text for all 18 is saved; no screenshots were kept for the 17 sibling pages to keep the evidence folder small.",
+      "needs_light_confirmation": true,
+      "claims_to_confirm": [
+        "Watch out for: stock runs through an app, with no production or point-of-sale module.",
+        "Light exports DATEV files through an app, and NetSuite reaches DATEV through a third-party connector."
+      ],
+      "evidence": [
+        "competitor-watch/evidence/2026-12-26/agentf-best-dualentry-alternatives.txt",
+        "competitor-watch/evidence/2026-12-26/agentf-best-campfire-erp-alternatives.txt",
+        "competitor-watch/evidence/2026-12-26/agentf-best-rillet-alternatives.txt",
+        "competitor-watch/evidence/2026-12-26/agentf-best-lensing-ai-alternatives.txt",
+        "competitor-watch/evidence/2026-12-26/agentf-best-numeric-accounting-alternatives.txt",
+        "competitor-watch/evidence/2026-12-26/agentf-best-puzzle-accounting-alternatives.txt",
+        "competitor-watch/evidence/2026-12-26/agentf-best-stacks-ai-alternatives.txt",
+        "competitor-watch/evidence/2026-12-26/agentf-best-erpclaw-alternatives.txt",
+        "competitor-watch/evidence/2026-12-26/agentf-best-agicap-alternatives.txt",
+        "competitor-watch/evidence/2026-12-26/agentf-de-best-dualentry-alternatives.txt",
+        "competitor-watch/evidence/2026-12-26/agentf-de-best-campfire-erp-alternatives.txt",
+        "competitor-watch/evidence/2026-12-26/agentf-de-best-rillet-alternatives.txt",
+        "competitor-watch/evidence/2026-12-26/agentf-de-best-lensing-ai-alternatives.txt",
+        "competitor-watch/evidence/2026-12-26/agentf-de-best-numeric-accounting-alternatives.txt",
+        "competitor-watch/evidence/2026-12-26/agentf-de-best-puzzle-accounting-alternatives.txt",
+        "competitor-watch/evidence/2026-12-26/agentf-de-best-stacks-ai-alternatives.txt",
+        "competitor-watch/evidence/2026-12-26/agentf-de-best-erpclaw-alternatives.txt",
+        "competitor-watch/evidence/2026-12-26/agentf-de-best-agicap-alternatives.txt"
+      ]
+    },
+    {
+      "id": "accountingseed.com/dualentry-alternatives",
+      "competitor": "Accounting Seed",
+      "type": "blog_post",
+      "platform": "website",
+      "url": "https://www.accountingseed.com/dualentry-alternatives/",
+      "title": "7 DualEntry Alternatives Compared for 2027",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "status": "new",
+      "claims_about_light": [
+        "4. Light (stand-alone, AI-native)",
+        "Where DualEntry still wins: US presence. Light is based in Copenhagen and is still building out its US operations.",
+        "Light runs every entity, country, and currency on one ledger. It supports local GAAP and IFRS books and eliminates intercompany transactions automatically on consolidation.",
+        "Pro tip: Light's strength is global consolidation. For a mostly US business whose billing starts in the CRM, it shares the same trade-off as DualEntry: the customer data lives somewhere else.",
+        "They automate the close well, but your customer data still reaches them through a sync."
+      ],
+      "uses_light_name_in_ad_copy": false,
+      "uses_light_logo_or_screenshots": false,
+      "cd_grounds": "none",
+      "reasoning": "Listicle of DualEntry alternatives by Accounting Seed, a Salesforce-native accounting vendor that ranks itself among the options. Light is entry 4 of 7, described fairly and mostly favourably (multi-entity ledger, local GAAP and IFRS books, cards and spend). The only critical points are that Light 'is still building out its US operations' and that, like other stand-alone ledgers, it receives CRM data through a sync, which is Accounting Seed's general pitch and not a claim aimed at Light. Graded none; logged because it is a competitor-owned page that compares against Light. The same Light section appears on Accounting Seed's DualEntry, Campfire and Rillet alternatives pages, each recorded separately. No Light logo or screenshot.",
+      "needs_light_confirmation": true,
+      "claims_to_confirm": [
+        "Light is based in Copenhagen and is still building out its US operations."
+      ],
+      "evidence": [
+        "competitor-watch/evidence/2026-12-26/accountingseed-dualentry-alternatives.png",
+        "competitor-watch/evidence/2026-12-26/accountingseed-dualentry-alternatives.txt"
+      ]
+    },
+    {
+      "id": "accountingseed.com/campfire-alternatives",
+      "competitor": "Accounting Seed",
+      "type": "blog_post",
+      "platform": "website",
+      "url": "https://www.accountingseed.com/campfire-alternatives/",
+      "title": "7 Campfire ERP Alternatives Compared for 2027",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "status": "new",
+      "claims_about_light": [
+        "4. Light (stand-alone, AI-native)",
+        "Where Campfire still wins: US presence. Light is based in Copenhagen and is still building out its US operations.",
+        "Light runs every entity, country, and currency on one ledger. It supports local GAAP and IFRS books and eliminates intercompany transactions automatically on consolidation.",
+        "Pro tip: Light's strength is global consolidation. For a mostly US business whose billing starts in the CRM, it shares the same trade-off as Campfire: the customer data lives somewhere else.",
+        "They automate the close well, but your customer data still reaches them through a sync."
+      ],
+      "uses_light_name_in_ad_copy": false,
+      "uses_light_logo_or_screenshots": false,
+      "cd_grounds": "none",
+      "reasoning": "Listicle of Campfire alternatives by Accounting Seed, a Salesforce-native accounting vendor that ranks itself among the options. Light is entry 4 of 7, described fairly and mostly favourably (multi-entity ledger, local GAAP and IFRS books, cards and spend). The only critical points are that Light 'is still building out its US operations' and that, like other stand-alone ledgers, it receives CRM data through a sync, which is Accounting Seed's general pitch and not a claim aimed at Light. Graded none; logged because it is a competitor-owned page that compares against Light. The same Light section appears on Accounting Seed's DualEntry, Campfire and Rillet alternatives pages, each recorded separately. No Light logo or screenshot.",
+      "needs_light_confirmation": true,
+      "claims_to_confirm": [
+        "Light is based in Copenhagen and is still building out its US operations."
+      ],
+      "evidence": [
+        "competitor-watch/evidence/2026-12-26/accountingseed-campfire-alternatives.png",
+        "competitor-watch/evidence/2026-12-26/accountingseed-campfire-alternatives.txt"
+      ]
+    },
+    {
+      "id": "accountingseed.com/rillet-alternatives",
+      "competitor": "Accounting Seed",
+      "type": "blog_post",
+      "platform": "website",
+      "url": "https://www.accountingseed.com/rillet-alternatives/",
+      "title": "7 Rillet Alternatives Compared for 2027",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "status": "new",
+      "claims_about_light": [
+        "4. Light (stand-alone, AI-native)",
+        "Where Rillet still wins: US presence. Light is based in Copenhagen and is still building out its US operations.",
+        "Light runs every entity, country, and currency on one ledger. It supports local GAAP and IFRS books and eliminates intercompany transactions automatically on consolidation.",
+        "Pro tip: Light's strength is global consolidation. For a mostly US business whose billing starts in the CRM, it shares the same trade-off as Rillet: the customer data lives somewhere else.",
+        "They automate the close well, but your customer data still reaches them through a sync."
+      ],
+      "uses_light_name_in_ad_copy": false,
+      "uses_light_logo_or_screenshots": false,
+      "cd_grounds": "none",
+      "reasoning": "Listicle of Rillet alternatives by Accounting Seed, a Salesforce-native accounting vendor that ranks itself among the options. Light is entry 4 of 7, described fairly and mostly favourably (multi-entity ledger, local GAAP and IFRS books, cards and spend). The only critical points are that Light 'is still building out its US operations' and that, like other stand-alone ledgers, it receives CRM data through a sync, which is Accounting Seed's general pitch and not a claim aimed at Light. Graded none; logged because it is a competitor-owned page that compares against Light. The same Light section appears on Accounting Seed's DualEntry, Campfire and Rillet alternatives pages, each recorded separately. No Light logo or screenshot.",
+      "needs_light_confirmation": true,
+      "claims_to_confirm": [
+        "Light is based in Copenhagen and is still building out its US operations."
+      ],
+      "evidence": [
+        "competitor-watch/evidence/2026-12-26/accountingseed-rillet-alternatives.png",
+        "competitor-watch/evidence/2026-12-26/accountingseed-rillet-alternatives.txt"
       ]
     }
   ]

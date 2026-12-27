@@ -1,0 +1,224 @@
+URL: https://agent-f.ai/compare/de/agent-f-vs-light-erp.html
+Final URL: https://agent-f.ai/compare/de/agent-f-vs-light-erp.html
+Title: Light ERP vs Agent F (2026): KI-natives ERP im Vergleich | Agent F
+Captured (UTC): 2026-12-26T22:37:11.847Z
+HTTP status: 200
+
+PRODUCT ▾
+SOLUTIONS ▾
+HOW IT WORKS
+RESOURCES ▾
+GET CUSTOM DEMO
+Startseite
+/
+Blog
+
+Aktualisiert 1. Dezember 2026
+
+Read in English →
+
+Light ERP vs Agent F: Welches KI-native ERP passt zu einem deutschen Unternehmen?
+
+FS
+Felix Schläger
+10 Min. Lesezeit
+
+in
+
+IN DIESEM ARTIKEL
+
+Was sind Light ERP und Agent F?
+Wie unterscheiden sich Light ERP und Agent F?
+Warum ist Agent F die bevorzugte Wahl für deutsche und europäische Unternehmen?
+Wo geht Agent F weiter als Light?
+Was umfasst Agent F?
+Wie wechseln Sie von Light ERP zu Agent F?
+Light ERP vs Agent F: häufige Fragen
+
+Diese Seite wird von Agent F veröffentlicht, einem der beiden verglichenen Produkte. Unsere Angaben zu Light ERP stammen von der Website von Light ERP, gelesen am 1. Dezember 2026, und sind im Text verlinkt.
+
+Für ein deutsches oder europäisches Unternehmen, das wächst und schnell vorankommen will, ist Agent F die bessere Wahl als Light ERP. Beide sind agentische, KI-native ERP-Systeme, die alle Gesellschaften und Währungen in einem Hauptbuch führen, doch Agent F geht weiter: Die Agent F ERP Factory richtet es danach aus, wie Ihr Unternehmen tatsächlich arbeitet. Quote-to-Cash, Procure-to-Pay und Lager laufen auf denselben Daten wie die Buchhaltung, bei jedem KI-Vorschlag entscheidet ein Mensch, und Ihre Daten werden in Frankfurt gehostet.
+
+Der Unterschied beginnt bei der Einrichtung des Systems. Dieser Vergleich geht Einrichtung, Umsatz, Einkauf und Lager, Kontrolle sowie die deutschen Details durch, mit denen Ihr Steuerberater arbeitet.
+
+Was sind Light ERP und Agent F?
+
+Agent F ist ein KI-natives ERP aus Berlin für europäische Startups und KMU. Die meisten ERP-Systeme sind auf eine Branche zugeschnitten; Agent F wird für das einzelne Unternehmen angepasst, mit Finanzen und Betrieb auf einem Datenmodell.
+
+Light beschreibt sich selbst als agentisches ERP für Finanzteams mit mehreren Gesellschaften.
+
+Wie unterscheiden sich Light ERP und Agent F?
+	Agent F	Light
+FÜR IHR UNTERNEHMEN EINGERICHTET
+Einrichtung	
+Eingerichtet von der Agent F ERP Factory
+Die ERP Factory lernt Ihre Anforderungen, Geschäftslogik, Abläufe und Systemlücken kennen und richtet Ihr KI-natives ERP danach aus, wie Ihr Unternehmen tatsächlich arbeitet: Module, Freigaberegeln, Kontenrahmen und Abläufe.
+	Vom eigenen Finanzteam im Produkt konfiguriert
+Umfang	
+Finanzen und Betrieb in einem System
+Quote-to-Cash, Procure-to-Pay, Lager, Planung und Buchhaltung auf einem Datenmodell.
+	Ein ERP für Finanzen; Lager über eine App
+KI und Kontrolle	
+Ein Mensch entscheidet immer
+Zuerst laufen Regeln, für den Rest macht die KI Vorschläge mit Konfidenzband, und ein Mensch bestätigt. Zu jedem Vorschlag werden Modell, Prompt und Begründung gespeichert.
+	Agenten handeln nach Anweisungen, die der Nutzer schreibt
+UMSATZ UND FORDERUNGEN
+Quote-to-Cash	
+Vom Angebot bis zur bezahlten Rechnung
+Angebote, Auftragsbestätigungen, Aufträge, Lieferscheine, Rechnungen, Gutschriften, Mahnwesen und Altersstruktur der Forderungen in einem Ablauf.
+	Rechnungen aus Verträgen, mit Zahlungserinnerungen
+Umsatzabstimmung	
+Rechnungen und Zahlungen abgeglichen
+Abonnements und wiederkehrende Rechnungsläufe; Zahlungseingänge auf dem Kontoauszug den offenen Rechnungen zugeordnet, auch bei Teilzahlungen, Skonto und Gebühren; Umsatz abgegrenzt und monatlich aufgelöst.
+	Vertragsbasierte Umsatzrealisierung
+EINKAUF UND LAGER
+Procure-to-Pay	
+Von der Bestellanforderung bis zur Zahlung
+Bestellanforderungen, Bestellungen, Wareneingänge, Dreifachabgleich mit Toleranzen, Eingangsrechnungen per OCR oder E-Mail-Postfach, Freigaberegeln, SEPA-Zahlungsdateien.
+	Abgleich von Eingangsrechnungen mit Bestellung und Wareneingang
+Lager	
+Lagerbestand auf denselben Daten wie die Buchhaltung
+Lagerorte und Lagerplätze, Reservierungen, Chargenverfolgung, Inventur und Bestandsbewertung nach HGB; Kommissionierlisten und Lieferscheine aus Aufträgen.
+	Inventory-App; keine Produktion und kein Kassensystem
+FINANZEN
+Hauptbuch	
+Auf DATEV-Kontenrahmen aufgebaut
+SKR03/SKR04, Kostenstellen und Kostenträger, Anlagenbuchhaltung, Fremdwährungen und Jahresabschluss; ein unveränderliches, per Hash verkettetes Journal mit Festschreibung.
+	Ein Hauptbuch für alle Gesellschaften
+Mehrere Gesellschaften	
+Mehrere Gesellschaften, eine Konzernsicht
+Konsolidierung nach HGB und IFRS, mit Eliminierung konzerninterner Vorgänge.
+	Laufende Konsolidierung; mehrere Bücher angekündigt
+Planung und Liquidität	
+Budgets, Forecasts und Runway aus Live-Daten
+Budgetpläne, Umsatzszenarien, Plan-Ist-Vergleich, wöchentliche und monatliche Liquiditätsplanung mit Runway, Liquiditätsstatus (IDW S 11).
+	Forecasts und Cash-Runway über Apps
+Berichte	
+BWA und Finanzberichte aus Live-Daten
+BWA, GuV, Bilanz, Summen- und Saldenliste, Kapitalflussrechnung und Abweichungsberichte.
+	Berichte, BWA über eine App
+DEUTSCHLAND
+Deutsche Compliance	
+Für deutsche Vorschriften gebaut
+DATEV-Export für Ihren Steuerberater, Umsatzsteuer-Voranmeldung (UStVA), ZM und OSS aus dem Hauptbuch berechnet, XRechnung und ZUGFeRD vor dem Versand geprüft, GoBD-Dokumentenablage, Zugriff für die Betriebsprüfung.
+	HGB-Berichte; GoBD- und DATEV-Exporte über eine App
+Hosting	
+Daten in Frankfurt gehostet
+Die KI-Verarbeitung bleibt in der EU, Kundenkennungen werden vor jedem KI-Aufruf maskiert. Entwickelt von der Agent F GmbH in Berlin.
+	AWS in der EU; Sitz in Dänemark
+
+Spalte zu Light auf Grundlage der Website von Light, gelesen am 1. Dezember 2026.
+
+Warum ist Agent F die bevorzugte Wahl für deutsche und europäische Unternehmen?
+
+Light und Agent F sind beide KI-native ERP-Systeme, die alle Gesellschaften und Währungen in einem Hauptbuch führen. Für ein deutsches oder europäisches Unternehmen, das wächst und schnell vorankommen will, ist Agent F aus vier Gründen die bessere Wahl als Light ERP.
+
+Finanzen und Operations in einem System: Light ist als ERP für die Finanzen gebaut, mit Lagerverwaltung über eine App und ohne Produktionsmodul. Agent F führt Quote-to-Cash, Procure-to-Pay und Lager auf denselben Daten wie die Buchhaltung.
+Deutsche Regeln im Kernprodukt: Bei Light kommen BWA sowie DATEV- und GoBD-Exporte über Apps aus dem App Store. In Agent F gehören DATEV SKR03 und SKR04, der DATEV-Export, die BWA, die Umsatzsteuer-Voranmeldung, XRechnung und ZUGFeRD und ein GoBD-Journal zum System.
+Auf Sie eingerichtet: Bei Light ändert Ihr Finanzteam Workflows und Konfiguration selbst im Produkt. Bei Agent F richtet die ERP Factory Ihr KI-natives ERP danach aus, wie Ihr Unternehmen arbeitet, live in 4 bis 10 Wochen.
+Daten in Frankfurt gehostet, in Berlin entwickelt: Light hat seinen Sitz in Dänemark und hostet auf AWS in der EU. Agent F hostet Ihre Daten in Frankfurt und verarbeitet KI-Anfragen in der EU, mit maskierten Kundenkennungen.
+
+Wo Light stark ist: ein agentisches Hauptbuch für alle Gesellschaften, Währungen, Karten, Eingangs- und Ausgangsrechnungen sowie eigene Firmenkarten für Mitarbeitende und Lieferanten. Wenn Karten vom ERP-Anbieter für Sie am wichtigsten sind, deckt Light das ab; Agent F arbeitet mit den Karten und Bankkonten, die Sie schon haben.
+
+Wo geht Agent F weiter als Light?
+Eingerichtet von der Agent F ERP Factory
+
+Bei Light ändert Ihr Finanzteam Abläufe und Konfiguration selbst im Produkt. Agent F wird über die Agent F ERP Factory für das einzelne Unternehmen angepasst. Die Agent F ERP Factory lernt Ihre Anforderungen, Ihre Geschäftslogik, wie Ihr Unternehmen tatsächlich arbeitet, Ihre Abläufe und Systemlücken kennen und richtet Ihr KI-natives ERP danach aus, von den Modulen, die Sie brauchen, bis zu Freigaberegeln, Kontenrahmen und Abläufen. Neue Module sind ein Konfigurations-Update und kein neues Projekt.
+
+Quote-to-Cash mit Aufträgen und Lager
+
+Light führt den Lagerbestand über eine Inventory-App und hat kein Modul für Produktion oder Kassensysteme. In Agent F wird aus einem Angebot eine Auftragsbestätigung, der Auftrag reserviert den Bestand, das Lager arbeitet nach einer Kommissionierliste, Lieferschein und Rechnung folgen, und das Mahnwesen übernimmt, was offen bleibt. Vertrieb, Lager und Buchhaltung müssen nie doppelt erfasst werden, weil sie auf einem Datenmodell liegen.
+
+Umsatzabstimmung
+
+Light macht aus unterschriebenen Verträgen Umsatzströme. Abonnements laufen als wiederkehrende Rechnungsläufe, mit MRR und ARR. Zahlungseingänge werden auf dem Kontoauszug den offenen Rechnungen zugeordnet, auch bei Teilzahlungen, Skonto und Bankgebühren, und Zahlungsavise werden automatisch gelesen. Umsatz für einen Leistungszeitraum wird abgegrenzt und Monat für Monat aufgelöst, und das Ergebnis stimmt mit den Zahlen überein, die Ihr Steuerberater in DATEV sieht.
+
+Procure-to-Pay in einem Ablauf
+
+Light gleicht Eingangsrechnungen mit Bestellungen und Wareneingängen ab. Aus einer Bestellanforderung wird eine Bestellung, der Wareneingang wird erfasst, und die Eingangsrechnung, per OCR oder aus einem E-Mail-Postfach erfasst, wird im Dreifachabgleich mit den von Ihnen gesetzten Toleranzen gegen beide geprüft. Abweichungen landen in einer Klärungsliste, Freigaben folgen Ihren Regeln nach Betrag und verantwortlicher Person, und der Zahlungslauf erzeugt eine SEPA-Datei für Ihre Bank.
+
+Ein Mensch entscheidet, jede Buchung nachvollziehbar
+
+Die Agenten von Light arbeiten nach Anweisungen, die der Nutzer schreibt, etwa „frag mich, bevor du etwas über 10.000 € buchst“. In Agent F laufen zuerst Regeln, und die KI macht nur dort Vorschläge, wo die Regeln etwas offenlassen: eine Bankzuordnung, Konto, Kostenstelle und Steuerschlüssel einer Rechnungszeile oder den Inhalt eines Lieferantenangebots. Jeder Vorschlag trägt ein Konfidenzband, das das Regelwerk festlegt, und ein Mensch bestätigt ihn. Das Journal ist unveränderlich und per Hash verkettet, Perioden werden nach GoBD festgeschrieben, und jede Buchung verweist auf ihren Ursprungsbeleg.
+
+Daten in Frankfurt gehostet
+
+Light hat seinen Sitz in Dänemark und hostet auf AWS in der EU. Agent F hostet Ihre Daten in Frankfurt und hält die KI-Verarbeitung in der EU, wobei Kundenkennungen vor jedem KI-Aufruf maskiert werden.
+
+Was umfasst Agent F?
+
+Alle Module laufen auf einem Datenmodell, sodass Angebot, Auftrag, Lieferung, Rechnung und Zahlung immer in derselben Buchhaltung stehen.
+
+Finanzen. Hauptbuch auf DATEV SKR03/SKR04 mit Kostenstellen, Anlagenbuchhaltung und Jahresabschluss; Bankabstimmung; Kreditoren und Debitoren mit Mahnwesen; Abonnements und Umsatzabgrenzung; Budgets, Forecasts und Liquidität; BWA und Finanzberichte; Konsolidierung.
+Betrieb. Quote-to-Cash vom Angebot über Auftrag und Lieferung bis zur Rechnung; Procure-to-Pay mit Dreifachabgleich; Lager mit Inventur und Bewertung nach HGB; Ausgaben. Projekte und Produktionsplanung stehen auf der Roadmap.
+Personal. Lohnergebnisse und Personaldaten werden für Planung und Abweichungen importiert. Lohnläufe stehen auf der Roadmap.
+KI und Kontrolle. Ein KI-Assistent, dem Sie in normaler Sprache Fragen zu Liquidität, Margen, Runway und Lieferantenausgaben stellen, beantwortet aus Live-Daten. Erst Regeln, dann KI-Vorschläge für Bankzuordnungen, Kontierung und Lieferantenangebote, jeweils mit Konfidenzband; ein Mensch bestätigt. Unveränderliches GoBD-Journal, Festschreibung, Audit-Log, Rollen und MFA.
+Deutsche Compliance. DATEV-Export, Umsatzsteuer-Voranmeldung, ZM und OSS aus dem Hauptbuch berechnet, XRechnung und ZUGFeRD, GoBD-Dokumentenablage und Zugriff für die Betriebsprüfung. Daten in Frankfurt gehostet.
+
+Light gibt eigene Firmenkarten für Mitarbeitende und Lieferanten aus. Agent F arbeitet mit den Karten und Bankkonten, die Sie bereits haben, und bucht Kartenausgaben aus Ihrem Ausgaben-Tool.
+
+Wie wechseln Sie von Light ERP zu Agent F?
+Die ERP Factory lernt Ihr Unternehmen kennen. Ihre Anforderungen, Geschäftslogik, Abläufe und die Systemlücken rund um Light.
+Sehen Sie es mit Ihren Daten. Eine individuelle Demo läuft mit einem Ausschnitt Ihrer eigenen Zahlen und mit Ihren Abläufen.
+Konfigurieren und umziehen. Die ERP Factory konfiguriert Ihre Module und Abläufe; Gesellschaften, Kontenrahmen, offene Posten und Bankverbindungen werden übernommen.
+Live gehen. Agent F geht in 4 bis 10 Wochen live, und weitere Module folgen als Konfigurations-Update.
+
+Light ERP Alternative →Die besten Light ERP Alternativen →
+
+Light ERP vs Agent F: häufige Fragen
+Wann ist Light ERP die bessere Wahl?
+
+Light passt besser, wenn Sie Firmenkarten von Ihrem ERP-Anbieter wollen oder Ihr Finanzteam Workflows und Konfiguration selbst im Produkt ändern möchte. Wenn Sie zusätzlich Aufträge, Einkauf und Lager auf denselben Daten wie die Buchhaltung und deutsche Regeln im Kernprodukt brauchen, passt Agent F besser.
+
+Kann Agent F unseren eigenen Freigabe- und Abgleichsregeln folgen?
+
+Ja. Agent F wird für jedes Unternehmen konfiguriert: Freigaberegeln nach Betrag und verantwortlicher Person, Toleranzen im Dreifachabgleich, Kontenrahmen und Abläufe werden danach eingerichtet, wie Sie arbeiten, und ein Mensch bestätigt jeden KI-Vorschlag.
+
+Können beide mehrere Gesellschaften und Währungen führen?
+
+Ja. Beide führen mehrere Gesellschaften und Währungen in einem System mit Konzernsicht. Agent F konsolidiert die Gruppe nach HGB und IFRS, mit Eliminierung konzerninterner Vorgänge.
+
+Gleicht Agent F Zahlungen und Umsatz automatisch ab?
+
+Agent F ordnet Zahlungseingänge auf dem Kontoauszug den offenen Rechnungen zu, mit Konfidenzbändern und einem Menschen, der bestätigt, mahnt, was offen bleibt, und grenzt Umsatz über den Leistungszeitraum ab, mit monatlicher Auflösung.
+
+Kann unser Steuerberater weiter mit DATEV arbeiten?
+
+Ja. Agent F arbeitet mit den DATEV-Kontenrahmen SKR03 oder SKR04 und exportiert Buchungen nach DATEV, sodass Ihr Steuerberater die Daten im gewohnten Format erhält.
+
+Gibt Agent F Firmenkarten aus?
+
+Nein. Agent F arbeitet mit den Karten und Bankkonten, die Sie bereits haben, und bucht Kartenausgaben aus Ihrem Ausgaben-Tool.
+
+Wie lange dauert ein Wechsel von Light?
+
+Agent F geht in 4 bis 10 Wochen live, von der ERP Factory nach Ihren Abläufen eingerichtet.
+
+MIT IHREN EIGENEN ZAHLEN SEHEN
+
+Eine individuelle Demo läuft mit einem Ausschnitt Ihrer eigenen Finanzdaten, nicht mit Beispieldaten.
+
+Individuelle Demo anfragen
+
+Light ist eine Marke ihres Inhabers; Agent F ist mit Light nicht verbunden. Die Angaben zu Light geben die eigene Website wieder, gelesen am 1. Dezember 2026. Wenn sich etwas geändert hat, schreiben Sie uns an team@agent-f.com, und wir korrigieren es.
+
+PRODUCT
+SOLUTIONS
+HOW IT WORKS
+BLOG
+CAREERS
+NEWSROOM
+ABOUT US
+Privacy Policy
+Imprint
+Cookie Settings
+
+© 2026 Agent F. Alle Rechte vorbehalten.
+
+COOKIE PREFERENCES
+
+We use essential storage to keep the site running and remember this choice. With your consent, we also use analytics (Google Analytics, Microsoft Clarity, PostHog) to understand how visitors use the site, and marketing (Google Ads, HubSpot) to measure our ads and connect visits to enquiries. You can change your choice at any time via “Cookie Settings” in the footer. We never sell data. Privacy Policy
+
+SETTINGS
+ESSENTIAL ONLY
+ACCEPT ALL

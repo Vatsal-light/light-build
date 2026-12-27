@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Night Run</title>
+<meta name="claude:search" content="Night Run is a 3D police chase driving game that runs in the browser. You drive a getaway car through a rainy neon city at night while pursuit cars and a helicopter try to box you in, and you score by surviving, near misses and takedowns. It has sprung suspension physics, wet road reflections, light beams, sparks, tyre smoke and motion blur. Keyboard controls, arcade racing, car chase.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@500;700;800&family=Saira:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  /* One dark world: HUD sits in the four corners over a full-bleed 3D view; menus are a left-hand panel. */
+  --ink: #eef2f7; --dim: #93a0b4; --panel: rgba(7, 10, 18, 0.66); --line: rgba(160, 180, 210, 0.22);
+  --hot: #ff5a1f; --cold: #35e0ff; --alert: #ff2d55;
+  --display: "Saira Condensed", "Arial Narrow", Impact, sans-serif; --body: "Saira", "Segoe UI", system-ui, sans-serif;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; background: #05060a; color: var(--ink); font-family: var(--body); overflow: hidden; }
+#c { position: fixed; inset: 0; width: 100%; height: 100%; display: block; }
+.hidden { display: none !important; }
+
+#hud { position: fixed; inset: 0; pointer-events: none; font-family: var(--display); font-variant-numeric: tabular-nums; text-shadow: 0 1px 6px rgba(0, 0, 0, 0.8); }
+#hud > div, #map { position: absolute; }
+.label { font-size: 13px; letter-spacing: 0.18em; color: var(--dim); font-weight: 500; }
+.tl { top: 18px; left: 20px; display: flex; flex-direction: column; gap: 6px; }
+#heat { display: flex; gap: 5px; }
+#heat i { width: 26px; height: 9px; background: rgba(255, 255, 255, 0.14); transform: skewX(-18deg); }
+#heat i.on { background: var(--alert); box-shadow: 0 0 12px var(--alert); }
+.tc { top: 14px; left: 50%; transform: translateX(-50%); text-align: center; }
+#score { font-size: 40px; font-weight: 800; line-height: 1; }
+#time { font-size: 18px; color: var(--dim); font-weight: 500; }
+.tr { top: 18px; right: 20px; width: 190px; display: flex; flex-direction: column; gap: 6px; align-items: flex-end; }
+.bar { width: 100%; height: 9px; background: rgba(255, 255, 255, 0.14); transform: skewX(-18deg); overflow: hidden; }
+.bar b { display: block; height: 100%; background: var(--cold); transform-origin: left; }
+#dmg { transform-origin: right; } #dmg.low { background: var(--alert); }
+.br { right: 22px; bottom: 16px; text-align: right; width: 210px; }
+#speed { font-size: 92px; font-weight: 800; line-height: 0.85; font-style: italic; }
+.unit { display: flex; justify-content: flex-end; gap: 14px; align-items: baseline; margin-bottom: 8px; }
+#gear { font-size: 26px; font-weight: 700; color: var(--hot); }
+#rev { background: var(--hot); }
+#map { left: 18px; bottom: 16px; width: 168px; height: 168px; border-radius: 50%; border: 1px solid var(--line); }
+#bust { left: 50%; bottom: 20%; transform: translateX(-50%); width: 260px; text-align: center; opacity: 0; transition: opacity 0.15s; }
+#bust.show { opacity: 1; }
+#bust .label { color: var(--alert); font-size: 16px; font-weight: 700; }
+#bustFill { background: var(--alert); }
+#toast { left: 50%; top: 24%; transform: translate(-50%, 8px); font-size: 34px; font-weight: 800; font-style: italic; letter-spacing: 0.05em; color: var(--ink); opacity: 0; transition: opacity 0.2s, transform 0.2s; white-space: nowrap; }
+#toast.show { opacity: 1; transform: translate(-50%, 0); }
+#pause { left: 50%; top: 45%; transform: translateX(-50%); font-size: 54px; font-weight: 800; font-style: italic; display: none; }
+#pause.show { display: block; }
+
+.overlay { position: fixed; inset: 0; display: flex; align-items: center; padding: 16px clamp(16px, 6vw, 90px); background: linear-gradient(90deg, rgba(4, 5, 10, 0.88) 0, rgba(4, 5, 10, 0.55) 42%, rgba(4, 5, 10, 0) 70%); overflow-y: auto; }
+.panel { max-width: 440px; display: flex; flex-direction: column; gap: 18px; margin: auto 0; }
+h1 { font-family: var(--display); font-weight: 800; font-style: italic; font-size: clamp(64px, 11vw, 120px); line-height: 0.82; margin: 0; letter-spacing: -0.01em; text-wrap: balance; }
+h1 span { color: var(--hot); }
+.lede { margin: 0; color: var(--dim); font-size: 16px; line-height: 1.5; max-width: 38ch; }
+dl { display: grid; grid-template-columns: auto 1fr; gap: 7px 16px; margin: 0; font-size: 14px; align-items: center; }
+dt { font-family: var(--display); font-weight: 700; letter-spacing: 0.06em; }
+dt kbd { display: inline-block; min-width: 26px; padding: 2px 7px; border: 1px solid var(--line); border-radius: 4px; background: var(--panel); font: inherit; text-align: center; }
+dd { margin: 0; color: var(--dim); }
+fieldset { border: 0; padding: 0; margin: 0; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+legend { float: left; margin-right: 12px; font-family: var(--display); letter-spacing: 0.18em; font-size: 13px; color: var(--dim); padding: 0; }
+fieldset label { cursor: pointer; }
+fieldset input { position: absolute; opacity: 0; }
+fieldset span { display: block; padding: 5px 14px; border: 1px solid var(--line); border-radius: 4px; font-family: var(--display); font-weight: 700; letter-spacing: 0.08em; color: var(--dim); background: var(--panel); }
+fieldset input:checked + span { color: #05060a; background: var(--cold); border-color: var(--cold); }
+fieldset input:focus-visible + span, button:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+.row { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+button { font-family: var(--display); font-weight: 800; font-style: italic; letter-spacing: 0.06em; cursor: pointer; border-radius: 4px; }
+.go { font-size: 26px; padding: 10px 34px; color: #0a0500; background: var(--hot); border: 0; box-shadow: 0 0 30px rgba(255, 90, 31, 0.45); }
+.go:hover { background: #ff7a45; }
+.ghost { font-size: 15px; font-style: normal; font-weight: 700; padding: 9px 14px; color: var(--dim); background: var(--panel); border: 1px solid var(--line); }
+.stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px 28px; margin: 0; }
+.stats div { display: flex; flex-direction: column; }
+.stats b { font-family: var(--display); font-size: 38px; font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums; }
+#overTitle span { color: var(--alert); }
+@media (max-width: 620px) { #speed { font-size: 60px; } #map { width: 110px; height: 110px; } #score { font-size: 28px; } .tr { width: 120px; } }
+@media (prefers-reduced-motion: reduce) { #toast, #bust { transition: none; } }
+</style>
+<script type="importmap">
+{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/" } }
+</script>
+</head>
+<body>
+<canvas id="c"></canvas>
+
+<div id="hud" class="hidden">
+  <div class="tl"><span class="label">HEAT</span><div id="heat"><i></i><i></i><i></i><i></i><i></i></div></div>
+  <div class="tc"><div id="score">0</div><div id="time">0:00</div></div>
+  <div class="tr"><span class="label">CAR</span><div class="bar"><b id="dmg"></b></div></div>
+  <div class="br"><div id="speed">0</div><div class="unit"><span class="label">GEAR</span><span id="gear">1</span><span class="label">MPH</span></div><div class="bar"><b id="rev"></b></div></div>
+  <canvas id="map" width="168" height="168"></canvas>
+  <div id="bust"><span class="label">GETTING BUSTED</span><div class="bar"><b id="bustFill"></b></div></div>
+  <div id="toast"></div>
+  <div id="pause">PAUSED</div>
+</div>
+
+<div id="menu" class="overlay">
+  <div class="panel">
+    <h1>NIGHT <span>RUN</span></h1>
+    <p class="lede">The whole precinct is behind you and the air unit is on its way. Stay moving, stay off the walls, and do not let them box you in.</p>
+    <dl>
+      <dt><kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd></dt><dd>Drive (arrow keys also work)</dd>
+      <dt><kbd>Space</kbd></dt><dd>Handbrake, for sliding round corners</dd>
+      <dt><kbd>R</kbd> <kbd>P</kbd> <kbd>M</kbd></dt><dd>Restart, pause, sound</dd>
+    </dl>
+    <fieldset>
+      <legend>GRAPHICS</legend>
+      <label><input type="radio" name="q" id="qLow" value="low"><span>LOW</span></label>
+      <label><input type="radio" name="q" id="qMed" value="medium" checked><span>MEDIUM</span></label>
+      <label><input type="radio" name="q" id="qHigh" value="high"><span>HIGH</span></label>
+    </fieldset>
+    <div class="row"><button class="go" id="start">START RUN</button><button class="ghost" id="mute">Sound on (M)</button></div>
+  </div>
+</div>
+
+<div id="over" class="overlay hidden">
+  <div class="panel">
+    <h1 id="overTitle">BUSTED</h1>
+    <p class="lede" id="overSub"></p>
+    <div class="stats">
+      <div><span class="label">SCORE</span><b id="sScore">0</b></div>
+      <div><span class="label">SURVIVED</span><b id="sTime">0:00</b></div>
+      <div><span class="label">TAKEDOWNS</span><b id="sTake">0</b></div>
+      <div><span class="label">TOP SPEED</span><b id="sTop">0</b></div>
+    </div>
+    <div class="row"><button class="go" id="again">RUN AGAIN</button></div>
+  </div>
+</div>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

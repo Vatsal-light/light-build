@@ -1,6 +1,6 @@
 # Result: Jarvis
 
-Status: ready for the owner's decision. Nothing live has been changed.
+Status: live since 27 December 2026, approved by the owner. All three changes were checked against the approved version: page, sorting of 212 open tasks, both sweep instructions.
 
 ## What was wrong
 - New tasks only reached the main list if accepted by hand. That almost never happened, so 203 piled up in the inbox and the Today list showed 4 old ones.
@@ -8,7 +8,7 @@ Status: ready for the owner's decision. Nothing live has been changed.
 - "Still open" verdicts were wrong 13 times out of 18, because only the original conversation was read.
 - Over two full days, 9 of 49 requests that needed a task were missed.
 
-## What changed (on a copy)
+## What changed
 - Page: three lists (Now, Later, Is this done?), a reason on each task, no accept step, and a reason saved when a task is removed so the sweep can learn from it.
 - Sweep: looks beyond the original thread, closes work whoever finished it, keeps one task per deal, sets priority by impact, reports what it could not read, and accounts for every direct request.
 - All 212 open tasks sorted: 39 now, 20 later, 153 "is this done?".

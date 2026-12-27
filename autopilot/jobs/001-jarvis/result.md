@@ -20,11 +20,13 @@ Status: ready for the owner's decision. Nothing live has been changed.
 | Sorting against 40 hand-checked tasks | 37 match |
 | Independent review, 36 fresh tasks | 33 right; Now list 10 of 12 (83%), below the 90% target |
 | After that review | every Now task has been checked at source by a second pass, and the errors found were corrected |
-| Replay of two past days | 17 new tasks against 26 before; it caught important requests that were missed, and lost one that the last rule change targets |
+| Replay of two past days | 17 new tasks against 26 before; it caught important requests that were missed, and lost one |
+| Retest of the rule for that lost request (channel mentions only) | 37 requests, all accounted for: 4 new, 6 updates, 27 skipped with a reason; the lost request is caught |
 
 ## Still in doubt
 - The Now list was not scored again on a new sample after the corrections.
 - The rules were tuned on the same two days they were replayed on. The first live week is the real test.
+- Two small wording changes came after the last retest and are untested: requests a colleague offered to take, and which tools to use for checks.
 - Cost per run is not measured. The new sweep reads more than the old one.
 - E-signature, HR and huddle content cannot be seen, so "no reply found" means none in the sources that can be searched.
 - 153 "is this done?" tasks: the weakest 49 were rechecked and 11 moved to Now, so a few real ones may remain among the rest.

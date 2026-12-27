@@ -55,7 +55,6 @@ export class Post {
     this.bloom = new UnrealBloomPass(new THREE.Vector2(w, h), 0.6, 0.55, 1.0);
     this.refl = q.reflect ? new THREE.WebGLRenderTarget(w >> 1, h >> 1, { type: THREE.HalfFloatType, generateMipmaps: true, minFilter: THREE.LinearMipmapLinearFilter }) : null;
     this.U.tReflect.value = this.refl ? this.refl.texture : this.black;
-    this.U.uWet.value = this.refl ? 1 : 0;
     this.U.uRes.value.set(w, h);
     this.mat.uniforms.uAspect.value = w / h;
     this.first = true;
@@ -63,7 +62,7 @@ export class Post {
   render(scene, camera, lookAt, dt, time, flash, focus) {
     const r = this.r, u = this.mat.uniforms;
     r.shadowMap.needsUpdate = true;
-    if (this.refl) {
+    if (this.refl && this.U.uWet.value > 0.02) {
       const c = this.reflCam;
       c.fov = camera.fov; c.aspect = camera.aspect; c.near = camera.near; c.far = camera.far; c.updateProjectionMatrix();
       c.position.set(camera.position.x, -camera.position.y, camera.position.z); c.up.set(0, 1, 0); c.lookAt(lookAt.x, -lookAt.y, lookAt.z);

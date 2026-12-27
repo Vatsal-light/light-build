@@ -23,14 +23,15 @@ export class Sound {
     // tyres and rain: filtered noise
     this.kg = c.createGain(); this.kg.gain.value = 0; const kf = c.createBiquadFilter(); kf.type = 'bandpass'; kf.frequency.value = 1900; kf.Q.value = 3;
     loop().connect(kf); kf.connect(this.kg); this.kg.connect(this.master);
-    this.rg = c.createGain(); this.rg.gain.value = 0.05; const rf = c.createBiquadFilter(); rf.type = 'highpass'; rf.frequency.value = 2500;
+    this.rg = c.createGain(); this.rg.gain.value = 0; const rf = c.createBiquadFilter(); rf.type = 'highpass'; rf.frequency.value = 2500;
     loop().connect(rf); rf.connect(this.rg); this.rg.connect(this.master);
   }
-  update(rpm, throttle, skid, sirenDist, active) {
+  update(rpm, throttle, skid, sirenDist, active, rain = 0) {
     const c = this.ctx; if (!c) return; const t = c.currentTime, f = 48 + rpm * 135;
     this.e1.frequency.setTargetAtTime(f, t, 0.04); this.e2.frequency.setTargetAtTime(f * 0.5, t, 0.04);
     this.ef.frequency.setTargetAtTime(300 + rpm * 900 + throttle * 700, t, 0.06);
     this.eg.gain.setTargetAtTime(active ? 0.09 + throttle * 0.1 : 0.03, t, 0.08);
+    this.rg.gain.setTargetAtTime(rain * 0.06, t, 0.5);
     this.kg.gain.setTargetAtTime(active ? Math.min(0.22, skid * 0.22) : 0, t, 0.05);
     this.sg.gain.setTargetAtTime(active && sirenDist < 220 ? 0.07 * Math.max(0.15, 1 - sirenDist / 220) : 0, t, 0.2);
   }

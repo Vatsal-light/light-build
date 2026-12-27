@@ -3,18 +3,20 @@
 import * as THREE from 'three';
 
 export const G = 12;            // gravity, slightly above real for a tighter feel
-const R = 0.34;                 // wheel radius
 const L0 = 0.45;                // suspension rest length
 const MAXC = 0.32;              // maximum compression before the bump stop
-const ATT = 0.12;               // suspension mount height above the centre of mass
 const STATIC = 0.12;            // compression at rest
 
+const car = { R: 0.34, com: 0.55, hw: 0.925, hl: 2.25, wx: 0.86, wz: 1.35, height: 1.42, circ: [-1.35, 0, 1.35], cr: 0.93 };
 export const SPECS = {
-  player:      { mass: 1350, maxF: 11500, power: 250e3, drag: 0.78, grip: 1.16, brake: 15000, dmg: 1.25, sx: 1, sy: 1, sz: 1 },
-  cruiser:     { mass: 1500, maxF: 11000, power: 235e3, drag: 0.80, grip: 1.08, brake: 15000, dmg: 1.7, sx: 1, sy: 1, sz: 1 },
-  interceptor: { mass: 1300, maxF: 12500, power: 290e3, drag: 0.74, grip: 1.17, brake: 15000, dmg: 2.0, sx: 0.98, sy: 0.94, sz: 1 },
-  suv:         { mass: 2300, maxF: 16500, power: 330e3, drag: 1.05, grip: 1.02, brake: 22000, dmg: 1.1, sx: 1.07, sy: 1.22, sz: 1.04 },
-  civ:         { mass: 1300, maxF: 6000,  power: 80e3,  drag: 0.85, grip: 1.0,  brake: 12000, dmg: 2.0, sx: 1, sy: 1.04, sz: 0.97 },
+  player:  { ...car, body: 'sport',  mass: 1350, maxF: 11500, power: 250e3, drag: 0.78, grip: 1.22, brake: 15000, dmg: 1.0, height: 1.27 },
+  cruiser: { ...car, body: 'saloon', mass: 1500, maxF: 11000, power: 235e3, drag: 0.80, grip: 1.10, brake: 15000, dmg: 1.6 },
+  suv:     { ...car, body: 'suv',    mass: 2200, maxF: 16000, power: 320e3, drag: 1.00, grip: 1.04, brake: 22000, dmg: 1.1, height: 1.7, com: 0.62, hw: 0.97, wx: 0.9 },
+  civ:     { ...car, body: 'saloon', mass: 1300, maxF: 6000,  power: 80e3,  drag: 0.85, grip: 1.0,  brake: 12000, dmg: 2.2 },
+  hatch:   { ...car, body: 'hatch',  mass: 1150, maxF: 5500,  power: 70e3,  drag: 0.85, grip: 1.0,  brake: 12000, dmg: 2.4, hl: 2.0, wz: 1.25, circ: [-1.1, 0, 1.1] },
+  cab:     { ...car, body: 'cab',    mass: 1900, maxF: 7000,  power: 90e3,  drag: 1.0,  grip: 1.0,  brake: 15000, dmg: 1.8, height: 1.8, com: 0.6 },
+  van:     { ...car, body: 'van',    mass: 2300, maxF: 8000,  power: 100e3, drag: 1.3,  grip: 0.98, brake: 18000, dmg: 1.5, hw: 1.0, hl: 2.6, wx: 0.93, wz: 1.65, height: 2.25, com: 0.7, circ: [-1.7, 0, 1.7], cr: 1.0 },
+  bus:     { body: 'bus', R: 0.5, com: 1.0, hw: 1.27, hl: 5.3, wx: 1.08, wz: 3.1, height: 4.35, circ: [-4.1, -2.05, 0, 2.05, 4.1], cr: 1.27, mass: 11000, maxF: 30000, power: 200e3, drag: 3, grip: 0.95, brake: 90000, dmg: 0.3 },
 };
 
 const fwd = new THREE.Vector3(), up = new THREE.Vector3(), side = new THREE.Vector3();
@@ -29,38 +31,40 @@ const clamp = (v, a, b) => v < a ? a : v > b ? b : v;
 export class Vehicle {
   constructor(spec) {
     this.spec = spec;
-    this.m = spec.mass;
-    this.hw = 0.925 * spec.sx;
-    this.hl = 2.25 * spec.sz;
-    const w = this.hw * 2, l = this.hl * 2, h = 1.25;
+    this.m = spec.mass; this.hw = spec.hw; this.hl = spec.hl; this.R = spec.R;
+    this.att = spec.R + (L0 - STATIC) - spec.com;
+    const w = this.hw * 2, l = this.hl * 2, h = Math.min(spec.height, 2.2);
     this.I = new THREE.Vector3((this.m / 12) * (h * h + l * l), (this.m / 12) * (w * w + l * l), (this.m / 12) * (w * w + h * h) * 1.6);
     this.K = (this.m * G) / 4 / STATIC;
     const crit = 2 * Math.sqrt(this.K * this.m / 4);
-    this.CB = crit * 0.28; this.CR = crit * 0.46;
-    this.KARB = this.K * 0.45;
+    this.CB = crit * 0.28; this.CR = crit * 0.46; this.KARB = this.K * 0.45;
     this.pos = new THREE.Vector3(); this.quat = new THREE.Quaternion();
     this.vel = new THREE.Vector3(); this.ang = new THREE.Vector3();
     this.steer = 0;
     this.wheels = [0, 1, 2, 3].map(i => ({
-      lx: (i % 2 ? -1 : 1) * 0.86 * spec.sx, lz: (i < 2 ? 1 : -1) * 1.35 * spec.sz, front: i < 2,
-      comp: STATIC, load: 0, contact: false, spin: 0, skid: 0, cp: new THREE.Vector3(), vl: 0,
+      lx: (i % 2 ? -1 : 1) * spec.wx, lz: (i < 2 ? 1 : -1) * spec.wz, front: i < 2,
+      comp: STATIC, load: 0, contact: false, spin: 0, skid: 0, cp: new THREE.Vector3(), vl: 0, off: false,
     }));
     this.input = { throttle: 0, brake: 0, steer: 0, hand: false };
-    this.health = 100; this.boost = 1; this.wallDmg = 1;
+    this.health = 100; this.boost = 1; this.wallDmg = 1; this.gripK = 1;
     this.speed = 0; this.fwdSpeed = 0; this.grounded = 0; this.braking = false;
     this.events = []; this.scrape = 0; this.flipT = 0;
+    this.parked = false; this.asleep = false; this.sleepT = 0;
   }
 
   place(x, y, z, yaw) {
     this.pos.set(x, y, z); this.quat.setFromAxisAngle(t1.set(0, 1, 0), yaw);
-    this.vel.set(0, 0, 0); this.ang.set(0, 0, 0); this.steer = 0; this.flipT = 0;
-    for (const w of this.wheels) { w.comp = STATIC; w.skid = 0; }
+    this.vel.set(0, 0, 0); this.ang.set(0, 0, 0); this.steer = 0; this.flipT = 0; this.asleep = false; this.sleepT = 0;
+    for (const w of this.wheels) { w.comp = STATIC; w.skid = 0; w.off = false; }
+    this.events.length = 0;
   }
   get yaw() { fwd.set(0, 0, 1).applyQuaternion(this.quat); return Math.atan2(fwd.x, fwd.z); }
   forward(out) { return out.set(0, 0, 1).applyQuaternion(this.quat); }
+  wake() { this.asleep = false; this.sleepT = 0; }
 
   step(dt, gh) {
-    const { pos, quat, vel, ang, m } = this, s = this.spec, inp = this.input;
+    if (this.asleep) return;
+    const { pos, quat, vel, ang, m, R } = this, s = this.spec, inp = this.input;
     fwd.set(0, 0, 1).applyQuaternion(quat); up.set(0, 1, 0).applyQuaternion(quat); side.set(1, 0, 0).applyQuaternion(quat);
     F.set(0, -m * G, 0); T.set(0, 0, 0);
     const vf = vel.dot(fwd), spd = vel.length();
@@ -82,9 +86,9 @@ export class Vehicle {
     // Suspension: one ray per wheel, spring plus two-way damper plus bump stop.
     let grounded = 0;
     for (const w of this.wheels) {
-      A.copy(pos).addScaledVector(side, w.lx).addScaledVector(up, ATT).addScaledVector(fwd, w.lz);
+      A.copy(pos).addScaledVector(side, w.lx).addScaledVector(up, this.att).addScaledVector(fwd, w.lz);
       w.contact = false; w.load = 0;
-      if (up.y > 0.25) {
+      if (!w.off && up.y > 0.25) {
         const ground = gh(A.x, A.z), t = (A.y - ground) / up.y;
         if (t < L0 + R) {
           let comp = L0 + R - t, bump = 0;
@@ -116,7 +120,7 @@ export class Vehicle {
       wf.y = 0; const fl = wf.length(); if (fl < 0.1) continue; wf.multiplyScalar(1 / fl);
       ws.set(wf.z, 0, -wf.x);
       pv.crossVectors(ang, rv).add(vel);
-      const vl = pv.dot(wf), vs = pv.dot(ws), N = w.load, mu = s.grip * (w.front ? 1 : 1.1);
+      const vl = pv.dot(wf), vs = pv.dot(ws), N = w.load, mu = s.grip * (w.front ? 1 : 1.1) * this.gripK;
       const locked = inp.hand && !w.front;
       const alpha = Math.atan2(vs, Math.max(Math.abs(vl), 3));
       let fy = -mu * N * Math.sin(1.5 * Math.atan(9 * alpha)) * (locked ? 0.5 : 1);
@@ -144,10 +148,11 @@ export class Vehicle {
       F.add(fv); T.add(t1.crossVectors(rv, fv));
     }
 
-    // Body corners against the ground (bottoming out, landing on the roof).
+    // Body corners against the ground (bottoming out, a lost wheel, landing on the roof).
     this.scrape = 0;
+    const yLo = -(s.com - 0.22), yHi = s.height - s.com;
     for (let i = 0; i < 8; i++) {
-      const lx = (i & 1 ? -1 : 1) * this.hw, lz = (i & 2 ? -1 : 1) * this.hl, ly = i & 4 ? 0.8 * s.sy : -0.33;
+      const lx = (i & 1 ? -1 : 1) * this.hw, lz = (i & 2 ? -1 : 1) * this.hl, ly = i & 4 ? yHi : yLo;
       A.copy(pos).addScaledVector(side, lx).addScaledVector(up, ly).addScaledVector(fwd, lz);
       const pen = gh(A.x, A.z) - A.y;
       if (pen <= 0) continue;
@@ -178,12 +183,15 @@ export class Vehicle {
     if (!(pos.x === pos.x) || !(quat.w === quat.w)) this.place(0, 2, 0, 0);
 
     // Put the car back on its wheels if it has been upside down for a while.
-    if (up.y < 0.3 && spd < 6) { this.flipT += dt; if (this.flipT > 2.2) { const y = this.yaw; this.place(pos.x, pos.y + 1.0, pos.z, y); } }
-    else this.flipT = 0;
+    if (up.y < 0.3 && spd < 6 && this.health > 0) {
+      this.flipT += dt;
+      if (this.flipT > 2.2) { const off = this.wheels.map(w => w.off); this.place(pos.x, pos.y + 1.0, pos.z, this.yaw); this.wheels.forEach((w, i) => { w.off = off[i]; }); }
+    } else this.flipT = 0;
+    // Parked cars go to sleep once they have settled.
+    if (this.parked && spd < 0.15 && al < 0.1) { this.sleepT += dt; if (this.sleepT > 0.8) this.asleep = true; } else this.sleepT = 0;
   }
 
   invI(v) { qi.copy(this.quat).invert(); v.applyQuaternion(qi); v.x /= this.I.x; v.y /= this.I.y; v.z /= this.I.z; return v.applyQuaternion(this.quat); }
-  pointVel(p, out) { return out.subVectors(p, this.pos).cross(t4.copy(this.ang).negate()).add(this.vel); }   // ang x r
 
   // Impulse response against immovable geometry. Returns the speed change.
   hitStatic(p, n, depth, e = 0.18, mu = 0.3) {
@@ -206,84 +214,77 @@ export class Vehicle {
     this.ang.add(this.invI(t3.crossVectors(r, J)));
     const dv = j / this.m;
     this.damage(dv * this.wallDmg);
-    if (dv > 0.6) this.events.push({ x: p.x, y: p.y, z: p.z, dv });
+    if (dv > 0.6) this.events.push({ x: p.x, y: p.y, z: p.z, dv, nx: n.x, nz: n.z });
     return dv;
   }
   damage(dv) { if (dv > 2.5) this.health = Math.max(0, this.health - (dv - 2.5) * this.spec.dmg); }
 
-  // Buildings, the outer wall and street lamps.
+  // Building line on both sides of the road, plus solid street furniture.
   collideWorld(world) {
+    if (this.asleep) return;
     const { pos } = this;
     fwd.set(0, 0, 1).applyQuaternion(this.quat); fwd.y = 0; fwd.normalize();
     side.set(fwd.z, 0, -fwd.x);
-    const fx = fwd.x, fz = fwd.z, sx = side.x, sz = side.z, hw = this.hw, hl = this.hl, LIM = world.LIM;
+    const fx = fwd.x, fz = fwd.z, sx = side.x, sz = side.z, hw = this.hw, hl = this.hl, WALL = world.WALL;
     for (let i = 0; i < 6; i++) {
       const cx = i < 4 ? (i & 1 ? -hw : hw) : 0, cz = i < 4 ? (i & 2 ? -hl : hl) : (i === 4 ? hl : -hl);
       cp.set(pos.x + sx * cx + fx * cz, pos.y - 0.1, pos.z + sz * cx + fz * cz);
-      if (cp.x > LIM) this.hitStatic(cp, nrm.set(-1, 0, 0), cp.x - LIM);
-      else if (cp.x < -LIM) this.hitStatic(cp, nrm.set(1, 0, 0), -LIM - cp.x);
-      if (cp.z > LIM) this.hitStatic(cp, nrm.set(0, 0, -1), cp.z - LIM);
-      else if (cp.z < -LIM) this.hitStatic(cp, nrm.set(0, 0, 1), -LIM - cp.z);
-      const b = world.blockAt(cp.x, cp.z), c = b && b.col;
-      if (c && cp.x > c.x0 && cp.x < c.x1 && cp.z > c.z0 && cp.z < c.z1) {
-        const dl = cp.x - c.x0, dr = c.x1 - cp.x, dn = cp.z - c.z0, df = c.z1 - cp.z, mn = Math.min(dl, dr, dn, df);
-        if (mn === dl) nrm.set(-1, 0, 0); else if (mn === dr) nrm.set(1, 0, 0); else if (mn === dn) nrm.set(0, 0, -1); else nrm.set(0, 0, 1);
-        this.hitStatic(cp, nrm, mn);
+      const d = cp.x - world.cx(cp.z);
+      if (Math.abs(d) > WALL) {
+        const s = world.slope(cp.z), sg = Math.sign(d), il = 1 / Math.hypot(1, s);
+        this.hitStatic(cp, nrm.set(-sg * il, 0, sg * s * il), (Math.abs(d) - WALL) * il);
       }
     }
-    const b = world.blockAt(pos.x, pos.z);
-    if (!b) return;
-    if (b.col) {
-      const c = b.col;
-      for (let i = 0; i < 4; i++) {
-        const X = i & 1 ? c.x1 : c.x0, Z = i & 2 ? c.z1 : c.z0, dx = X - pos.x, dz = Z - pos.z;
-        const lx = dx * sx + dz * sz, lz = dx * fx + dz * fz;
-        if (Math.abs(lx) < hw && Math.abs(lz) < hl) {
-          const px = hw - Math.abs(lx), pz = hl - Math.abs(lz);
-          if (px < pz) nrm.set(sx, 0, sz).multiplyScalar(-Math.sign(lx)); else nrm.set(fx, 0, fz).multiplyScalar(-Math.sign(lz));
-          this.hitStatic(cp.set(X, pos.y - 0.1, Z), nrm, Math.min(px, pz));
+    const obbs = world.obbsNear(pos.z);
+    for (let k = 0; k < obbs.length; k++) {
+      const o = obbs[k], ox = o.x - pos.x, oz = o.z - pos.z, rr = o.r + hl + 0.5;
+      if (ox * ox + oz * oz > rr * rr || pos.y - 0.45 > o.h) continue;
+      // car corners inside the box
+      for (let i = 0; i < 6; i++) {
+        const cx = i < 4 ? (i & 1 ? -hw : hw) : 0, cz = i < 4 ? (i & 2 ? -hl : hl) : (i === 4 ? hl : -hl);
+        const px = pos.x + sx * cx + fx * cz, pz = pos.z + sz * cx + fz * cz, dx = px - o.x, dz = pz - o.z;
+        const lx = dx * o.c - dz * o.s, lz = dx * o.s + dz * o.c;
+        if (Math.abs(lx) < o.hx && Math.abs(lz) < o.hz) {
+          const ex = o.hx - Math.abs(lx), ez = o.hz - Math.abs(lz);
+          if (ex < ez) nrm.set(o.c, 0, -o.s).multiplyScalar(Math.sign(lx)); else nrm.set(o.s, 0, o.c).multiplyScalar(Math.sign(lz));
+          this.hitStatic(cp.set(px, pos.y - 0.1, pz), nrm, Math.min(ex, ez));
         }
       }
-    }
-    for (const lamp of b.lamps) {
-      if (!lamp.alive) continue;
-      const dx = lamp.x - pos.x, dz = lamp.z - pos.z;
-      const lx = dx * sx + dz * sz, lz = dx * fx + dz * fz;
-      if (Math.abs(lx) < hw + 0.15 && Math.abs(lz) < hl + 0.15) {
-        const sp = Math.hypot(this.vel.x, this.vel.z);
-        if (sp > 5) {
-          world.knockLamp(lamp, this.vel.x / sp, this.vel.z / sp);
-          this.vel.multiplyScalar(0.93); this.damage(3.5);
-          this.events.push({ x: lamp.x, y: 0.8, z: lamp.z, dv: 5, lamp: true });
-        } else {
-          const px = hw + 0.15 - Math.abs(lx), pz = hl + 0.15 - Math.abs(lz);
-          if (px < pz) nrm.set(sx, 0, sz).multiplyScalar(-Math.sign(lx)); else nrm.set(fx, 0, fz).multiplyScalar(-Math.sign(lz));
-          this.hitStatic(cp.set(lamp.x, pos.y - 0.1, lamp.z), nrm, Math.min(px, pz));
+      // box corners inside the car
+      for (let i = 0; i < 4; i++) {
+        const bx = (i & 1 ? -o.hx : o.hx), bz = (i & 2 ? -o.hz : o.hz);
+        const X = o.x + bx * o.c + bz * o.s, Z = o.z - bx * o.s + bz * o.c, dx = X - pos.x, dz = Z - pos.z;
+        const lx = dx * sx + dz * sz, lz = dx * fx + dz * fz;
+        if (Math.abs(lx) < hw && Math.abs(lz) < hl) {
+          const ex = hw - Math.abs(lx), ez = hl - Math.abs(lz);
+          if (ex < ez) nrm.set(sx, 0, sz).multiplyScalar(-Math.sign(lx)); else nrm.set(fx, 0, fz).multiplyScalar(-Math.sign(lz));
+          this.hitStatic(cp.set(X, pos.y - 0.1, Z), nrm, Math.min(ex, ez));
         }
       }
     }
   }
 }
 
-// Car against car: each car is three circles along its length. Returns the closing speed change, or 0.
+// Vehicle against vehicle: each one is a row of circles along its length. Returns the speed change, or 0.
 const ca = new THREE.Vector3(), cb = new THREE.Vector3(), fa = new THREE.Vector3(), fb = new THREE.Vector3();
 const ra = new THREE.Vector3(), rb = new THREE.Vector3(), va = new THREE.Vector3(), vb = new THREE.Vector3(), n2 = new THREE.Vector3(), pc = new THREE.Vector3();
 export function collideCars(a, b) {
-  const dx = b.pos.x - a.pos.x, dz = b.pos.z - a.pos.z;
-  if (dx * dx + dz * dz > 42 || Math.abs(b.pos.y - a.pos.y) > 1.8) return 0;
+  if (a.asleep && b.asleep) return 0;
+  const dx = b.pos.x - a.pos.x, dz = b.pos.z - a.pos.z, reach = a.hl + b.hl + 1.5;
+  if (dx * dx + dz * dz > reach * reach || Math.abs(b.pos.y - a.pos.y) > 2.2) return 0;
   fa.set(0, 0, 1).applyQuaternion(a.quat); fb.set(0, 0, 1).applyQuaternion(b.quat);
-  const rad = 0.93;
+  const CA = a.spec.circ, CB = b.spec.circ, rsum = a.spec.cr + b.spec.cr;
   let best = 0, bi = 0, bj = 0;
-  for (let i = -1; i <= 1; i++) for (let j = -1; j <= 1; j++) {
-    const x = (b.pos.x + fb.x * j * 1.35 * b.spec.sz) - (a.pos.x + fa.x * i * 1.35 * a.spec.sz);
-    const z = (b.pos.z + fb.z * j * 1.35 * b.spec.sz) - (a.pos.z + fa.z * i * 1.35 * a.spec.sz);
-    const d = 2 * rad - Math.hypot(x, z);
-    if (d > best) { best = d; bi = i; bj = j; }
+  for (let i = 0; i < CA.length; i++) for (let j = 0; j < CB.length; j++) {
+    const x = (b.pos.x + fb.x * CB[j]) - (a.pos.x + fa.x * CA[i]), z = (b.pos.z + fb.z * CB[j]) - (a.pos.z + fa.z * CA[i]);
+    const d = rsum - Math.hypot(x, z);
+    if (d > best) { best = d; bi = CA[i]; bj = CB[j]; }
   }
   if (best <= 0) return 0;
-  ca.copy(a.pos).addScaledVector(fa, bi * 1.35 * a.spec.sz); cb.copy(b.pos).addScaledVector(fb, bj * 1.35 * b.spec.sz);
+  a.wake(); b.wake();
+  ca.copy(a.pos).addScaledVector(fa, bi); cb.copy(b.pos).addScaledVector(fb, bj);
   n2.set(cb.x - ca.x, 0, cb.z - ca.z); const d = n2.length(); if (d < 1e-4) n2.set(1, 0, 0); else n2.multiplyScalar(1 / d);
-  pc.copy(ca).addScaledVector(n2, rad - best / 2); pc.y = (a.pos.y + b.pos.y) / 2 - 0.05;
+  pc.copy(ca).addScaledVector(n2, a.spec.cr - best / 2); pc.y = Math.min(a.pos.y, b.pos.y) - 0.05;
   const wa = b.m / (a.m + b.m);
   a.pos.addScaledVector(n2, -best * wa); b.pos.addScaledVector(n2, best * (1 - wa));
   ra.subVectors(pc, a.pos); rb.subVectors(pc, b.pos);
@@ -301,6 +302,9 @@ export function collideCars(a, b) {
   a.ang.sub(a.invI(t1.crossVectors(ra, J))); b.ang.add(b.invI(t2.crossVectors(rb, J)));
   const dva = j / a.m, dvb = j / b.m;
   a.damage(dva); b.damage(dvb);
-  if (dva > 0.6 || dvb > 0.6) a.events.push({ x: pc.x, y: pc.y, z: pc.z, dv: Math.max(dva, dvb), car: true });
+  if (dva > 0.6 || dvb > 0.6) {
+    a.events.push({ x: pc.x, y: pc.y, z: pc.z, dv: dva, nx: -n2.x, nz: -n2.z, car: true, loud: Math.max(dva, dvb) });
+    b.events.push({ x: pc.x, y: pc.y, z: pc.z, dv: dvb, nx: n2.x, nz: n2.z, car: true, quiet: true });
+  }
   return Math.max(dva, dvb);
 }

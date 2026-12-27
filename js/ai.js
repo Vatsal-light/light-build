@@ -1,95 +1,135 @@
-// Drivers: pursuit cars that hunt the player through the street grid, and slow civilian traffic.
+// Drivers: lane-keeping traffic, pursuit cars, and an autopilot used for the attract screen.
 import * as THREE from 'three';
-import { N, P, HALF, RH } from './world.js';
+import { cx, slope, CL, RH } from './world.js';
 
-const f = new THREE.Vector3();
+const fwd = new THREE.Vector3();
 const clamp = (v, a, b) => v < a ? a : v > b ? b : v;
-export const nodeX = i => i * P - HALF;
 
-// Steer and pedal toward a point. Reverses out when stuck against something.
-export function driveTo(veh, tx, tz, vDes, dt, st) {
-  veh.forward(f);
+// Steer and pedal toward a point at a wanted speed. st holds the stuck timers.
+export function driveTo(veh, tx, tz, vDes, st, dt) {
+  veh.forward(fwd);
   const dx = tx - veh.pos.x, dz = tz - veh.pos.z;
-  const ang = Math.atan2(dx * f.z - dz * f.x, dx * f.x + dz * f.z), inp = veh.input, sp = veh.speed;
-  inp.hand = false;
-  if (st.rev > 0) { st.rev -= dt; inp.throttle = 0; inp.brake = 1; inp.steer = st.revSteer; return ang; }
-  inp.steer = clamp(ang * 2.2, -1, 1);
-  let v = vDes; if (Math.abs(ang) > 0.55) v = Math.min(v, 13);
-  if (sp < v) { inp.throttle = 1; inp.brake = 0; } else if (sp > v + 2) { inp.throttle = 0; inp.brake = sp > v + 7 ? 1 : 0.45; } else { inp.throttle = 0.25; inp.brake = 0; }
-  if (Math.abs(ang) > 1.15 && sp > 9 && veh.fwdSpeed > 0) inp.hand = true;
-  if (sp < 1.5 && inp.throttle > 0.5) { st.stuck += dt; if (st.stuck > 1.0) { st.stuck = 0; st.rev = 1.25; st.revSteer = ang > 0 ? -1 : 1; } }
-  else st.stuck = Math.max(0, st.stuck - dt);
-  return ang;
+  const lz = dx * fwd.x + dz * fwd.z, lx = dx * fwd.z - dz * fwd.x;     // local forward and left
+  const ang = Math.atan2(lx, lz), inp = veh.input, v = veh.fwdSpeed;
+  if (st.rev > 0) { st.rev -= dt; inp.throttle = 0; inp.brake = 0.8; inp.steer = clamp(-ang * 2, -1, 1); inp.hand = false; return; }
+  inp.steer = clamp(ang * 2.6, -1, 1); inp.hand = false;
+  const dv = vDes - v;
+  inp.throttle = clamp(dv * 0.5, 0, 1) * (Math.abs(ang) > 0.9 ? 0.5 : 1);
+  inp.brake = dv < -1.5 ? clamp(-dv * 0.25, 0, 1) : 0;
+  if (vDes < 0.5 && Math.abs(v) < 1.5) { inp.brake = 0; inp.throttle = 0; inp.hand = true; }
+  if (vDes > 3 && veh.speed < 1.2) { st.stuck = (st.stuck || 0) + dt; if (st.stuck > 1.3) { st.stuck = 0; st.rev = 1.1; } } else st.stuck = 0;
 }
 
-// Pick the intersection to head for next when there is no straight line to the goal.
-function nextNode(x, z, hx, hz, gi, gj, out) {
-  const u = (x + HALF) / P, v = (z + HALF) / P, ri = Math.round(u), rj = Math.round(v);
-  const onV = Math.abs(u - ri) * P < RH + 1, onH = Math.abs(v - rj) * P < RH + 1;
-  let c;
-  if (onV && onH) c = [[ri + 1, rj], [ri - 1, rj], [ri, rj + 1], [ri, rj - 1]];
-  else if (onV) c = [[ri, Math.floor(v)], [ri, Math.floor(v) + 1]];
-  else if (onH) c = [[Math.floor(u), rj], [Math.floor(u) + 1, rj]];
-  else c = [[Math.floor(u), Math.floor(v)], [Math.floor(u) + 1, Math.floor(v)], [Math.floor(u), Math.floor(v) + 1], [Math.floor(u) + 1, Math.floor(v) + 1]];
-  let best = 1e9;
-  for (const [i, j] of c) {
-    if (i < 0 || j < 0 || i > N || j > N) continue;
-    const nx = nodeX(i), nz = nodeX(j), dx = nx - x, dz = nz - z;
-    const cost = Math.hypot(dx, dz) + (Math.abs(i - gi) + Math.abs(j - gj)) * P + (dx * hx + dz * hz < 0 ? 22 : 0);
-    if (cost < best) { best = cost; out.x = nx; out.z = nz; out.i = i; out.j = j; }
+// Everything solid between two points along the road, as {z, d, hw, len, vz}.
+const pool = []; let used = 0;
+const item = (z, d, hw, len, vz) => { const o = pool[used] || (pool[used] = {}); used++; o.z = z; o.d = d; o.hw = hw; o.len = len; o.vz = vz; return o; };
+export function hazards(env, z0, z1, self, out) {
+  out.length = 0; used = 0;
+  for (let i = Math.floor(z0 / CL); i <= Math.floor(z1 / CL); i++) {
+    const ch = env.world.chunkAt(i * CL + 1); if (!ch) continue;
+    for (const o of ch.obbs) if (o.z > z0 && o.z < z1) out.push(item(o.z, o.x - cx(o.z), o.r * 0.6, o.r, 0));
+    for (const k of ch.knocks) if (!k.state && k.slow >= 0.04 && k.z > z0 && k.z < z1) { const d = k.x - cx(k.z); if (Math.abs(d) < RH + 0.5) out.push(item(k.z, d, k.r + 0.15, 0.5, 0)); }
   }
+  for (const e of env.cars) { const v = e.veh; if (v === self || !e.active || v.pos.z < z0 || v.pos.z > z1) continue; out.push(item(v.pos.z, v.pos.x - cx(v.pos.z), v.hw + 0.1, v.hl, v.vel.z)); }
   return out;
 }
+export const resetPool = () => { used = 0; };
 
-const SLOTS = [-1, 1, 0, -1.7, 1.7, 0.4, -0.4];
-const nd = { x: 0, z: 0, i: 0, j: 0 };
-export class Cop {
-  constructor(car, type, idx) { this.car = car; this.type = type; this.idx = idx; this.st = { stuck: 0, rev: 0, revSteer: 0 }; this.wreck = 0; this.base = 1; this.sees = false; this.dist = 999; car.veh.wallDmg = 0.35; }
-  update(dt, p, world) {
-    const v = this.car.veh, inp = v.input;
-    const dx = p.pos.x - v.pos.x, dz = p.pos.z - v.pos.z, dist = this.dist = Math.hypot(dx, dz);
-    if (this.wreck > 0) { inp.throttle = 0; inp.brake = 0; inp.steer = 0; inp.hand = true; return; }
-    v.boost = this.base * (1 + clamp((dist - 30) / 90, 0, 0.75));
-    const lead = Math.min(1.0, dist / 45);
-    let ax = p.pos.x + p.vel.x * lead, az = p.pos.z + p.vel.z * lead, vDes = 90;
-    if (dist < 45) { p.forward(f); const s = SLOTS[this.idx % SLOTS.length] * 2.2; ax += f.z * s; az -= f.x * s; }
-    let tx, tz;
-    this.sees = world.clear(v.pos.x, v.pos.z, p.pos.x, p.pos.z);
-    if (world.clear(v.pos.x, v.pos.z, ax, az)) { tx = ax; tz = az; }
-    else if (this.sees) { tx = p.pos.x; tz = p.pos.z; }
-    else {
-      v.forward(f);
-      const gi = Math.round((p.pos.x + HALF) / P), gj = Math.round((p.pos.z + HALF) / P);
-      nextNode(v.pos.x, v.pos.z, f.x, f.z, gi, gj, nd);
-      tx = nd.x; tz = nd.z;
-      // Slow for the junction if the route turns there.
-      const lx = tx - v.pos.x, lz = tz - v.pos.z, ll = Math.hypot(lx, lz) || 1, ox = nodeX(gi) - tx, oz = nodeX(gj) - tz, ol = Math.hypot(ox, oz);
-      if (ol > 1 && (lx * ox + lz * oz) / (ll * ol) < 0.8) vDes = 15 + Math.sqrt(2 * 10 * Math.max(0, ll - 8));
+// Pick the lateral offset closest to wantD that is clear for the next `look` metres. s is +1 travelling up the road, -1 down.
+const CAND = [0, -5.9, -4.2, -2.6, -1, 1, 2.6, 4.2, 5.9];
+export function chooseD(haz, z, vs, curD, wantD, look, s = 1, margin = 1.25) {
+  let best = wantD, bc = 1e9; const T = look / Math.max(vs, 6);
+  for (let i = 0; i < CAND.length; i++) {
+    const c = i ? CAND[i] : clamp(wantD, -6.2, 6.2);
+    let cost = Math.abs(c - wantD) * 0.5 + Math.abs(c - curD) * 0.3;
+    for (let k = 0; k < haz.length; k++) {
+      const h = haz[k], dz = (h.z - z) * s - h.len; if (dz < -h.len * 2 - 2) continue;
+      if (Math.abs(c - h.d) > h.hw + margin) continue;
+      const closing = vs - h.vz * s; if (closing < 0.5) continue;
+      const t = Math.max(dz, 0) / closing; if (t > T) continue;
+      cost += 12 + 40 * (1 - t / T);
     }
-    driveTo(v, tx, tz, vDes, dt, this.st);
+    if (cost < bc) { bc = cost; best = c; }
+  }
+  return best;
+}
+
+const hz = [];
+export class Traffic {
+  constructor(veh, car, kind) { this.veh = veh; this.car = car; this.kind = kind; this.active = false; this.st = {}; this.d = 0; this.s = 1; this.v = 12; this.kin = true; this.t = Math.random(); this.blocked = false; this.wreck = false; this.missT = 0; }
+  spawn(z, d, s, v, parked) {
+    const veh = this.veh; this.d = d; this.s = s; this.v = v; this.active = true; this.kin = !parked; this.wreck = false; this.blocked = false; this.st = {}; this.missT = 0;
+    veh.health = 100; veh.parked = !!parked; veh.place(cx(z) + d, veh.spec.com + 0.02, z, Math.atan(slope(z)) + (s < 0 ? Math.PI : 0));
+    if (!parked) veh.vel.set(slope(z) * v * s, 0, v * s);
+    veh.input.throttle = veh.input.brake = veh.input.steer = 0; veh.input.hand = !!parked;
+  }
+  // Far from the action, traffic just glides along its lane without physics.
+  glide(dt) {
+    const veh = this.veh, z = veh.pos.z + this.s * this.v * dt, sl = slope(z);
+    veh.pos.set(cx(z) + this.d, veh.spec.com, z); veh.quat.setFromAxisAngle(fwd.set(0, 1, 0), Math.atan(sl) + (this.s < 0 ? Math.PI : 0));
+    veh.vel.set(sl * this.v * this.s, 0, this.v * this.s); veh.ang.set(0, 0, 0);
+    for (const w of veh.wheels) { w.spin += this.v / veh.R * dt; w.comp = 0.12; }
+    veh.speed = veh.fwdSpeed = this.v; veh.braking = false;
+  }
+  update(dt, env) {
+    const veh = this.veh;
+    if (veh.parked || this.wreck) return;
+    this.t -= dt;
+    if (this.t <= 0) {
+      this.t = 0.2; const z = veh.pos.z, s = this.s, reach = 10 + veh.speed * 1.3;
+      hazards(env, s > 0 ? z : z - reach, s > 0 ? z + reach : z, veh, hz);
+      this.blocked = false;
+      for (const h of hz) { const dz = (h.z - z) * s - h.len - veh.hl; if (dz > -1 && dz < reach && Math.abs(h.d - this.d) < h.hw + 1.1 && veh.speed - h.vz * s > 0.3) this.blocked = true; }
+    }
+    const look = Math.max(8, veh.speed * 0.8), tz = veh.pos.z + this.s * look;
+    driveTo(veh, cx(tz) + this.d, tz, this.blocked ? 0 : this.v, this.st, dt);
   }
 }
 
-export class Traffic {
-  constructor(car) { this.car = car; this.st = { stuck: 0, rev: 0, revSteer: 0 }; this.ni = 0; this.nj = 0; this.pi = 0; this.pj = 0; this.missT = 0; }
-  // Start on the lane between two neighbouring junctions.
-  spawn(i, j, r) {
-    const opts = [[1, 0], [-1, 0], [0, 1], [0, -1]].filter(([a, b]) => i + a >= 0 && i + a <= N && j + b >= 0 && j + b <= N);
-    const [a, b] = opts[Math.floor(r() * opts.length)];
-    this.pi = i; this.pj = j; this.ni = i + a; this.nj = j + b;
-    const t = 0.3 + r() * 0.4;
-    this.car.veh.place(nodeX(i) + a * P * t + b * 4.2, 0.8, nodeX(j) + b * P * t - a * 4.2, Math.atan2(a, b));
-    this.car.veh.health = 100;
+export class Cop {
+  constructor(veh, car, slot) { this.veh = veh; this.car = car; this.slot = slot; this.active = false; this.st = {}; this.t = Math.random() * 0.15; this.d = 0; this.respawn = 0; this.dead = false; this.lunge = false; this.lt = 5; veh.wallDmg = 0.35; }
+  spawn(z, d) {
+    const veh = this.veh; this.active = true; this.dead = false; this.st = {}; this.d = d; this.lunge = false; this.lt = 4 + Math.random() * 3;
+    veh.health = 100; veh.place(cx(z) + d, veh.spec.com + 0.02, z, Math.atan(slope(z)));
   }
-  update(dt, r) {
-    const v = this.car.veh, dx = this.ni - this.pi, dz = this.nj - this.pj;
-    const tx = nodeX(this.ni) + dz * 4.2 - dx * 6, tz = nodeX(this.nj) - dx * 4.2 - dz * 6;
-    if (Math.hypot(tx - v.pos.x, tz - v.pos.z) < 9) {
-      const opts = [[1, 0], [-1, 0], [0, 1], [0, -1]].filter(([a, b]) => !(a === -dx && b === -dz) && this.ni + a >= 0 && this.ni + a <= N && this.nj + b >= 0 && this.nj + b <= N);
-      const [a, b] = opts[Math.floor(r() * opts.length)];
-      this.pi = this.ni; this.pj = this.nj; this.ni += a; this.nj += b;
+  update(dt, env, heat) {
+    const veh = this.veh, pl = env.player, rel = veh.pos.z - pl.pos.z, ps = Math.max(pl.vel.z, 0), pd = pl.pos.x - cx(pl.pos.z), cur = veh.pos.x - cx(veh.pos.z);
+    let want, vDes, direct = false;
+    // Shadow the player from a few lengths back, then lunge in to ram. Lunges come more often as the heat rises.
+    this.lt -= dt; if (this.lt <= 0) { this.lunge = !this.lunge; this.lt = this.lunge ? 2.6 : Math.max(2.5, 9 - heat * 1.3) * (0.7 + Math.random() * 0.6); }
+    if (rel < -7 && !this.lunge && ps > 12) { want = pd + this.slot; vDes = ps + clamp((-13 - rel) * 0.9, -6, 22); }
+    else if (rel < -7) { want = pd + (rel < -22 ? this.slot * 0.6 : this.slot * 0.25); vDes = ps + clamp(-rel * 0.45, 5, 24); direct = rel > -16; }
+    else if (rel < 5) { want = pd; vDes = ps + 1.5; direct = true; }
+    else { want = pd; vDes = Math.max(ps - 5 - rel * 0.35, ps < 6 ? 0 : 7); }
+    vDes = Math.min(vDes, 40 + heat * 3.5);
+    veh.boost = 1 + clamp(-rel / 45, 0, 1) * (0.9 + heat * 0.12);
+    veh.gripK = 1 + clamp(-rel / 60, 0, 0.25);
+    this.t -= dt;
+    if (this.t <= 0) {
+      this.t = 0.14; const look = 14 + veh.speed * 1.1;
+      hazards(env, veh.pos.z - 4, veh.pos.z + look + 6, veh, hz);
+      // the player is the target, not something to avoid, once close
+      if (direct) for (let k = hz.length - 1; k >= 0; k--) if (Math.abs(hz[k].z - pl.pos.z) < 0.01) hz.splice(k, 1);
+      this.d = chooseD(hz, veh.pos.z, Math.max(veh.speed, 8), cur, want, look);
     }
-    driveTo(v, tx, tz, 11, dt, this.st);
-    this.missT = Math.max(0, this.missT - dt);
+    let tx, tz;
+    if (direct && Math.abs(this.d - clamp(want, -6.2, 6.2)) < 0.01) { tx = pl.pos.x + pl.vel.x * 0.3; tz = pl.pos.z + pl.vel.z * 0.3; if (tz < veh.pos.z + 4) { tz = veh.pos.z + 8; tx = cx(tz) + pd; } }
+    else { tz = veh.pos.z + Math.max(9, veh.speed * 0.55); tx = cx(tz) + this.d; }
+    driveTo(veh, tx, tz, vDes, this.st, dt);
+  }
+}
+
+// Autopilot for the attract screen and for testing: holds speed and weaves around whatever is ahead.
+export class Auto {
+  constructor() { this.t = 0; this.d = 3.6; this.st = {}; }
+  update(dt, env, veh, vDes) {
+    this.t -= dt;
+    if (this.t <= 0) {
+      this.t = 0.1; const look = 22 + veh.speed * 1.5;
+      hazards(env, veh.pos.z - 3, veh.pos.z + look + 8, veh, hz);
+      this.d = chooseD(hz, veh.pos.z, Math.max(veh.speed, 8), veh.pos.x - cx(veh.pos.z), this.d, look, 1, 1.5);
+    }
+    const tz = veh.pos.z + Math.max(10, veh.speed * 0.6);
+    driveTo(veh, cx(tz) + this.d, tz, vDes, this.st, dt);
   }
 }

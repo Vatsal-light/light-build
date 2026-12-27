@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Night Run</title>
-<meta name="claude:search" content="Night Run is a 3D police chase driving game that runs in the browser. You drive a getaway car through a rainy neon city at night while pursuit cars and a helicopter try to box you in, and you score by surviving, near misses and takedowns. It has sprung suspension physics, wet road reflections, light beams, sparks, tyre smoke and motion blur. Keyboard controls, arcade racing, car chase.">
+<meta name="claude:search" content="Night Run is a 3D police chase driving game that runs in the browser. You drive a getaway car down one endless London street, weaving past buses, black cabs, roadworks and oncoming traffic while police cars try to box you in. Day turns to night, street lamps and headlights come on, rain comes and goes, and cars dent, shed parts and burn when they crash. Sprung suspension physics, wet road reflections, light beams, sparks, smoke and motion blur. Keyboard controls, arcade racing, endless runner, car chase.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@500;700;800&family=Saira:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -21,7 +21,7 @@ html, body { height: 100%; margin: 0; background: #05060a; color: var(--ink); fo
 .hidden { display: none !important; }
 
 #hud { position: fixed; inset: 0; pointer-events: none; font-family: var(--display); font-variant-numeric: tabular-nums; text-shadow: 0 1px 6px rgba(0, 0, 0, 0.8); }
-#hud > div, #map { position: absolute; }
+#hud > div { position: absolute; }
 .label { font-size: 13px; letter-spacing: 0.18em; color: var(--dim); font-weight: 500; }
 .tl { top: 18px; left: 20px; display: flex; flex-direction: column; gap: 6px; }
 #heat { display: flex; gap: 5px; }
@@ -39,7 +39,9 @@ html, body { height: 100%; margin: 0; background: #05060a; color: var(--ink); fo
 .unit { display: flex; justify-content: flex-end; gap: 14px; align-items: baseline; margin-bottom: 8px; }
 #gear { font-size: 26px; font-weight: 700; color: var(--hot); }
 #rev { background: var(--hot); }
-#map { left: 18px; bottom: 16px; width: 168px; height: 168px; border-radius: 50%; border: 1px solid var(--line); }
+.bl { left: 22px; bottom: 16px; display: flex; flex-direction: column; gap: 2px; }
+#clock { font-size: 44px; font-weight: 800; line-height: 0.9; font-style: italic; }
+#dist { font-size: 20px; font-weight: 700; color: var(--hot); }
 #bust { left: 50%; bottom: 20%; transform: translateX(-50%); width: 260px; text-align: center; opacity: 0; transition: opacity 0.15s; }
 #bust.show { opacity: 1; }
 #bust .label { color: var(--alert); font-size: 16px; font-weight: 700; }
@@ -74,7 +76,7 @@ button { font-family: var(--display); font-weight: 800; font-style: italic; lett
 .stats div { display: flex; flex-direction: column; }
 .stats b { font-family: var(--display); font-size: 38px; font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums; }
 #overTitle span { color: var(--alert); }
-@media (max-width: 620px) { #speed { font-size: 60px; } #map { width: 110px; height: 110px; } #score { font-size: 28px; } .tr { width: 120px; } }
+@media (max-width: 620px) { #speed { font-size: 60px; } #clock { font-size: 30px; } #score { font-size: 28px; } .tr { width: 120px; } }
 @media (prefers-reduced-motion: reduce) { #toast, #bust { transition: none; } }
 </style>
 <script type="importmap">
@@ -89,7 +91,7 @@ button { font-family: var(--display); font-weight: 800; font-style: italic; lett
   <div class="tc"><div id="score">0</div><div id="time">0:00</div></div>
   <div class="tr"><span class="label">CAR</span><div class="bar"><b id="dmg"></b></div></div>
   <div class="br"><div id="speed">0</div><div class="unit"><span class="label">GEAR</span><span id="gear">1</span><span class="label">MPH</span></div><div class="bar"><b id="rev"></b></div></div>
-  <canvas id="map" width="168" height="168"></canvas>
+  <div class="bl"><span class="label">LONDON &middot; <span id="sky">DAY</span></span><div id="clock">16:00</div><div id="dist">0.0 mi</div></div>
   <div id="bust"><span class="label">GETTING BUSTED</span><div class="bar"><b id="bustFill"></b></div></div>
   <div id="toast"></div>
   <div id="pause">PAUSED</div>
@@ -97,11 +99,13 @@ button { font-family: var(--display); font-weight: 800; font-style: italic; lett
 
 <div id="menu" class="overlay">
   <div class="panel">
+    <span class="label">LONDON</span>
     <h1>NIGHT <span>RUN</span></h1>
-    <p class="lede">The whole precinct is behind you and the air unit is on its way. Stay moving, stay off the walls, and do not let them box you in.</p>
+    <p class="lede">One long London street and the Met right behind you. The car drives itself flat out. You steer: thread the buses, cabs and roadworks, and do not stop.</p>
     <dl>
-      <dt><kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd></dt><dd>Drive (arrow keys also work)</dd>
-      <dt><kbd>Space</kbd></dt><dd>Handbrake, for sliding round corners</dd>
+      <dt><kbd>A</kbd> <kbd>D</kbd></dt><dd>Steer (arrow keys also work)</dd>
+      <dt><kbd>W</kbd></dt><dd>Boost</dd>
+      <dt><kbd>S</kbd> <kbd>Space</kbd></dt><dd>Brake and reverse, handbrake</dd>
       <dt><kbd>R</kbd> <kbd>P</kbd> <kbd>M</kbd></dt><dd>Restart, pause, sound</dd>
     </dl>
     <fieldset>
@@ -122,7 +126,7 @@ button { font-family: var(--display); font-weight: 800; font-style: italic; lett
       <div><span class="label">SCORE</span><b id="sScore">0</b></div>
       <div><span class="label">SURVIVED</span><b id="sTime">0:00</b></div>
       <div><span class="label">TAKEDOWNS</span><b id="sTake">0</b></div>
-      <div><span class="label">TOP SPEED</span><b id="sTop">0</b></div>
+      <div><span class="label">DISTANCE</span><b id="sDist">0</b></div>
     </div>
     <div class="row"><button class="go" id="again">RUN AGAIN</button></div>
   </div>

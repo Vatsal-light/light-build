@@ -29,7 +29,12 @@ Do not stop at the first evidence. Read to the latest event, because a later mes
 
 ## Do not lose real work
 - Evidence must be about the same item. A message about a different document, or to a different person about something similar, is not evidence.
-- A promise ("will do", "on it") is not completion. A tick from the owner or the requester on the ask itself is.
+- A promise ("will do", "on it") is not completion.
+- Emoji reactions are evidence. Read them with the detailed format, and look up who reacted when it matters.
+  - Tick by the owner on the ask: this round is handled. Finished only if every point asked is answered, nothing newer is asked, and nothing the owner promised is missing.
+  - Tick by the requester on the ask or on the delivery: accepted, finished. Tick by someone else: that person did it or approved it.
+  - Thumbs up, thanks or raised hands by the requester on the delivery: accepted. On a promise: only thanks.
+  - Inbox or eyes: received or being looked at, not finished. Thumbs up or yes by the owner on an ask: agreed to do it, not finished.
 - Mail from a customer to a shared address, and automated notices that a named person is blocked, are real when nobody has dealt with them, whatever their age. Use `now`.
 - If you looked and found nothing either way, choose `now` when it was asked in the last 14 days or a customer, the manager or the CEO is waiting. Otherwise choose `check` and say "No sign of it since <date>. Still needed?"
 - A direct question or request from a colleague that never got any reply is `now`, whatever its age, unless the need has clearly gone.

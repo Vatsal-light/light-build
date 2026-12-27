@@ -1,0 +1,30 @@
+# Result: Jarvis
+
+Status: ready for the owner's decision. Nothing live has been changed.
+
+## What was wrong
+- New tasks only reached the main list if accepted by hand. That almost never happened, so 203 piled up in the inbox and the Today list showed 4 old ones.
+- In a random sample of 40 open tasks checked at source, 7 needed action.
+- "Still open" verdicts were wrong 13 times out of 18, because only the original conversation was read.
+- Over two full days, 9 of 49 requests that needed a task were missed.
+
+## What changed (on a copy)
+- Page: three lists (Now, Later, Is this done?), a reason on each task, no accept step, and a reason saved when a task is removed so the sweep can learn from it.
+- Sweep: looks beyond the original thread, closes work whoever finished it, keeps one task per deal, sets priority by impact, reports what it could not read, and accounts for every direct request.
+- All 212 open tasks sorted: 39 now, 20 later, 153 "is this done?".
+
+## Tests
+| Check | Result |
+|---|---|
+| Page tests in a browser | 39 of 39 pass |
+| Sorting against 40 hand-checked tasks | 37 match |
+| Independent review, 36 fresh tasks | 33 right; Now list 10 of 12 (83%), below the 90% target |
+| After that review | every Now task has been checked at source by a second pass, and the errors found were corrected |
+| Replay of two past days | 17 new tasks against 26 before; it caught important requests that were missed, and lost one that the last rule change targets |
+
+## Still in doubt
+- The Now list was not scored again on a new sample after the corrections.
+- The rules were tuned on the same two days they were replayed on. The first live week is the real test.
+- Cost per run is not measured. The new sweep reads more than the old one.
+- E-signature, HR and huddle content cannot be seen, so "no reply found" means none in the sources that can be searched.
+- 153 "is this done?" tasks: the weakest 49 were rechecked and 11 moved to Now, so a few real ones may remain among the rest.

@@ -40,3 +40,12 @@ The owner reported that reactions were ignored. Cause: Slack's short format and 
 - Trial 2 (one day, frozen task list): 6 of the 7 tasks the live sweep created from Slack were found again. The missed one was a manager's rule sent to a group. 17 of 18 closes matched the reviewed list; the other rests on a tick alone.
 - Untested: the edits made after trial 2 (won deals read from their own channel, two days of overlap on the contract queue, dates on every "later" task, group rules from the manager).
 - Go-live check: 81 closed, 131 updated, 1 added; 0 mismatches against the plan, no other task changed, both sweep instructions identical to the approved text. Lists now: 38 now, 69 "is this done?", 25 later.
+
+### First live run, 28 December 2026 (checked at source, read only)
+- Finished in about 5 minutes with no source errors. Cost about $1.84 at list price (an estimate from the run log, not a bill).
+- 1 added, 0 closed, 3 moved, 1 date pushed back. Nothing closed on 27 December came back. Lists: 41 now, 70 "is this done?", 22 later.
+- Right: the new task, one deal moved to Now after a customer replied that morning, one stale request moved to "is this done?".
+- Wrong: one deal moved to Now on a 14:35 message, although the task already linked a later direct message (15:22 the same day) saying colleagues were handling it.
+- Missed: one waiting task was pushed back although a post in another channel and the CRM both showed the deal as signed.
+- Gap: a bot tagged the owner on a contract question a colleague had raised. The sweep ignores bots, so it was not listed.
+- Fixes to propose, not live: read the evidence already on the task before moving it and never replace it with older evidence; search the company name everywhere before pushing a date back; count a bot's tag when a colleague's question is behind it.
